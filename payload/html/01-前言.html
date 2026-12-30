@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>前言｜网络系统安全</title><style>
+:root{--ink:#1f2329;--muted:#6b7280;--line:#e5e7eb;--accent:#2f5ea8;--bg:#eef0f3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Songti SC","SimSun","Source Han Serif SC","Noto Serif CJK SC",serif;font-size:17px;line-height:1.95}
+.shell{margin-left:300px;min-height:100vh}
+.book{max-width:860px;margin:0 auto;background:#fff;padding:64px 72px 96px;box-shadow:0 2px 24px rgba(0,0,0,.08)}
+.sidebar{position:fixed;left:0;top:0;bottom:0;width:300px;z-index:30;background:#f7f8fa;border-right:1px solid var(--line);overflow-y:auto;overscroll-behavior:contain;font-family:"Microsoft YaHei","PingFang SC",sans-serif;font-size:13px;line-height:1.6}
+.sb-head{padding:20px 18px 14px;border-bottom:1px solid var(--line);background:#fff}
+.sb-book{font-size:15px;font-weight:700;color:var(--ink);letter-spacing:1px}
+.sb-sub{font-size:12px;color:var(--muted);margin-top:4px}
+.sb-sub a{color:var(--accent);text-decoration:none}
+.sb-nav{padding:10px 8px 48px}
+.sb-tree,.sb-tree ul{list-style:none;margin:0;padding:0}
+.sb-tree ul{padding-left:10px;margin-left:8px;border-left:1px dashed #dde2e9}
+.sb-tree li{margin:0}
+.sb-tree a,.sb-t{display:block;padding:5px 8px;border-radius:4px;color:#374151;text-decoration:none;font-size:13px;line-height:1.55;word-break:break-word}
+.sb-tree a:hover{background:#eaf0fa;color:var(--accent)}
+.sb-tree a.active{background:#e3ecfa;color:var(--accent);font-weight:600}
+.sb-tree>.sb-branch>.sb-row>a{font-weight:600;color:#1f2937}
+.sb-row{display:flex;align-items:flex-start;gap:2px}
+.sb-row>a,.sb-row>.sb-t{flex:1;min-width:0}
+.sb-caret{flex:none;width:20px;height:22px;margin-top:3px;padding:0;border:0;background:transparent;color:#9aa3af;font-size:11px;line-height:1;cursor:pointer;border-radius:4px}
+.sb-caret:hover{background:#e5e9f0;color:#4b5563}
+.sb-branch.collapsed>.sb-row>.sb-caret{transform:rotate(-90deg)}
+.sb-branch.collapsed>ul{display:none}
+.sb-toggle{display:none;position:fixed;left:12px;bottom:16px;z-index:40;padding:9px 14px;border:1px solid #cfd6df;border-radius:20px;background:#fff;color:var(--accent);font-size:13px;box-shadow:0 2px 10px rgba(0,0,0,.12);cursor:pointer}
+h1{font-size:30px;text-align:center;margin:0 0 8px;letter-spacing:2px}
+.subtitle{text-align:center;color:var(--muted);font-size:14px;margin-bottom:6px}
+.notice{background:#f7f9fc;border:1px solid var(--line);border-left:4px solid var(--accent);padding:14px 18px;font-size:13px;color:#4b5563;line-height:1.8;margin:26px 0 40px;text-indent:0}
+h2{font-size:24px;margin:56px 0 20px;padding-bottom:10px;border-bottom:1px solid var(--line);font-weight:700}
+h3{font-size:20px;margin:38px 0 14px;font-weight:700}
+h4{font-size:17px;margin:26px 0 10px;font-weight:700;color:#2b3440}
+h5,h6{font-size:16px;margin:20px 0 8px;font-weight:700;color:#374151}
+p{text-indent:2em;margin:0 0 14px;text-align:justify}
+p.formula{text-indent:0;text-align:center;margin:8px 0}
+p.formula img{max-height:2.8em;max-width:90%;vertical-align:middle}
+figure{text-align:center;margin:24px 0}
+figure img{max-width:100%;height:auto;border-radius:2px}
+figcaption{font-size:14px;color:var(--muted);margin-top:8px;text-indent:0}
+figure.video video{width:100%;max-height:520px;background:#000}
+table{border-collapse:collapse;margin:18px auto;font-size:15px;max-width:100%;display:block;overflow-x:auto}
+td{border:1px solid #cfd6df;padding:8px 12px;vertical-align:top}
+tr:first-child td{background:#f4f6f9;font-weight:600}
+ul,ol{margin:0 0 16px 2em;padding-left:1.2em}
+li{margin:4px 0}
+.embed{margin:22px 0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fafbfc}
+.src-link{margin:10px 0 22px;font-size:13px;text-indent:0}
+.src-link a{color:var(--accent)}
+.embed-h{font-size:13px;color:#4b5563;background:#f1f4f8;padding:8px 14px;border-bottom:1px solid var(--line);text-indent:0}
+.embed iframe{width:100%;height:640px;border:0;background:#fff;display:block}
+.embed-a{padding:8px 14px;font-size:12px;color:var(--muted);display:flex;gap:12px;flex-wrap:wrap;align-items:center;text-indent:0}
+.embed-a a{color:var(--accent)}
+.embed-a .paper-local{font-weight:600}
+.embed-a code{font-size:11px;color:#6b7280;word-break:break-all}
+.toc{columns:2;column-gap:40px;font-size:14px;line-height:2;text-indent:0}
+.toc a{color:var(--ink);text-decoration:none}
+.toc a:hover{color:var(--accent)}
+@media (max-width:1100px){
+.shell{margin-left:0}
+.sidebar{transform:translateX(-100%);transition:transform .22s ease;box-shadow:2px 0 18px rgba(0,0,0,.14);width:290px}
+.sidebar.open{transform:none}
+.sb-toggle{display:block}
+.book{max-width:860px}
+}
+@media (max-width:760px){.book{padding:32px 22px}h2{font-size:21px}}
+@media print{.shell{margin-left:0}.sidebar,.sb-toggle{display:none}body{background:#fff}.book{box-shadow:none;max-width:none;padding:0}.embed iframe{display:none}}
+</style></head>
+<body><aside class="sidebar" id="sidebar">
+<div class="sb-head"><div class="sb-book">前言</div><div class="sb-sub">1 节 · <a href="../网络系统安全-图文版.html">返回全书</a></div></div>
+<nav class="sb-nav"><ul class="sb-tree"><li class="sb-leaf"><a href="#sec-0">前言</a></li></ul></nav>
+</aside>
+<button class="sb-toggle" id="sbToggle" type="button" aria-label="打开目录">目录</button><div class="shell"><main class="book"><h1 id="sec-0">前言</h1>
+<div class="subtitle">《网络系统安全》· 图文版</div>
+<div class="notice">图片已保存至 <code>../assets/</code>；交互内容需联网并登录平台。</div>
+<p>随着经济社会数智化发展对网络安全要求的日益提高，安全从网络系统的可选属性上升为必须属性。网络泛在性、异构性与融合性及业务多样性，导致网络安全攻击和威胁更具多元性、动态性、持续性和隐蔽性，确保网络安全的复杂性与挑战性显著增加，引发网络安全建设的重大变革，主要表现在以下方面。</p><p>（1） 建设理念从零散局部防护转向全系统、全链条、全生命周期的持续保护。</p><p>（2） 涉及前提由存在相互信任的“可信区域”转向“零信任”。</p><p>（3） 防御思路由传统补丁式被动安全转向智能检测、主动防御为主的内生安全。</p><p>（4） 实现策略由基于网络拓扑转向基于业务隔离。</p><p>（5）运维模式由人工为主转向自动化、智能化为主。</p><p>（6）依法合规要求日趋严格。</p><p>上述变革对从事网络规划与设计、部署与运维、测试与验证的网络工程师提出了网络安全能力与素质的新要求，具体要求如下。</p><p>（1）责任的强化：能牢固树立网络安全的高度自觉意识与岗位责任意识，在网络系统规划、建设与运维过程中，将安全作为系统需求、解决方案与工作职责的必备组成部分。</p><p>（2） 系统观的强化：能立足网络系统全局与全生命周期，结合网络系统应用背景，综合经济成本、社会与文化、法律与伦理、环境与可持续发展等多种因素，开展网络安全的分析与调研、规划与设计、部署与运维。</p><p>（3） 技术能力的提升：能主动研习并应用网络安全新技术、新方法，遵循网络安全新理念，给出面向复杂网络系统安全问题与需求的解决方案。</p><p>（4） 法律伦理意识的提升：能深刻认识网络安全工作遵循法律法规的必要性与重要性，具有对安全法律法规的敏感性和依法合规的自觉性；能守住技术运用的法律与伦理底线，具有与国家、社会、公众利益保持一致的正确价值取向与扎实的责任担当。</p><p>网络工程专业以培养适应技术变革与产业发展需求的网络工程师为目标，为满足上述需求的变化，面向该专业的网络安全课程与教材须有所改变。为此，编写团队遵循“立德树人、学生中心、产出导向、持续改进”的教学理念，采用“需求与产出导向、能力与素质图谱为纲、多元个性化学习为目的”的基本思路，进行了本教材的开发工作。教材主要特色体现在以下 6 个方面。</p>
+<h4>（1）教学定位体现新工科人才培养</h4>
+<p>面向网络工程专业新工科建设与人才培养，聚焦网络设计工程师、运维工程师与测试工程师的安全能力与素质提升，确定本教材的教学目标与教学设计。</p>
+<h4>（2）教学内容体现系统性、工程性与思想性</h4>
+<p>以网络安全基础理论与原理，支撑知识体系建构、系统建模与问题分析能力培养；以网络安全主流技术与方法，支撑不同分支方向的技术应用与问题解决能力培养；以网络安全运营和解决方案设计，基于行业典型案例的综合应用，支撑面向复杂网络安全问题的工程实践能力培养；以网络工程师责任与使命担当、网络安全法律与伦理、工匠与创新精神等思政元素有机融入，支撑价值塑造与素质养成。</p>
+<h4>（3）教学模式体现学生中心</h4>
+<p>适应数智化时代的学生特质与学习偏好，依托数字教材，支持学生随时、随地自主学习，支持教师开展线上线下混合的课程教学；借助贯穿教材的问题启发、案例驱动、实践强化、自主探究等多元教学方法，强化学生的系统思维、技术能力与综合素质。</p>
+<h4>（4）教材使用体现灵活性</h4>
+<p>无论是面向学分的课程教学，还是面向兴趣驱动的自主学习者，均提供了可定制的个性化使用方案，详见教材中的“能力图谱及使用说明”。</p>
+<h4>（5）教材开发体现产教融合</h4>
+<p>校企联合团队共同开发教材。高校作者来自温州大学网络工程专业，该专业为首批国家一流专业建设点，在国内地方院校网络工程专业中首个通过工程教育专业认证，在国内同专业中具有重要的影响力和示范作用；企业作者来自行业领先的网络安全企业与研究机构。产学共同开发既使得教学内容高度接轨技术发展与行业需求，又确保教学设计符合教学规律。</p>
+<h4>（6）教学支持体现多样性</h4>
+<p>教材内置的实践活动项目具有多平台适用性，支持采用不同的实体设备或虚拟软件进行实验教学的组织；为实验教学条件不足的专业院校或个人学习者，提供基于开源技术的配套线上实验平台。依托网络工程浙江省名师工作室暨虚拟教研室，为使用本教材的教师提供网络安全课程建设与教学的交流社区，提供参照工程教育认证要求的课程教学大纲示例和教学质量线上评价服务（图0-1和图0-2）。</p><figure><img src="../assets/images/P3YLMPPEXYJ.png" alt="图0-1 线上实验平台" loading="lazy"><figcaption>图0-1 线上实验平台</figcaption></figure><figure><img src="../assets/images/F3C57FPE5YJ.jpg" alt="图0-2 教学质量评价与学生发展跟踪系统" loading="lazy"><figcaption>图0-2 教学质量评价与学生发展跟踪系统</figcaption></figure><p>本教材为浙江省普通本科高校“十四五” 首批“新工科、新文科、新医科、新农科”重点教材。从启动到交付历时两年，开发团队付出了大量心血。施晓秋负责全书整体设计和各章修改定稿，徐嬴颖编写第2—4章与第6章前半部分、胡波与施晓秋编写第8—10章、陈一阁编写第5章与第7章、张纯容编写第6章后半部分。此外，温州大学网络工程专业学生丁子易、简文、郑玉婷、贾晓宇、李君、万皓文参与了部分配图的制作，江苏省未来网络研究院的魏亮与周洪利组织开发了配套的线上实验教学平台，高等教育出版社有关工作人员为教材编辑与审阅付出了时间与精力，在此一并由衷致谢。</p><p>编写团队始终致力于为读者打造高品质的教材，但书中难免存在部分疏漏与待完善之处。在教材开发过程中，编写团队充分感受到人工智能技术发展对网络安全带来的新影响、新变化与新挑战，包括“AI for Security”和“Security for AI”，尽管教材对“AI for Security”有一定的关注，但因为教材立项开发时间的限制，更多的内容还有待再版时予以扩充与强化。欢迎广大读者提出宝贵意见与建议。</p><p>编者</p><p>2025年6月</p><p>随着经济社会数智化发展对网络安全要求的日益提高，安全从网络系统的可选属性上升为必须属性。网络泛在性、异构性与融合性及业务多样性，导致网络安全攻击和威胁更具多元性、动态性、持续性和隐蔽性，确保网络安全的复杂性与挑战性显著增加，引发网络安全建设的重大变革，主要表现在以下方面。<br>（1） 建设理念从零散局部防护转向全系统、全链条、全生命周期的持续保护。<br>（2） 涉及前提由存在相互信任的“可信区域”转向“零信任”。<br>（3） 防御思路由传统补丁式被动安全转向智能检测、主动防御为主的内生安全。<br>（4） 实现策略由基于网络拓扑转向基于业务隔离。<br>（5）运维模式由人工为主转向自动化、智能化为主。<br>（6）依法合规要求日趋严格。<br>上述变革对从事网络规划与设计、部署与运维、测试与验证的网络工程师提出了网络安全能力与素质的新要求，具体要求如下。<br>（1）责任的强化：能牢固树立网络安全的高度自觉意识与岗位责任意识，在网络系统规划、建设与运维过程中，将安全作为系统需求、解决方案与工作职责的必备组成部分。<br>（2） 系统观的强化：能立足网络系统全局与全生命周期，结合网络系统应用背景，综合经济成本、社会与文化、法律与伦理、环境与可持续发展等多种因素，开展网络安全的分析与调研、规划与设计、部署与运维。<br>（3） 技术能力的提升：能主动研习并应用网络安全新技术、新方法，遵循网络安全新理念，给出面向复杂网络系统安全问题与需求的解决方案。<br>（4） 法律伦理意识的提升：能深刻认识网络安全工作遵循法律法规的必要性与重要性，具有对安全法律法规的敏感性和依法合规的自觉性；能守住技术运用的法律与伦理底线，具有与国家、社会、公众利益保持一致的正确价值取向与扎实的责任担当。<br>网络工程专业以培养适应技术变革与产业发展需求的网络工程师为目标，为满足上述需求的变化，面向该专业的网络安全课程与教材须有所改变。为此，编写团队遵循“立德树人、学生中心、产出导向、持续改进”的教学理念，采用“需求与产出导向、能力与素质图谱为纲、多元个性化学习为目的”的基本思路，进行了本教材的开发工作。教材主要特色体现在以下 6 个方面。<br>（1）教学定位体现新工科人才培养<br>面向网络工程专业新工科建设与人才培养，聚焦网络设计工程师、运维工程师与测试工程师的安全能力与素质提升，确定本教材的教学目标与教学设计。<br>（2）教学内容体现系统性、工程性与思想性<br>以网络安全基础理论与原理，支撑知识体系建构、系统建模与问题分析能力培养；以网络安全主流技术与方法，支撑不同分支方向的技术应用与问题解决能力培养；以网络安全运营和解决方案设计，基于行业典型案例的综合应用，支撑面向复杂网络安全问题的工程实践能力培养；以网络工程师责任与使命担当、网络安全法律与伦理、工匠与创新精神等思政元素有机融入，支撑价值塑造与素质养成。<br>（3）教学模式体现学生中心<br>适应数智化时代的学生特质与学习偏好，依托数字教材，支持学生随时、随地自主学习，支持教师开展线上线下混合的课程教学；借助贯穿教材的问题启发、案例驱动、实践强化、自主探究等多元教学方法，强化学生的系统思维、技术能力与综合素质。<br>（4）教材使用体现灵活性<br>无论是面向学分的课程教学，还是面向兴趣驱动的自主学习者，均提供了可定制的个性化使用方案，详见教材中的“能力图谱及使用说明”。<br>（5）教材开发体现产教融合<br>校企联合团队共同开发教材。高校作者来自温州大学网络工程专业，该专业为首批国家一流专业建设点，在国内地方院校网络工程专业中首个通过工程教育专业认证，在国内同专业中具有重要的影响力和示范作用；企业作者来自行业领先的网络安全企业与研究机构。产学共同开发既使得教学内容高度接轨技术发展与行业需求，又确保教学设计符合教学规律。<br>（6）教学支持体现多样性<br>教材内置的实践活动项目具有多平台适用性，支持采用不同的实体设备或虚拟软件进行实验教学的组织；为实验教学条件不足的专业院校或个人学习者，提供基于开源技术的配套线上实验平台。依托网络工程浙江省名师工作室暨虚拟教研室，为使用本教材的教师提供网络安全课程建设与教学的交流社区，提供参照工程教育认证要求的课程教学大纲示例和教学质量线上评价服务（图0-1和图0-2）。<br>图0-1 线上实验平台<br>图0-2 教学质量评价与学生发展跟踪系统<br>本教材为浙江省普通本科高校“十四五” 首批“新工科、新文科、新医科、新农科”重点教材。从启动到交付历时两年，开发团队付出了大量心血。施晓秋负责全书整体设计和各章修改定稿，徐嬴颖编写第2—4章与第6章前半部分、胡波与施晓秋编写第8—10章、陈一阁编写第5章与第7章、张纯容编写第6章后半部分。此外，温州大学网络工程专业学生丁子易、简文、郑玉婷、贾晓宇、李君、万皓文参与了部分配图的制作，江苏省未来网络研究院的魏亮与周洪利组织开发了配套的线上实验教学平台，高等教育出版社有关工作人员为教材编辑与审阅付出了时间与精力，在此一并由衷致谢。<br>编写团队始终致力于为读者打造高品质的教材，但书中难免存在部分疏漏与待完善之处。在教材开发过程中，编写团队充分感受到人工智能技术发展对网络安全带来的新影响、新变化与新挑战，包括“AI for Security”和“Security for AI”，尽管教材对“AI for Security”有一定的关注，但因为教材立项开发时间的限制，更多的内容还有待再版时予以扩充与强化。欢迎广大读者提出宝贵意见与建议。<br>编者<br>2025年6月</p></main></div><script>
+(function(){
+  var sb=document.getElementById('sidebar'),tg=document.getElementById('sbToggle');
+  if(!sb)return;
+  if(tg)tg.addEventListener('click',function(){sb.classList.toggle('open');});
+  sb.addEventListener('click',function(e){
+    var c=e.target.closest('.sb-caret');
+    if(c){e.preventDefault();var li=c.closest('li');if(li)li.classList.toggle('collapsed');return;}
+    var a=e.target.closest('a');
+    if(a&&window.innerWidth<=1100)sb.classList.remove('open');
+  });
+  var links=[].slice.call(sb.querySelectorAll('a[href^="#sec-"]'));
+  var byId={};links.forEach(function(a){byId[a.getAttribute('href').slice(1)]=a;});
+  var heads=Object.keys(byId).map(function(id){return document.getElementById(id);}).filter(Boolean);
+  var last=null,queued=false;
+  function mark(){
+    queued=false;
+    var cur=null;
+    for(var i=0;i<heads.length;i++){
+      if(heads[i].getBoundingClientRect().top<=120)cur=heads[i];else break;
+    }
+    if(cur===last)return;
+    if(last&&byId[last.id])byId[last.id].classList.remove('active');
+    last=cur;
+    if(cur&&byId[cur.id]){var a=byId[cur.id];a.classList.add('active');a.scrollIntoView({block:'nearest'});}
+  }
+  window.addEventListener('scroll',function(){if(!queued){queued=true;requestAnimationFrame(mark);}},{passive:true});
+  mark();
+})();
+</script></body></html>

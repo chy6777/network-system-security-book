@@ -1,0 +1,4241 @@
+{
+  "project": "网络系统安全离线教材（多仓库分发）",
+  "owner": "chy6777",
+  "branch": "main",
+  "main_repo": "network-system-security-book",
+  "part_size_bytes": 47185920,
+  "total_source_files": 513,
+  "total_source_bytes": 1579289514,
+  "repositories": {
+    "network-system-security-book": {
+      "url": "https://github.com/chy6777/network-system-security-book",
+      "description": "《网络系统安全》离线图文教材主项目：全文/章节/习题/插图，附多仓库下载、单文件下载与大文件分片合并脚本（仅供个人学习，版权归原作者与出版社所有）",
+      "payload_files": 488,
+      "source_bytes": 90645674
+    },
+    "network-system-security-book-videos-01": {
+      "url": "https://github.com/chy6777/network-system-security-book-videos-01",
+      "description": "《网络系统安全》配套视频离线备份（第 1/4 组）：大视频已切分为 45MiB 以下分片，需配合主项目的 merge_parts.py 合并（版权归原作者与出版社所有）",
+      "payload_files": 6,
+      "source_bytes": 371096763
+    },
+    "network-system-security-book-videos-02": {
+      "url": "https://github.com/chy6777/network-system-security-book-videos-02",
+      "description": "《网络系统安全》配套视频离线备份（第 2/4 组）：大视频已切分为 45MiB 以下分片，需配合主项目的 merge_parts.py 合并（版权归原作者与出版社所有）",
+      "payload_files": 8,
+      "source_bytes": 373376436
+    },
+    "network-system-security-book-videos-03": {
+      "url": "https://github.com/chy6777/network-system-security-book-videos-03",
+      "description": "《网络系统安全》配套视频离线备份（第 3/4 组）：大视频已切分为 45MiB 以下分片，需配合主项目的 merge_parts.py 合并（版权归原作者与出版社所有）",
+      "payload_files": 5,
+      "source_bytes": 370921363
+    },
+    "network-system-security-book-videos-04": {
+      "url": "https://github.com/chy6777/network-system-security-book-videos-04",
+      "description": "《网络系统安全》配套视频离线备份（第 4/4 组）：大视频已切分为 45MiB 以下分片，需配合主项目的 merge_parts.py 合并（版权归原作者与出版社所有）",
+      "payload_files": 6,
+      "source_bytes": 373249278
+    }
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "size": 4277,
+      "sha256": "876ff2ef71f5ffffbb30d3e4049e41c1f6f6f6825221a5912f6549a19dd24270",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/README.md"
+    },
+    {
+      "path": "assets/images/17362324732551736232472867_622d339ba4.svg",
+      "size": 1071,
+      "sha256": "5b79f1f12cccba8cf8f8e3abc56248c71fd1ade9da1a86be7a1d590009c2c11c",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362324732551736232472867_622d339ba4.svg"
+    },
+    {
+      "path": "assets/images/17362330891461736233088697_97661779bf.svg",
+      "size": 4173,
+      "sha256": "abd94ced16c96f00a29b49c44787588c0b6c99ec4569ce4a9e938fc5014c4f54",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362330891461736233088697_97661779bf.svg"
+    },
+    {
+      "path": "assets/images/17362332275581736233227153_b9cbc38283.svg",
+      "size": 3104,
+      "sha256": "57a27340012449d63080408994e737f310b8def5123f77fc886bc44b45e6c5fa",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362332275581736233227153_b9cbc38283.svg"
+    },
+    {
+      "path": "assets/images/17362333294301736233329054_8626b7c283.svg",
+      "size": 2959,
+      "sha256": "c5f251b6f6c6ee0124b8a39f3965e5078845f901e11be6c59fd100caa0a9b7c8",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362333294301736233329054_8626b7c283.svg"
+    },
+    {
+      "path": "assets/images/17362333387211736233338371_231474a6d7.svg",
+      "size": 1005,
+      "sha256": "1a8fa6e67f2c97bfcbd02988897b5f70a5acf9e08d6b371528d9feb3786abeb3",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362333387211736233338371_231474a6d7.svg"
+    },
+    {
+      "path": "assets/images/17362334589541736233458420_dcee771dae.svg",
+      "size": 1969,
+      "sha256": "f28e24a1185a8d82e097ebb8d2fa798662f3bc5f27662f884c727374223f3015",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362334589541736233458420_dcee771dae.svg"
+    },
+    {
+      "path": "assets/images/17362335024381736233501570_acae4b2ff5.svg",
+      "size": 2193,
+      "sha256": "70e91bbc7f49d7b6899757df72c11e21851a27509d23707237e51434cc925caa",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362335024381736233501570_acae4b2ff5.svg"
+    },
+    {
+      "path": "assets/images/17362335246951736233524259_439aa301cc.svg",
+      "size": 2193,
+      "sha256": "53f42866117608121c878e252d924bb93fbb90428849a107265163462fe82d7b",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362335246951736233524259_439aa301cc.svg"
+    },
+    {
+      "path": "assets/images/17362336348461736233633633_acd8317aaf.svg",
+      "size": 1914,
+      "sha256": "602c1b2a94074f395b1a63bdbbad3dedae73f4c034f475676fb15eca8e8bea94",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362336348461736233633633_acd8317aaf.svg"
+    },
+    {
+      "path": "assets/images/17362336558431736233655440_2f268c1a1e.svg",
+      "size": 1914,
+      "sha256": "69485a1d932dd082e2bd33e55aabb8368eccfabfce52db6bf6e9b08ea2373f2d",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362336558431736233655440_2f268c1a1e.svg"
+    },
+    {
+      "path": "assets/images/17362338220171736233821575_3a6ae0f2cb.svg",
+      "size": 1980,
+      "sha256": "858ffd3843012f86fa98b4d9c83de942101a2d266d7058655bdf3bb9f33f1c32",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362338220171736233821575_3a6ae0f2cb.svg"
+    },
+    {
+      "path": "assets/images/17362338444891736233844042_ca7ac07c03.svg",
+      "size": 1980,
+      "sha256": "ab20f4a2f9e092ebdec6a4d68859c3e7448dddddc2ce4ff8bb86f904edfe8ec7",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362338444891736233844042_ca7ac07c03.svg"
+    },
+    {
+      "path": "assets/images/17362339120791736233911641_0d0d9750e4.svg",
+      "size": 5841,
+      "sha256": "de6c75decfaf69975e7d778fa32703b0ca555aac51e017c5401053ab67b92b9b",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362339120791736233911641_0d0d9750e4.svg"
+    },
+    {
+      "path": "assets/images/17362339380441736233937582_45af7bc4bc.svg",
+      "size": 1914,
+      "sha256": "bc101a8f65834f3b586009dc4cc0cfbf1822670e1f3f1a51350e0f3313c6e061",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362339380441736233937582_45af7bc4bc.svg"
+    },
+    {
+      "path": "assets/images/17362339553941736233954942_4d25dd0f39.svg",
+      "size": 1766,
+      "sha256": "e8137f44b37f22ad136d8d0fa44cb14d580eb21edf774f26cf07bfea9c825483",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362339553941736233954942_4d25dd0f39.svg"
+    },
+    {
+      "path": "assets/images/17362339872131736233986790_dc9ceb11b0.svg",
+      "size": 5798,
+      "sha256": "68f989ad21407981cdb7a01c480564b220a12333f1810ba995d1124ffad9ccef",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362339872131736233986790_dc9ceb11b0.svg"
+    },
+    {
+      "path": "assets/images/17362340020751736234001641_08008edb1a.svg",
+      "size": 1770,
+      "sha256": "dcc0d4db5448c98429aa96c39a07a83e83e396d2d920d2b795ee83b5efe3763f",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362340020751736234001641_08008edb1a.svg"
+    },
+    {
+      "path": "assets/images/17362342712391736234270706_bf79ffb672.svg",
+      "size": 12583,
+      "sha256": "0d302dcd75df8d8e1b802727f3539596c4fbe4ff22aa3ad5a048b1216d15e915",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362342712391736234270706_bf79ffb672.svg"
+    },
+    {
+      "path": "assets/images/17362342968171736234296394_d66292301c.svg",
+      "size": 7100,
+      "sha256": "beaff068271553a97d72c48166c9000ffa62a368a13dbda43399edcde8cf850e",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362342968171736234296394_d66292301c.svg"
+    },
+    {
+      "path": "assets/images/17362357363931736235736036_39877b4d12.svg",
+      "size": 2270,
+      "sha256": "26144952aac71414995da62c8b35a96563a5e6d4ee1a911b4870998508be6bbb",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362357363931736235736036_39877b4d12.svg"
+    },
+    {
+      "path": "assets/images/17362357822941736235781384_c6abd176fd.svg",
+      "size": 4299,
+      "sha256": "2999235bbafabf1d8de448e45d92b25e30410d93eb882da8f325a8ec1daf28c2",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362357822941736235781384_c6abd176fd.svg"
+    },
+    {
+      "path": "assets/images/17362364261021736236425751_519ecbbbd6.svg",
+      "size": 2270,
+      "sha256": "77bd2e064d823d2543ab8652143621c873ff7630a1fedaa0adf45955587bf598",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362364261021736236425751_519ecbbbd6.svg"
+    },
+    {
+      "path": "assets/images/17362364571921736236456847_309e7063ef.svg",
+      "size": 5401,
+      "sha256": "8bb00d137fc0cf8d3e96442bc39a15c7c28cc3898897bf66fba6c93a31632ef6",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362364571921736236456847_309e7063ef.svg"
+    },
+    {
+      "path": "assets/images/17362365259661736236525386_94cba97ac6.svg",
+      "size": 5401,
+      "sha256": "aaf0d062d93c847450845e2f1040469b853e9b903c59c81a4b3614a4607ed341",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362365259661736236525386_94cba97ac6.svg"
+    },
+    {
+      "path": "assets/images/17362366215821736236620980_f29d3f107f.svg",
+      "size": 2270,
+      "sha256": "bbb168863f4772d675bb20cfa92a6948ca30ad32b8c1dbaa3bc891e671ff3f65",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362366215821736236620980_f29d3f107f.svg"
+    },
+    {
+      "path": "assets/images/17362366365531736236636205_ecd6bc03d6.svg",
+      "size": 2270,
+      "sha256": "e601b19d85bb46695727d32a96fbbadf06de817329415435e00a950c1619901d",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362366365531736236636205_ecd6bc03d6.svg"
+    },
+    {
+      "path": "assets/images/17362367097541736236709419_499d24252b.svg",
+      "size": 5401,
+      "sha256": "f8fcd2acf37aa957e4b6638ac84179dd4e9cc4cd7fa969095234acb38580eab7",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362367097541736236709419_499d24252b.svg"
+    },
+    {
+      "path": "assets/images/17362367801081736236779714_83ec524ceb.svg",
+      "size": 4299,
+      "sha256": "0da463046d63feb1949f0e03f2ffd4e47f051fc77aa4c733e5548a116d5c29a3",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362367801081736236779714_83ec524ceb.svg"
+    },
+    {
+      "path": "assets/images/17362368532641736236852462_46bc47b142.svg",
+      "size": 2270,
+      "sha256": "abd7b3d6b11bb71784a8b5c448c53f5bbbf07a7670b7bd9ba3f1eb36f65fb193",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362368532641736236852462_46bc47b142.svg"
+    },
+    {
+      "path": "assets/images/17362369686971736236968363_06ffda814d.svg",
+      "size": 5401,
+      "sha256": "952968971cc8b7123374988fb67e01743d8f67412e1dc5c628f7dae2c66c81b8",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362369686971736236968363_06ffda814d.svg"
+    },
+    {
+      "path": "assets/images/17362370099821736237009617_acb44efb27.svg",
+      "size": 5401,
+      "sha256": "8193738793806cc913ef43c3a4e71d049247b29fc6b64f53be917cb1b7460d49",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362370099821736237009617_acb44efb27.svg"
+    },
+    {
+      "path": "assets/images/17362370241571736237023819_750a9c7c74.svg",
+      "size": 5401,
+      "sha256": "96529c475f24d999b45968599770ef8ec63b7b079867eae7d7c4589ac50ad2b5",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362370241571736237023819_750a9c7c74.svg"
+    },
+    {
+      "path": "assets/images/17362370666711736237066000_59b5816f65.svg",
+      "size": 4299,
+      "sha256": "0f2ce8eddfdf9593bd665fe2fc5f5677e278aa47738b7bcf3a914362bff1426e",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362370666711736237066000_59b5816f65.svg"
+    },
+    {
+      "path": "assets/images/17362370940881736237093753_94ddfbdfb9.svg",
+      "size": 5401,
+      "sha256": "6412fdcf0afd8018d2c47a4d7b56e9d4d235160424e815a8a6a4057cec087413",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362370940881736237093753_94ddfbdfb9.svg"
+    },
+    {
+      "path": "assets/images/17362371080791736237107759_8ac3421af9.svg",
+      "size": 5401,
+      "sha256": "d24dcc06785532b441b6f9ece5e27271e40b4a4e467572aa3d5fce5e0b08311c",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362371080791736237107759_8ac3421af9.svg"
+    },
+    {
+      "path": "assets/images/17362371737601736237173370_97448850f6.svg",
+      "size": 5401,
+      "sha256": "b587a5df6d708ce576ef6a0c40939f527455fbd4ecfc457b85969aa201d95362",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362371737601736237173370_97448850f6.svg"
+    },
+    {
+      "path": "assets/images/17362371930681736237192676_4766e07f95.svg",
+      "size": 5401,
+      "sha256": "adc2b270251d391331b0f0f02e7b1e2b3cc2c15e3e4c261e895fe43942a15941",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362371930681736237192676_4766e07f95.svg"
+    },
+    {
+      "path": "assets/images/17362382353011736238234818_344d651c32.svg",
+      "size": 2487,
+      "sha256": "e779a616311019a55b527fe63f23ca2a5891905af0eb299b08c5b48a7a1212aa",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362382353011736238234818_344d651c32.svg"
+    },
+    {
+      "path": "assets/images/17362383263251736238325904_d64a525906.svg",
+      "size": 3622,
+      "sha256": "8137beb2b31a90fed8ac52433a52a610c93e8e092e8e827966a55de646c4c022",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362383263251736238325904_d64a525906.svg"
+    },
+    {
+      "path": "assets/images/17362383327091736238332377_2895dbbb3c.svg",
+      "size": 3622,
+      "sha256": "b34a81d330accd606753f6384ea97dedf0c74cc56dc2a564a482b100fc2679aa",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362383327091736238332377_2895dbbb3c.svg"
+    },
+    {
+      "path": "assets/images/17362383558961736238355476_baedcca37b.svg",
+      "size": 3622,
+      "sha256": "641c031cf72c27ca450d98f29e9533bbac516018c0954c17cc01e513a2d4dad7",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362383558961736238355476_baedcca37b.svg"
+    },
+    {
+      "path": "assets/images/17362383743761736238373906_353cdcd76c.svg",
+      "size": 3622,
+      "sha256": "6e1cbbacc0a284a7e9ed512094f11fce2813af7686ba14c34a054033cfe6ddcc",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362383743761736238373906_353cdcd76c.svg"
+    },
+    {
+      "path": "assets/images/17362383947171736238394265_e8b2a94977.svg",
+      "size": 2520,
+      "sha256": "ee64bfb1367e0a6e21922d4bf8937716e7d86e2f4556f70834616a89c4915426",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362383947171736238394265_e8b2a94977.svg"
+    },
+    {
+      "path": "assets/images/17362384091041736238408674_5dfae1fafd.svg",
+      "size": 3622,
+      "sha256": "8c507943c2569eda32ed352b8430e1fd05b2cab25b41c09c770b06c44c6d8c6e",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362384091041736238408674_5dfae1fafd.svg"
+    },
+    {
+      "path": "assets/images/17362384375711736238437060_1c53422f9d.svg",
+      "size": 3622,
+      "sha256": "0294410798d9aa90bb7bac6fcad92678f33aadb1e5c6d25ee4af06e2d8617052",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362384375711736238437060_1c53422f9d.svg"
+    },
+    {
+      "path": "assets/images/17362384616231736238461198_3407a1becf.svg",
+      "size": 2520,
+      "sha256": "262c3627b56aa34428be26d85bb3a2e0a7df56c53978b9751ed109034ef3500a",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362384616231736238461198_3407a1becf.svg"
+    },
+    {
+      "path": "assets/images/17362384744831736238472221_6c0ae48c10.svg",
+      "size": 3622,
+      "sha256": "de340d3f444b56ebd1ba381b15b695e6b98c0820d388101b6cd1af99fbfde77a",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362384744831736238472221_6c0ae48c10.svg"
+    },
+    {
+      "path": "assets/images/17362384818001736238481045_c83ec28f77.svg",
+      "size": 3622,
+      "sha256": "c9f9928be5f3399e96666353229636707aaaf1a52711c5f0362eaf35ca08d922",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362384818001736238481045_c83ec28f77.svg"
+    },
+    {
+      "path": "assets/images/17362384959761736238495642_c2e1b7be3c.svg",
+      "size": 3622,
+      "sha256": "1759024af1a521778b069cb9ee73b0e75b0878c882f757d8a06d9dcbe708dd56",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362384959761736238495642_c2e1b7be3c.svg"
+    },
+    {
+      "path": "assets/images/17362387205591736238720191_966206d9da.svg",
+      "size": 3622,
+      "sha256": "02242f85395a8c2491622b25182d0076020d545383a2e6ab9c4a3c3b729dac25",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362387205591736238720191_966206d9da.svg"
+    },
+    {
+      "path": "assets/images/17362387451381736238743739_9e624ba06f.svg",
+      "size": 2689,
+      "sha256": "b6fc6362b96e008588c1cfa7d4b34c7f0cfddc69df54b0cf4cf5b0c4ddbce76b",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362387451381736238743739_9e624ba06f.svg"
+    },
+    {
+      "path": "assets/images/17362387631261736238762822_e7ee68ae3b.svg",
+      "size": 2689,
+      "sha256": "7598c5333b34ee8873de98c0407a3b952c7decbb529776ae2967a713e2179b87",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362387631261736238762822_e7ee68ae3b.svg"
+    },
+    {
+      "path": "assets/images/17362389986411736238998302_a302964cfc.svg",
+      "size": 3622,
+      "sha256": "53621cd310fc93c2395dbf75053e69075f6d1808f01b3bc1c84acac622114440",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362389986411736238998302_a302964cfc.svg"
+    },
+    {
+      "path": "assets/images/17362390249181736239024590_4bde5bea3e.svg",
+      "size": 3622,
+      "sha256": "885f305ce658c2be3294731be115cfb9c82e43ac5a60200093bc287a15b68fa6",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17362390249181736239024590_4bde5bea3e.svg"
+    },
+    {
+      "path": "assets/images/17366968810411736696880686_2ed172ded7.svg",
+      "size": 3067,
+      "sha256": "3aa4aa50670a84d60c9ae2c5bd03d37e00968ea8bf2bc41e6c5ed2f81a052df3",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17366968810411736696880686_2ed172ded7.svg"
+    },
+    {
+      "path": "assets/images/17366969011851736696900856_bc60447b35.svg",
+      "size": 3202,
+      "sha256": "9bcec6fb0f4f9855dd4ee88e4f0736297794ec4e4c95b56a2fa74c53f99b620d",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17366969011851736696900856_bc60447b35.svg"
+    },
+    {
+      "path": "assets/images/17366969422741736696940648_9286bc5538.svg",
+      "size": 9374,
+      "sha256": "71092b3de2595453f69a0f15150135a65b28802ef3cdcab241b5f27c666b08d6",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17366969422741736696940648_9286bc5538.svg"
+    },
+    {
+      "path": "assets/images/17366969522201736696951875_3f8f93c74c.svg",
+      "size": 3217,
+      "sha256": "306f208400323ecd1a92a85e954ef9042e425b6188b70545d2c76a72660646df",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17366969522201736696951875_3f8f93c74c.svg"
+    },
+    {
+      "path": "assets/images/17667288130901766728812765_a0030a1291.svg",
+      "size": 748,
+      "sha256": "4a4530af19692f5faa23fce1b298f73a749943697cd89ede81661714dc198fa4",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667288130901766728812765_a0030a1291.svg"
+    },
+    {
+      "path": "assets/images/17667289426221766728942352_4a48b8068c.svg",
+      "size": 748,
+      "sha256": "26489d6735395f3f41162f6556f495c8c474856c57320fb364e8b08f8756386d",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667289426221766728942352_4a48b8068c.svg"
+    },
+    {
+      "path": "assets/images/17667289575911766728957311_9a39ac9283.svg",
+      "size": 748,
+      "sha256": "d94382e6d5ef8dc4934495b632bfc0507d7ca9c61a37c12a6d88d5056c57a929",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667289575911766728957311_9a39ac9283.svg"
+    },
+    {
+      "path": "assets/images/17667289752171766728974945_925829888e.svg",
+      "size": 748,
+      "sha256": "d41b12c81d3688e3412a9cca0f909a57fadd7a8a6ea7ef657ea8980349d2341f",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667289752171766728974945_925829888e.svg"
+    },
+    {
+      "path": "assets/images/17667314452711766731445003_ad2896a644.svg",
+      "size": 5110,
+      "sha256": "b6582548b46080f293f8bb77f23bf5e08adb1757e450ec77422a26158fc6e957",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667314452711766731445003_ad2896a644.svg"
+    },
+    {
+      "path": "assets/images/17667314596711766731459421_e6f01b46d3.svg",
+      "size": 5065,
+      "sha256": "7f68aa5b23c44c9c0e9b2edf43ea576fba646e7b6ecf37db328a8b88fbdde089",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667314596711766731459421_e6f01b46d3.svg"
+    },
+    {
+      "path": "assets/images/17667315065501766731506310_731559cd82.svg",
+      "size": 6798,
+      "sha256": "e8fb6b91eb43a373d6cfe94a8ef3fb1d26b9c8c9c09308fd67adb32f59d957e6",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667315065501766731506310_731559cd82.svg"
+    },
+    {
+      "path": "assets/images/17667315155711766731515340_ffa005c6dd.svg",
+      "size": 6799,
+      "sha256": "c13c892179e744011c566990b4b63f4d5b15740405cc0e91971a9437b7ae0a47",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667315155711766731515340_ffa005c6dd.svg"
+    },
+    {
+      "path": "assets/images/17667320861081766732085782_dd4f2dabbc.svg",
+      "size": 6987,
+      "sha256": "fea84f3c7d2d3d78bf02083da0bee786cbf27d0dc38f5b6ea8ed8d81c4735276",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667320861081766732085782_dd4f2dabbc.svg"
+    },
+    {
+      "path": "assets/images/17667321082291766732107875_e14a64989b.svg",
+      "size": 7141,
+      "sha256": "ff24f5207914c81b14a7138e8850f8d4362ac65b9b6eddb03e6826d258b1ba97",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667321082291766732107875_e14a64989b.svg"
+    },
+    {
+      "path": "assets/images/17667335231731766733522780_6a47556339.svg",
+      "size": 1140,
+      "sha256": "5fdda39d5a04a6c4e0de4a1a067d30622a91def1299b4ec633aeb5542a61fbca",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667335231731766733522780_6a47556339.svg"
+    },
+    {
+      "path": "assets/images/17667377955051766737795215_886f8a9584.svg",
+      "size": 3609,
+      "sha256": "79a0d16f89734244d6d16c26ddf74b8df58705be143c69fe2f9e76bf73fa1b44",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667377955051766737795215_886f8a9584.svg"
+    },
+    {
+      "path": "assets/images/17667379074391766737907213_b2d079a588.svg",
+      "size": 4535,
+      "sha256": "512b1a8ae858ac8fd4d0347d4d16b6c91c6b9d79684fa80f8692be117490ce20",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667379074391766737907213_b2d079a588.svg"
+    },
+    {
+      "path": "assets/images/17667379845471766737984252_fc541753c5.svg",
+      "size": 3346,
+      "sha256": "6529edb28ee872ef4978fe0c47663b832d5e5e985a725e7d1f1bf8b18ed26444",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667379845471766737984252_fc541753c5.svg"
+    },
+    {
+      "path": "assets/images/17667380526561766738052344_1cceb2a21b.svg",
+      "size": 3889,
+      "sha256": "d59cb6ae538ef32caee9a6ef201029bb2decd872c37a4e2f6170190fa26150a9",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667380526561766738052344_1cceb2a21b.svg"
+    },
+    {
+      "path": "assets/images/17667380695271766738069192_17a5ec870e.svg",
+      "size": 1924,
+      "sha256": "7e3172a6d79bd89da382cf0f09f80eed03fef17585eba6dda08c091e0f129070",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667380695271766738069192_17a5ec870e.svg"
+    },
+    {
+      "path": "assets/images/17667381367111766738136465_c590d2c16b.svg",
+      "size": 4114,
+      "sha256": "7799249f9802335600bacc7ee7117d37f7b51ba415b17b2ef50bfb50de61cc25",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667381367111766738136465_c590d2c16b.svg"
+    },
+    {
+      "path": "assets/images/17667381586701766738158361_0b9d9fd0ba.svg",
+      "size": 3889,
+      "sha256": "195a119689cda34cf432c4f14d85e0c9ef0be177b8122ee1db597b010f39355b",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667381586701766738158361_0b9d9fd0ba.svg"
+    },
+    {
+      "path": "assets/images/17667381763721766738176113_cfca5b9db3.svg",
+      "size": 4114,
+      "sha256": "b6bca51fa6027b7f40381e66afcc27259ab410b2753f99de07266f9819e77e36",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667381763721766738176113_cfca5b9db3.svg"
+    },
+    {
+      "path": "assets/images/17667382153511766738215069_b95457e657.svg",
+      "size": 6027,
+      "sha256": "750bc8c99811a3d87d865c3c2bd441710dd3825ff483389fe23c9521ef14f04e",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667382153511766738215069_b95457e657.svg"
+    },
+    {
+      "path": "assets/images/17667382358811766738235641_ed9a5eb3d7.svg",
+      "size": 3609,
+      "sha256": "51a7345edf8e1d2c5d9fb8e2cb98c0bffcc3d291938cda86bb1b889e4a80ebda",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667382358811766738235641_ed9a5eb3d7.svg"
+    },
+    {
+      "path": "assets/images/17667382691331766738265642_da10271359.svg",
+      "size": 6774,
+      "sha256": "5a457b95ba04f07a35eef02a1069074f8dff2161009a05c6803503cc861186ad",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667382691331766738265642_da10271359.svg"
+    },
+    {
+      "path": "assets/images/17667382888951766738288613_4a12db8b67.svg",
+      "size": 3889,
+      "sha256": "4da8f15beba90af3721e711a2d794afadbf2612ca23dfd964cae083b3f292df9",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667382888951766738288613_4a12db8b67.svg"
+    },
+    {
+      "path": "assets/images/17667383778831766738377619_61e77ebc46.svg",
+      "size": 3299,
+      "sha256": "b23d1c59bf63e23ded254c3989d758dc8d09859faede3bfef52fe6569581ff08",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667383778831766738377619_61e77ebc46.svg"
+    },
+    {
+      "path": "assets/images/17667383957641766738395499_6ac1afbaea.svg",
+      "size": 6027,
+      "sha256": "d87ce542daa55e701bdfed030fd70b1ff63ae6701dfcc2edc0da360d09c06fee",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667383957641766738395499_6ac1afbaea.svg"
+    },
+    {
+      "path": "assets/images/17667384644231766738464169_bdbc065c82.svg",
+      "size": 3772,
+      "sha256": "ccfdc86ad5d6a0a8af81a7e48568ce25e20ac540f419fd3dbc9ecc854c3a8011",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667384644231766738464169_bdbc065c82.svg"
+    },
+    {
+      "path": "assets/images/17667384885301766738488308_f20c92bf75.svg",
+      "size": 1924,
+      "sha256": "7104d2206c22a75108b96f935b367f4b2f5c75f6eb23a9fc623ddf708582ce63",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667384885301766738488308_f20c92bf75.svg"
+    },
+    {
+      "path": "assets/images/17667385022441766738501762_255c037321.svg",
+      "size": 4535,
+      "sha256": "e2d2f3fe107f4d323f1cf0825d0cb0ce70de6b514f053e342919ae1cde2945a7",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667385022441766738501762_255c037321.svg"
+    },
+    {
+      "path": "assets/images/17667385220301766738515992_4a9f0b803d.svg",
+      "size": 3609,
+      "sha256": "4889d4a43caa3beff56a13493781ff330636b3a29e8a394b3c7d034d3bb035fa",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667385220301766738515992_4a9f0b803d.svg"
+    },
+    {
+      "path": "assets/images/17667385528271766738552559_2f19a44120.svg",
+      "size": 3609,
+      "sha256": "16f7bce1eb41472d9e85cb20f172d4d4e0f3d745ad606b9865c1795312604fa2",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667385528271766738552559_2f19a44120.svg"
+    },
+    {
+      "path": "assets/images/17667386011551766738600875_6ca1775530.svg",
+      "size": 3548,
+      "sha256": "50f66c2df82e2a4ebb4842e7300c9b49654e285f28d6140105a5be946c9716c2",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667386011551766738600875_6ca1775530.svg"
+    },
+    {
+      "path": "assets/images/17667386178411766738617569_e321542391.svg",
+      "size": 4114,
+      "sha256": "ed8dd2580cfc7e6b50f17e407a82b596831ff9aa4ffbe8763dd86e551da73086",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667386178411766738617569_e321542391.svg"
+    },
+    {
+      "path": "assets/images/17667386442451766738643968_3750c092d7.svg",
+      "size": 2120,
+      "sha256": "1eb24ba97d297199b2d2b45f78942efd3e4e0d50e6551f3747de549eb0bfaec6",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667386442451766738643968_3750c092d7.svg"
+    },
+    {
+      "path": "assets/images/17667386585561766738658337_ed96240659.svg",
+      "size": 6027,
+      "sha256": "34b5efb367e65ec3d8f4c2a0281e303c7d06a67f1bbfe4092b3a0a8b3d6956d6",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667386585561766738658337_ed96240659.svg"
+    },
+    {
+      "path": "assets/images/17667386764711766738676239_45ba1071dd.svg",
+      "size": 1924,
+      "sha256": "ad0e0df6c5db2cff60398c0a852610ed93aa21777ca7f793de37656216c079d9",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667386764711766738676239_45ba1071dd.svg"
+    },
+    {
+      "path": "assets/images/17667386866111766738686274_40586e82ee.svg",
+      "size": 4535,
+      "sha256": "a6420dcc41d7a41408c06c31b2a38a41e8cf278fd83185b4cc97f0acd95985e1",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667386866111766738686274_40586e82ee.svg"
+    },
+    {
+      "path": "assets/images/17667387038661766738703463_d2345468b1.svg",
+      "size": 2120,
+      "sha256": "30bae0ed1463d40d7b8100acaccf1d0a0056b7d61c603067aa9f265e8e774ade",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667387038661766738703463_d2345468b1.svg"
+    },
+    {
+      "path": "assets/images/17667387252921766738724982_4e1c4a9b0e.svg",
+      "size": 6027,
+      "sha256": "5c3e84dd6997ecbd086d4a2287fabdc321bbb131dfe90db75250e68382e99c7e",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667387252921766738724982_4e1c4a9b0e.svg"
+    },
+    {
+      "path": "assets/images/17667387363911766738735997_0d9b7d1c41.svg",
+      "size": 1924,
+      "sha256": "de569980dd3f422e653c30c22ff6ab6f7f053aec242bcbac677a106968a72644",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667387363911766738735997_0d9b7d1c41.svg"
+    },
+    {
+      "path": "assets/images/17667387609631766738758142_6678c2cbe2.svg",
+      "size": 2120,
+      "sha256": "923fa5116b44886bb941b4b945e461a8b768d556434ee9bbf3547d31c5239560",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667387609631766738758142_6678c2cbe2.svg"
+    },
+    {
+      "path": "assets/images/17667387838441766738783485_5d1221c3fb.svg",
+      "size": 4258,
+      "sha256": "971575271f76b2af78faace03e15c5377f435bc9fb85767feac14cfc58e4470f",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667387838441766738783485_5d1221c3fb.svg"
+    },
+    {
+      "path": "assets/images/17667387994041766738799091_2c7726b360.svg",
+      "size": 3609,
+      "sha256": "725b39d8d55802870ceb46724c1e97c9e1cbcfa92be5e96e9bdfdc1cdc3b495a",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667387994041766738799091_2c7726b360.svg"
+    },
+    {
+      "path": "assets/images/17667388119321766738811604_dcc452ba96.svg",
+      "size": 3548,
+      "sha256": "d4d1197f08a92dcbe18334f9603bf4a001d33b15efd58fd027f61dab9b377d68",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667388119321766738811604_dcc452ba96.svg"
+    },
+    {
+      "path": "assets/images/17667388230371766738822714_30f0c3f712.svg",
+      "size": 2120,
+      "sha256": "8ae5d83b5fb192da4bf82793479218088b81ce50f3f78d702aec99cda6cbecd5",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667388230371766738822714_30f0c3f712.svg"
+    },
+    {
+      "path": "assets/images/17667388571351766738856863_22fba46632.svg",
+      "size": 4258,
+      "sha256": "15e8592240db1ca5f6ab808fcc1b832a1eae3312f0fab83edb2acaad63a807d3",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667388571351766738856863_22fba46632.svg"
+    },
+    {
+      "path": "assets/images/17667388696211766738869331_31c590d93c.svg",
+      "size": 6027,
+      "sha256": "79205f5d6c99c0b561bca093cbcfafa63c7732ec1c037076e26d9d43cfd12bf6",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667388696211766738869331_31c590d93c.svg"
+    },
+    {
+      "path": "assets/images/17667388865801766738886295_7b9e10e7fa.svg",
+      "size": 3772,
+      "sha256": "ffbdc97e9305dd44bb74a15710a72108f7a1aaec95b2d0ae6bd21d9efd75db62",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667388865801766738886295_7b9e10e7fa.svg"
+    },
+    {
+      "path": "assets/images/17667389091611766738908866_f0eac7051c.svg",
+      "size": 1924,
+      "sha256": "28f8f3a1b6c1be0d9c712f41ed578ad4f68598f243750baa795caaf9ca46c8aa",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667389091611766738908866_f0eac7051c.svg"
+    },
+    {
+      "path": "assets/images/17667389260831766738925812_5bc176841d.svg",
+      "size": 4535,
+      "sha256": "5405757dc582294f18c0c5d3398d0422b2f5183be9f107c80046fa3b7e4130e7",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667389260831766738925812_5bc176841d.svg"
+    },
+    {
+      "path": "assets/images/17667389354921766738935213_0efb6542d2.svg",
+      "size": 3609,
+      "sha256": "c62f4a95cec86b97b6d172af5a2866cb769ccec491d192fbfc0a9dfa04a42329",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667389354921766738935213_0efb6542d2.svg"
+    },
+    {
+      "path": "assets/images/17667389577321766738957455_49f829626b.svg",
+      "size": 4258,
+      "sha256": "7c3fe1cfec10159227ade4133669d2b2f44117cc59acf3c125229a1354c0460d",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667389577321766738957455_49f829626b.svg"
+    },
+    {
+      "path": "assets/images/17667389895161766738989254_3a4dda2bef.svg",
+      "size": 4114,
+      "sha256": "c80d41a2238833379fd43b0e4164544929505044f489ea5ad87bd251274d8391",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667389895161766738989254_3a4dda2bef.svg"
+    },
+    {
+      "path": "assets/images/17667390010491766739000746_1944c50924.svg",
+      "size": 1924,
+      "sha256": "e275cea7f36384551e49a364ac628917f4c7696fc1584c2d248a403fc899acad",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667390010491766739000746_1944c50924.svg"
+    },
+    {
+      "path": "assets/images/17667390157321766739015475_986af77bf6.svg",
+      "size": 4535,
+      "sha256": "04da7cd089cd68f50683df7cfa59b6ef343ecdedcbd59c78f78b17bf0346ded5",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667390157321766739015475_986af77bf6.svg"
+    },
+    {
+      "path": "assets/images/17667390404811766739040220_a851e13915.svg",
+      "size": 4114,
+      "sha256": "1b78739f37aee39601678b7519bb5d2e49f7049f10fe1606ca643a6cdfb93065",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667390404811766739040220_a851e13915.svg"
+    },
+    {
+      "path": "assets/images/17667390546391766739054349_af8eaeb99d.svg",
+      "size": 4238,
+      "sha256": "59944a7b748aa45a28e43341f809bb801c5c23d3cd6e02b38ce66ddf8864b985",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667390546391766739054349_af8eaeb99d.svg"
+    },
+    {
+      "path": "assets/images/17667392792341766739278692_c59f11781d.svg",
+      "size": 3049,
+      "sha256": "6ccc2e800834c3bef142dbcfdb20deddec1e7fba5017d195b03f9884a05cdbcb",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667392792341766739278692_c59f11781d.svg"
+    },
+    {
+      "path": "assets/images/17667392971771766739296866_6e896b3e4d.svg",
+      "size": 4258,
+      "sha256": "8ac6b11dd2573c6eb611067f9f221f5a996417514de5047c890d7449dc8d9353",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667392971771766739296866_6e896b3e4d.svg"
+    },
+    {
+      "path": "assets/images/17667393210701766739318911_a901d0ab52.svg",
+      "size": 4238,
+      "sha256": "bca105ba2407ccca0bc00ad18e6b4640f5b3bc7a588b4b0f62eb0d091ad779c0",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667393210701766739318911_a901d0ab52.svg"
+    },
+    {
+      "path": "assets/images/17667393290301766739328713_e45fab0db6.svg",
+      "size": 4114,
+      "sha256": "95784872ba20ab1d1a4ccd67dc8cadded6c9e7756c2aaa0d8d7ba8b91b0729b5",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667393290301766739328713_e45fab0db6.svg"
+    },
+    {
+      "path": "assets/images/17667393339931766739333665_a6137d2e1f.svg",
+      "size": 4114,
+      "sha256": "25c2c085bd44bc009b4881ffa446074344898afb06045afe80b67fef0aee3603",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667393339931766739333665_a6137d2e1f.svg"
+    },
+    {
+      "path": "assets/images/17667393514771766739349460_37ff081d60.svg",
+      "size": 4238,
+      "sha256": "0eaf630381d61a1d4686525db834cf0d6313e18dfe2c6b4098d670a94b74015f",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667393514771766739349460_37ff081d60.svg"
+    },
+    {
+      "path": "assets/images/17667393569361766739356070_dc9d23b547.svg",
+      "size": 4238,
+      "sha256": "5ac6ed9f40bba979c19de4e10345cb8b9244d3a3a6e7ca10cf9d276b97cc5ca8",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667393569361766739356070_dc9d23b547.svg"
+    },
+    {
+      "path": "assets/images/17667393725711766739372340_a4ef7ad832.svg",
+      "size": 4238,
+      "sha256": "024855399cd7b655cb3ab7b0b76a4e806af80f323eb46bb7d0b8dc4c68abf02b",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17667393725711766739372340_a4ef7ad832.svg"
+    },
+    {
+      "path": "assets/images/17668986131381766898612844_44aa6b69b1.svg",
+      "size": 13185,
+      "sha256": "48bb3c69687e48f5fe33533e7ca6efadcd03c56e4f87285d2b86e2d8797cb154",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17668986131381766898612844_44aa6b69b1.svg"
+    },
+    {
+      "path": "assets/images/17668986407071766898640460_e57330c327.svg",
+      "size": 13201,
+      "sha256": "7c4d1c1ce89885e96be39027ff3c8fae909493ddaada3a17b8db262373ca8f33",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17668986407071766898640460_e57330c327.svg"
+    },
+    {
+      "path": "assets/images/17669086181491766908617771_d62d31998d.svg",
+      "size": 12284,
+      "sha256": "16b0a53825b6246040d655f8c9ab66400e69345b064b7c01cc35a3778f46cbe1",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17669086181491766908617771_d62d31998d.svg"
+    },
+    {
+      "path": "assets/images/17669087149211766908714554_8a6acc4163.svg",
+      "size": 12763,
+      "sha256": "35eb1cc2c6524a444a6695109cf29d7ff2dd92e23f6294402c646dd9d461f32b",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17669087149211766908714554_8a6acc4163.svg"
+    },
+    {
+      "path": "assets/images/17669087963281766908795909_11dd78df82.svg",
+      "size": 14997,
+      "sha256": "f38bd721520f97679c77608a51ac6bc83ad06920b7640077fcf415e6bd620ccd",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17669087963281766908795909_11dd78df82.svg"
+    },
+    {
+      "path": "assets/images/17669088395491766908839206_3f2e4efccd.svg",
+      "size": 15508,
+      "sha256": "13d1e6505bf95464164e67fe3793c301fc49c58bed4ae6f022dc33a2dd4823de",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17669088395491766908839206_3f2e4efccd.svg"
+    },
+    {
+      "path": "assets/images/17669088661591766908865741_cf547be6f5.svg",
+      "size": 12678,
+      "sha256": "d21e9b4a79a993850863b94a7829f9257e4e2a8d36a18220e5225f4cfa5f2af6",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17669088661591766908865741_cf547be6f5.svg"
+    },
+    {
+      "path": "assets/images/17669088833681766908882948_85fe22df53.svg",
+      "size": 12680,
+      "sha256": "8edd8c8d490f6811f4294e48c7a159e16594763b85d70bd7c11a3db2350aba7a",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/17669088833681766908882948_85fe22df53.svg"
+    },
+    {
+      "path": "assets/images/F32A9JEXZJ.jpg",
+      "size": 412186,
+      "sha256": "92b809ca321390ce8858f4c8b42c2c52688fdcced7ff0c90b4532ed049f22708",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/F32A9JEXZJ.jpg"
+    },
+    {
+      "path": "assets/images/F35Z3CE5YC.jpg",
+      "size": 160397,
+      "sha256": "74a3408b584ecdba2e0cbe854f297c1c7961670db72b6a9c6f3f898607a21a3d",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/F35Z3CE5YC.jpg"
+    },
+    {
+      "path": "assets/images/F37KLJE5ZC.jpg",
+      "size": 153300,
+      "sha256": "c051f6b2f1b74fd319cd99da5822eea48456397c94bb485fae5624371ba19016",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/F37KLJE5ZC.jpg"
+    },
+    {
+      "path": "assets/images/F37TNJEXYJ.jpg",
+      "size": 1132953,
+      "sha256": "6551a77e42ceac32f9c607892db4213375c0092846ddf7e5f4a36b58527dd414",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/F37TNJEXYJ.jpg"
+    },
+    {
+      "path": "assets/images/F385PCE5YC.jpg",
+      "size": 678563,
+      "sha256": "b04039618d1e3d5a452840b5882abff1cbd974c1ea5cd6bf3c92d3b14e935869",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/F385PCE5YC.jpg"
+    },
+    {
+      "path": "assets/images/F3ANS23U3J.jpg",
+      "size": 133526,
+      "sha256": "0fdf93ee4c9e50d62e4838198fb8dcf42b6d5ca35465dee55c6ec67e40eec54a",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/F3ANS23U3J.jpg"
+    },
+    {
+      "path": "assets/images/F3ASGK6J45ZJ.jpg",
+      "size": 518034,
+      "sha256": "deab4ad35728efdba2e7ead3ff8bee262434efa8c4e9578bed429cebd2e51a55",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/F3ASGK6J45ZJ.jpg"
+    },
+    {
+      "path": "assets/images/F3BL8CE5YC.jpg",
+      "size": 615463,
+      "sha256": "fd7b22e14656c9e41be2e5dd1b5132840db85be4ae26ab10563bd9887e155a8d",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/F3BL8CE5YC.jpg"
+    },
+    {
+      "path": "assets/images/F3C57FPE5YJ.jpg",
+      "size": 17561,
+      "sha256": "0ba2e14e1e2599f6d560fef13a0cedada55ee1b85dd918dd9a0f1e51d2257019",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/F3C57FPE5YJ.jpg"
+    },
+    {
+      "path": "assets/images/F3C64JE5ZJ.jpg",
+      "size": 345738,
+      "sha256": "5ac49caf9781f7bf0113705a6af5478d503457510ef3d25ad726e57c09cbb62d",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/F3C64JE5ZJ.jpg"
+    },
+    {
+      "path": "assets/images/F3CNBC45YC.jpg",
+      "size": 636887,
+      "sha256": "33d24d5deac14c8fb6bc1b433c7349b749d679ed2e6686978a514b605aaac945",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/F3CNBC45YC.jpg"
+    },
+    {
+      "path": "assets/images/F3CYYFJ45ZJ.jpg",
+      "size": 270212,
+      "sha256": "182c16300e9407e2b1ac57e6f2b60bd15c632bfa229986e1448a3e19bd8674a1",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/F3CYYFJ45ZJ.jpg"
+    },
+    {
+      "path": "assets/images/F3DJ2C4XZC.jpg",
+      "size": 1145499,
+      "sha256": "9a8e801b9c4e2a0ca74ce0e0a9e7fe7648d2d74f165ddf3d3c54e5b100d2c9ca",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/F3DJ2C4XZC.jpg"
+    },
+    {
+      "path": "assets/images/F3H27J4XZJ.jpg",
+      "size": 129275,
+      "sha256": "99cf053c0eb0d3bd51df8af9257bd3ab950bf69dc9898cd936e4974ce853612d",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/F3H27J4XZJ.jpg"
+    },
+    {
+      "path": "assets/images/F3H9BCEXZJ.jpg",
+      "size": 551232,
+      "sha256": "f4a1ea783d948e4f645aed473adb276276deca21bb367a0cbe92092019bcd169",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/F3H9BCEXZJ.jpg"
+    },
+    {
+      "path": "assets/images/F3H9LK45YJ.jpg",
+      "size": 332006,
+      "sha256": "53349b0cf1efe7bcd2e83d8b9480527c2ebb26d134c8c1be3b7a4ed9b7d91c01",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/F3H9LK45YJ.jpg"
+    },
+    {
+      "path": "assets/images/F3JC6DJ45YJ.jpg",
+      "size": 126686,
+      "sha256": "cea64a89df36fce19889c5f2772eef26cccfbf16eb6d2b931393d741e7a07d7f",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/F3JC6DJ45YJ.jpg"
+    },
+    {
+      "path": "assets/images/F3L5F4KG3C.jpg",
+      "size": 115651,
+      "sha256": "d257f5302cb228ddd1b83be4bcec0b7e6ca083d21c33e557f5b65253c4d4af37",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/F3L5F4KG3C.jpg"
+    },
+    {
+      "path": "assets/images/F3LWUC45ZC.jpg",
+      "size": 106846,
+      "sha256": "893830eb9b30dc81bedf7dbb51dbd28f39205901b8578f235892dc9c4ed866ac",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/F3LWUC45ZC.jpg"
+    },
+    {
+      "path": "assets/images/F3MJWLCZE5YJ.jpg",
+      "size": 2051526,
+      "sha256": "1bcc1c5686e3fa1190a04548635a5d43c709792f304b49cffe0fc989b20e65df",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/F3MJWLCZE5YJ.jpg"
+    },
+    {
+      "path": "assets/images/F3NJ23EXZJ.jpg",
+      "size": 346573,
+      "sha256": "cf5173110aa850ba12d910c4b20db26f0adc691e36393acab213b4883b12b33b",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/F3NJ23EXZJ.jpg"
+    },
+    {
+      "path": "assets/images/F3Q24V5WYC.jpg",
+      "size": 259895,
+      "sha256": "7c3bb971b8ddc798fb69ff2dfdec30866a45ccfb41359f607b93e72c4fa439c0",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/F3Q24V5WYC.jpg"
+    },
+    {
+      "path": "assets/images/F3RJDC4XYC.jpg",
+      "size": 195430,
+      "sha256": "e173dabccf37eb15064db8dda2eac31ed8ba340a2a2707b06deb9f811c0f8954",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/F3RJDC4XYC.jpg"
+    },
+    {
+      "path": "assets/images/F3RR3JEXYC.jpg",
+      "size": 207629,
+      "sha256": "05dfa9c1d521f1b1419007e4c06c69da16ea32f0fc952052c220ebfab12a8f9e",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/F3RR3JEXYC.jpg"
+    },
+    {
+      "path": "assets/images/F3S5W4KGKC.jpg",
+      "size": 228645,
+      "sha256": "a5b203f1a783072e820cff998f7e2a6789f7936cedd25970ce4c68972cc0110b",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/F3S5W4KGKC.jpg"
+    },
+    {
+      "path": "assets/images/F3W33VAQYJ.png",
+      "size": 72767,
+      "sha256": "64cab613d14f646255eb41bd0e3ab5fecc57c8070030d48f698b8699f585e88b",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/F3W33VAQYJ.png"
+    },
+    {
+      "path": "assets/images/F3WGLC4XZC.jpg",
+      "size": 296580,
+      "sha256": "1c3213fb236a1424c083570d089af46a70439abdb0ac7d9ed96e5e41203fbde5",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/F3WGLC4XZC.jpg"
+    },
+    {
+      "path": "assets/images/F3ZWYY4XYJ.jpg",
+      "size": 95589,
+      "sha256": "25c9cb1b0f37d2909c990ade57cd8f057ed6bb6722428b3814df768708139d6a",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/F3ZWYY4XYJ.jpg"
+    },
+    {
+      "path": "assets/images/FK2BQC4XZC.jpg",
+      "size": 409628,
+      "sha256": "eeeb73a966117e21e8da4ac71c31678447ce2a67217982e00a6c0725c1b94299",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FK2BQC4XZC.jpg"
+    },
+    {
+      "path": "assets/images/FK3XJZ4XYC.jpg",
+      "size": 1191424,
+      "sha256": "4e3cc8a3d077cb03648107016c022fb04dc34b148eb4fdd2c99a165d178031ef",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FK3XJZ4XYC.jpg"
+    },
+    {
+      "path": "assets/images/FK48NJE5YC.jpg",
+      "size": 483641,
+      "sha256": "0803bd6a5aef30d7ea4ccca4b53c2461e1c0d8d5b8fcae00ee3eeaaac6169d1a",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FK48NJE5YC.jpg"
+    },
+    {
+      "path": "assets/images/FK4DCCE5ZC.jpg",
+      "size": 187262,
+      "sha256": "7f095b3396a9a2780b279234ee4c9f906edd14c7310e0a7945aeb84e3162e740",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FK4DCCE5ZC.jpg"
+    },
+    {
+      "path": "assets/images/FK6QAZE5ZJ.jpg",
+      "size": 1013030,
+      "sha256": "a0f54a463575140b6a561b570d338e5a2377b226da86afdf024b0186c6da1f54",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FK6QAZE5ZJ.jpg"
+    },
+    {
+      "path": "assets/images/FK7947XRJJ.jpg",
+      "size": 101296,
+      "sha256": "ef44b01379cb9a721011626403d9f25fff82a24341dcf2425430ec5316e3d666",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FK7947XRJJ.jpg"
+    },
+    {
+      "path": "assets/images/FK86JZEXZJ.jpg",
+      "size": 1322035,
+      "sha256": "22a05968a765a9db407ad975f7036873a3b9e111fe430073d45bffeae51216c3",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FK86JZEXZJ.jpg"
+    },
+    {
+      "path": "assets/images/FK9BEJ4XZC.jpg",
+      "size": 275521,
+      "sha256": "76b95f23e7a9fc7119d8d9780609b3009a8368e6f624883e20875204f43a0f8c",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FK9BEJ4XZC.jpg"
+    },
+    {
+      "path": "assets/images/FK9GEJEXYJ.jpg",
+      "size": 148248,
+      "sha256": "b0438c3b63d497054a06d3322f633d8b1ddfd5534b2f3c823859a6d9fcdbbd01",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FK9GEJEXYJ.jpg"
+    },
+    {
+      "path": "assets/images/FKA7DCEXYJ.jpg",
+      "size": 479400,
+      "sha256": "4069a0ab8f6c27498cbb378ff3d90abf818b4b7523629ef82b8f210ba8d35d77",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FKA7DCEXYJ.jpg"
+    },
+    {
+      "path": "assets/images/FKA84JEXZJ.jpg",
+      "size": 124529,
+      "sha256": "fd6446be6cbf9fad26e267d29547a828f3cd28ddf1afbdcddfaa9009cd4f944f",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FKA84JEXZJ.jpg"
+    },
+    {
+      "path": "assets/images/FKAVCZ4XZC.jpg",
+      "size": 2112808,
+      "sha256": "205b94a31d91392bd8b401163b2abb9fc0c35825a103495c36daee8bf86265df",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FKAVCZ4XZC.jpg"
+    },
+    {
+      "path": "assets/images/FKD523E5YC.jpg",
+      "size": 254357,
+      "sha256": "a89ad95ba19e38bda86e9a716af4cfd57d40ea2eec03298f4aaa2c4b3ae2ecb7",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FKD523E5YC.jpg"
+    },
+    {
+      "path": "assets/images/FKJ4S23U3C.jpg",
+      "size": 127647,
+      "sha256": "15a3ae7f1d9e0dafcbe19b04da98c1e553bace4f7e616fc7c5821d4ffd76a977",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FKJ4S23U3C.jpg"
+    },
+    {
+      "path": "assets/images/FKJJWJY4XYJ.jpg",
+      "size": 761509,
+      "sha256": "c796f0b403b4c4f2eb7677d7567c17bb8da4cdaa9004ffd0500a947bdcaf535e",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FKJJWJY4XYJ.jpg"
+    },
+    {
+      "path": "assets/images/FKJQQ2J4XZJ.jpg",
+      "size": 265896,
+      "sha256": "7bbefd6324937031a2d818469ce0099f386afcbe4ae1b54f43287bc04cfd8671",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FKJQQ2J4XZJ.jpg"
+    },
+    {
+      "path": "assets/images/FKJVPJ4XYC.jpg",
+      "size": 560995,
+      "sha256": "e1342ec1db92a80d4c00cb6350e9a6ceca0e220921d0eb577cbdba4cd0868b49",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FKJVPJ4XYC.jpg"
+    },
+    {
+      "path": "assets/images/FKK4JHN5YJ.jpg",
+      "size": 144234,
+      "sha256": "5a8f2ad78644cc1921f5efac64a7847f26b70d464e49ea2baf0981a7529189cd",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FKK4JHN5YJ.jpg"
+    },
+    {
+      "path": "assets/images/FKLVDJ4XZJ.jpg",
+      "size": 354713,
+      "sha256": "2c192bd48d6c18d086012c6753521678929880783c363fb9a691ef53959174ee",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FKLVDJ4XZJ.jpg"
+    },
+    {
+      "path": "assets/images/FKM3Q23GKJ.jpg",
+      "size": 41959,
+      "sha256": "7047123f08f55feed4f2555bd0a2d18b3a9649da3744698d8c24a9702c20eea1",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FKM3Q23GKJ.jpg"
+    },
+    {
+      "path": "assets/images/FKMA4JEXYC.jpg",
+      "size": 171596,
+      "sha256": "d198bff8bfaa3cd9ddd29f4754f9066ff0278da5d3a22ec7d496deddb46dd2c8",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FKMA4JEXYC.jpg"
+    },
+    {
+      "path": "assets/images/FKQDPJEXYC.jpg",
+      "size": 747214,
+      "sha256": "67e218a64003ea562ce1c9595fa657d0c9cd84518b77771cdeebfdfdcd365c44",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FKQDPJEXYC.jpg"
+    },
+    {
+      "path": "assets/images/FKRZDC45ZC.jpg",
+      "size": 108828,
+      "sha256": "cf53f917ffceb1476593d5fe42a9970489f177786d6106e13b485132affe7a18",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FKRZDC45ZC.jpg"
+    },
+    {
+      "path": "assets/images/FKSA7CE5ZJ.jpg",
+      "size": 377676,
+      "sha256": "67671ad57d4cae9dc7e281109bc0c306663bedd93145786609924b6de3ce4369",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FKSA7CE5ZJ.jpg"
+    },
+    {
+      "path": "assets/images/FKSHCC45ZJ.jpg",
+      "size": 652332,
+      "sha256": "637d2d3f98affef5c9ec96d03410a292de4efa7b4f7e6e25def332019983091c",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FKSHCC45ZJ.jpg"
+    },
+    {
+      "path": "assets/images/FKT75725YC.jpg",
+      "size": 666029,
+      "sha256": "84e09c0c994cf14731ca74a4828623385db8c84be3feb68b32f62547c0f4c1ed",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FKT75725YC.jpg"
+    },
+    {
+      "path": "assets/images/FKTY93EXZC.jpg",
+      "size": 129547,
+      "sha256": "ef8c693414e5fd6d8b4ba231a727efcbd2e87e8d77ab5a6810748ac0e5d12acb",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FKTY93EXZC.jpg"
+    },
+    {
+      "path": "assets/images/FKURPJE5YJ.jpg",
+      "size": 484492,
+      "sha256": "d4e5030f8dd143d1a2e0034a1fb0c31c2bcceeea949f249ba3194cc7f1244c14",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FKURPJE5YJ.jpg"
+    },
+    {
+      "path": "assets/images/FKVBGJEXYJ.jpg",
+      "size": 161854,
+      "sha256": "87a91b28efee3384dc2b2b182a0777968c01f7afcbb383ad17065b3355f2ca70",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FKVBGJEXYJ.jpg"
+    },
+    {
+      "path": "assets/images/FKWFJCEXYC.jpg",
+      "size": 222397,
+      "sha256": "c873958369bdcb9d8a1a80f20b253047ed77837accd322c601f83d774729c044",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FKWFJCEXYC.jpg"
+    },
+    {
+      "path": "assets/images/FKXFSZE5YC.jpg",
+      "size": 359997,
+      "sha256": "f7827bf42873707e5026f48ebc12da41f587143f69399663acc879dcd98c5c2b",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FKXFSZE5YC.jpg"
+    },
+    {
+      "path": "assets/images/FKXNEC45ZJ.jpg",
+      "size": 430258,
+      "sha256": "02486093a873490b2f0a7f252f95aa8a4e9be3b4abc76e0cc6b8c3b9e0dddbfa",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FKXNEC45ZJ.jpg"
+    },
+    {
+      "path": "assets/images/FKYDQHC45ZJ.jpg",
+      "size": 470796,
+      "sha256": "ab402ae8ea24a625d94d72df81f5ab7bedcf9db873793750d8282ea17dd32da1",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FKYDQHC45ZJ.jpg"
+    },
+    {
+      "path": "assets/images/FKZ48LJ4XZC.jpg",
+      "size": 224119,
+      "sha256": "b4db71a35de02b4de19e4ba56e40afed2ba8001cc3974a548a059ca14b808303",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/FKZ48LJ4XZC.jpg"
+    },
+    {
+      "path": "assets/images/P32WL3E5YJ.jpg",
+      "size": 598336,
+      "sha256": "bc9a0177a3e5555b35a180d38d0d292fd98647e33de033e8252fa74023517084",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P32WL3E5YJ.jpg"
+    },
+    {
+      "path": "assets/images/P33PPEKU3C.jpg",
+      "size": 119695,
+      "sha256": "7c60881ab65b81fdda88ba224f1458d0142314d1b1e1ef71ee1f5bca45b2c60d",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P33PPEKU3C.jpg"
+    },
+    {
+      "path": "assets/images/P35KE3E5ZC.jpg",
+      "size": 959659,
+      "sha256": "103fb8d1adffa0f766cc26fc42b5864cac8884f1ea87bcae020cb4c2a2e28084",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P35KE3E5ZC.jpg"
+    },
+    {
+      "path": "assets/images/P35TY2KU3J.jpg",
+      "size": 45876,
+      "sha256": "e7ebddd917cde88276258bcc6f5c03bef727c89f27aaed0b8a23a3553ff96a58",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P35TY2KU3J.jpg"
+    },
+    {
+      "path": "assets/images/P379FC4XYC.jpg",
+      "size": 424864,
+      "sha256": "369198d2ab7ad2ee9b933ea065d89e101711e12ba9ca0538d7b21b532d5bb67d",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P379FC4XYC.jpg"
+    },
+    {
+      "path": "assets/images/P38A8JE5ZC.jpg",
+      "size": 473728,
+      "sha256": "80f94ca3205a6b0b9f311bb151567ff98654284f448f09ef6e77a92e3de280ff",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P38A8JE5ZC.jpg"
+    },
+    {
+      "path": "assets/images/P38HL34XZC.jpg",
+      "size": 894367,
+      "sha256": "0bcb65bfcff2f4ad31c6f9ab5a2f3dec28c7a4187dbe682a779880aac58c42ec",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P38HL34XZC.jpg"
+    },
+    {
+      "path": "assets/images/P38L7J4XYJ.jpg",
+      "size": 186453,
+      "sha256": "90be60f34dde3a871ccf72a16fcf87cfd637148a54b200a9b4f59fce33b72f4b",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P38L7J4XYJ.jpg"
+    },
+    {
+      "path": "assets/images/P39QLC45ZC.jpg",
+      "size": 126356,
+      "sha256": "0dbe999c154bc0ee7eee94fa5c949cb25796abeeb35124cd01fd8fe50864dc0b",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P39QLC45ZC.jpg"
+    },
+    {
+      "path": "assets/images/P3DS53ZEXYC.jpg",
+      "size": 1057436,
+      "sha256": "b132a2f98ac9a0baeafbab4142b4c69ae333c2ee086e516ce78c92e03c6c0ac6",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3DS53ZEXYC.jpg"
+    },
+    {
+      "path": "assets/images/P3FRHK4XZC.jpg",
+      "size": 1069339,
+      "sha256": "425abedeb532c895ba8041923654641a030580b25f69eab5c6179cb9d3cf1cb5",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3FRHK4XZC.jpg"
+    },
+    {
+      "path": "assets/images/P3FYW2KU3C.jpg",
+      "size": 95975,
+      "sha256": "41a01754fdf1c2e18d2edb110210d370089f5d757894049a8ebb4fa7ec02f6db",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3FYW2KU3C.jpg"
+    },
+    {
+      "path": "assets/images/P3FZ4CE5ZC.jpg",
+      "size": 423016,
+      "sha256": "67e5a4cd7162950eaa589a2722bdd40c8fc157009248680c77afdac9b6b516ef",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3FZ4CE5ZC.jpg"
+    },
+    {
+      "path": "assets/images/P3GBY23G3J.jpg",
+      "size": 108076,
+      "sha256": "2a54d929291276ac48dfd73489aef330e8f743a1006342291d0aff50a33b6ed6",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3GBY23G3J.jpg"
+    },
+    {
+      "path": "assets/images/P3GR83E5ZC.jpg",
+      "size": 79362,
+      "sha256": "81a16890a6a1f21190aaa8d1f81d63a6423f167862391ce814eb99db97c2d926",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3GR83E5ZC.jpg"
+    },
+    {
+      "path": "assets/images/P3GVWUSWYC.jpg",
+      "size": 634711,
+      "sha256": "cec59accf8fb9c014ddee03d0751cdb602a52bb68fd5364f547a2fc8c4f83cdf",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3GVWUSWYC.jpg"
+    },
+    {
+      "path": "assets/images/P3H98KE5ZC.jpg",
+      "size": 105091,
+      "sha256": "4d5f2200ccc85588b4319200aa77373560b67fd9e4362042b129325b23b932da",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3H98KE5ZC.jpg"
+    },
+    {
+      "path": "assets/images/P3J2JZEXYC.jpg",
+      "size": 1515323,
+      "sha256": "184efb1c7e27fe34312d59182dd8b6a4fb0ad2947f5dfa6bb167accbee67d3fe",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3J2JZEXYC.jpg"
+    },
+    {
+      "path": "assets/images/P3JJ32K4XZC.jpg",
+      "size": 279375,
+      "sha256": "c13c5663f5996b2f7728b4320bea6a6879c8362930cbdaf5675465c671d2bbab",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3JJ32K4XZC.jpg"
+    },
+    {
+      "path": "assets/images/P3KXMC4XZC.jpg",
+      "size": 427239,
+      "sha256": "7c117ac9874c3adad7fa604e04d61deb72d36c87c3277c977d4364c4040f2fb6",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3KXMC4XZC.jpg"
+    },
+    {
+      "path": "assets/images/P3L8QCEXZJ.jpg",
+      "size": 282464,
+      "sha256": "b51a718cf8d0c267227bbd7b7208b403c58f46e402adf0bb2035c99864fb5918",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3L8QCEXZJ.jpg"
+    },
+    {
+      "path": "assets/images/P3LX6JE5ZC.jpg",
+      "size": 289147,
+      "sha256": "80ac7b570a64f074915ca7d862f2382c85f71b336b557f460821852909613c14",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3LX6JE5ZC.jpg"
+    },
+    {
+      "path": "assets/images/P3M53JEXZJ.jpg",
+      "size": 650311,
+      "sha256": "d64953febd323dafae9b9e6921f6cee438ebf8c775e471ae0e7aba666b3dbab7",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3M53JEXZJ.jpg"
+    },
+    {
+      "path": "assets/images/P3MQDJE5YC.jpg",
+      "size": 377509,
+      "sha256": "7758db568516e4c99df402d7a20cdf9d450e93c5eecfcb80db9e567c4e562db5",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3MQDJE5YC.jpg"
+    },
+    {
+      "path": "assets/images/P3N4C2KGKC.jpg",
+      "size": 144430,
+      "sha256": "d098cf557a60b5b61f42a0b1074816a64f9831bb6b76ce25d4384e796df763fe",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3N4C2KGKC.jpg"
+    },
+    {
+      "path": "assets/images/P3PL4K45YC.jpg",
+      "size": 106179,
+      "sha256": "a34de57fcc58bced70bc448b3796d57e74f26b715d52382c1f4cf75e7f89c43d",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3PL4K45YC.jpg"
+    },
+    {
+      "path": "assets/images/P3QU8C45YJ.jpg",
+      "size": 552810,
+      "sha256": "e40b5df2caea3661805daef24412cf57dddc8f7abc9f512b93fd2fd3f851915a",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3QU8C45YJ.jpg"
+    },
+    {
+      "path": "assets/images/P3R2QCE5ZC.jpg",
+      "size": 231461,
+      "sha256": "5be86f7de430e9c8e1115cdef8673d65b1983fd342b17fb228739e05364429bc",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3R2QCE5ZC.jpg"
+    },
+    {
+      "path": "assets/images/P3SX5UYZE5YJ.jpg",
+      "size": 192025,
+      "sha256": "b12f84b581cf7e88a4d5352eaa9656a6360079b99c283377e1a9b6944cf16ced",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3SX5UYZE5YJ.jpg"
+    },
+    {
+      "path": "assets/images/P3T7AC45YC.jpg",
+      "size": 176371,
+      "sha256": "1d61e07b2e53c34c5d984bff04ab207711f8b78ce5bdbac2113ddad7c958e413",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3T7AC45YC.jpg"
+    },
+    {
+      "path": "assets/images/P3TZ5C4XZC.jpg",
+      "size": 316668,
+      "sha256": "cae152fac5c5306908eb7f44a31f2d051a0efeb9dd2c88c2271fd27b40401aaf",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3TZ5C4XZC.jpg"
+    },
+    {
+      "path": "assets/images/P3VCQNKG3C.jpg",
+      "size": 38361,
+      "sha256": "55de5326f59795514d866f81c86fe4797336d18b1a433f736412f29d74aaf831",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3VCQNKG3C.jpg"
+    },
+    {
+      "path": "assets/images/P3VGNJEXYJ.jpg",
+      "size": 991916,
+      "sha256": "3c2ff3e9653f1081d2207fedd97a831bd0773d92e01eb2f28de33d5d83cf4310",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3VGNJEXYJ.jpg"
+    },
+    {
+      "path": "assets/images/P3VGSJEXYC.jpg",
+      "size": 133309,
+      "sha256": "87cf7362bdf64635681a3cee26129202f2ec6e10fa9ce2a63ff12cc032b0bbec",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3VGSJEXYC.jpg"
+    },
+    {
+      "path": "assets/images/P3WBHKE5ZC.jpg",
+      "size": 532593,
+      "sha256": "4a6431dcccfb7e81cc0bf63a246c1969657c3af17328898e49cb4011d87977ee",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3WBHKE5ZC.jpg"
+    },
+    {
+      "path": "assets/images/P3WU47K4XYJ.jpg",
+      "size": 287825,
+      "sha256": "483c5908771ee45c86dda5503765eec325971b3a46cfdbd7a818b7fba2fd159c",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3WU47K4XYJ.jpg"
+    },
+    {
+      "path": "assets/images/P3XKJZ4XZC.jpg",
+      "size": 1437197,
+      "sha256": "a2e0ef932566eefb706f1516512900125ad102759ae9b2edf6cc7650dc7a3071",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3XKJZ4XZC.jpg"
+    },
+    {
+      "path": "assets/images/P3YHLJ45YC.jpg",
+      "size": 262866,
+      "sha256": "27948c276e4bb11022c864b462c7f9420c94f8d14d919354b85db86f8225c2bf",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3YHLJ45YC.jpg"
+    },
+    {
+      "path": "assets/images/P3YLMPPEXYJ.png",
+      "size": 5399,
+      "sha256": "05f9da2c538e7ff300336f7eeade4a4083a07bcb75fbd05e70c1b61ac3d720b9",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3YLMPPEXYJ.png"
+    },
+    {
+      "path": "assets/images/P3Z339345ZJ.jpg",
+      "size": 158079,
+      "sha256": "bfb3e5c55be8c3e1b6d6021fc972f12695c863a0e0fd03cf043b015984bf389f",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3Z339345ZJ.jpg"
+    },
+    {
+      "path": "assets/images/P3ZEWE3GKC.jpg",
+      "size": 175961,
+      "sha256": "6ad545c4540913c9e06e9fed4ae309bc732b4a09b45bc89354fd7a723e73a091",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3ZEWE3GKC.jpg"
+    },
+    {
+      "path": "assets/images/P3ZJEJE5ZJ.jpg",
+      "size": 353295,
+      "sha256": "6ce29beabae72154179817e8a3aa9473983d538994f158c95bfa5273755de7ad",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3ZJEJE5ZJ.jpg"
+    },
+    {
+      "path": "assets/images/P3ZLHYYE5YJ.jpg",
+      "size": 768697,
+      "sha256": "9db51f1dd820c91c023d98335fc4fc8a95dade9b9f25e4753480cb71d49819c4",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/P3ZLHYYE5YJ.jpg"
+    },
+    {
+      "path": "assets/images/PK24PC4XYC.jpg",
+      "size": 509301,
+      "sha256": "34c43fdf868bcd18955e1dc2ca07e67e24f9820b2ce863fbe9055528604733b6",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PK24PC4XYC.jpg"
+    },
+    {
+      "path": "assets/images/PK2PYZEXZC.jpg",
+      "size": 1556210,
+      "sha256": "e73cfb9fe3680f6534ace878f74f24142abee4a72a76e538a6453ec7af677926",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PK2PYZEXZC.jpg"
+    },
+    {
+      "path": "assets/images/PK643YE5YC.jpg",
+      "size": 1176267,
+      "sha256": "84c8570ce81a180be6c733573b47d10ff4dc4ac4751e9ee54e3f1a52b9424221",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PK643YE5YC.jpg"
+    },
+    {
+      "path": "assets/images/PK7PGC4XYC.jpg",
+      "size": 221477,
+      "sha256": "62d8eadf73b8d9e4ef10525e75616480ccc020913767f9716be39ec3b5633238",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PK7PGC4XYC.jpg"
+    },
+    {
+      "path": "assets/images/PK7XAZ45ZC.jpg",
+      "size": 1169981,
+      "sha256": "6def25dd7e13d679aceb4f9729b2c524269fb1ffa8fa17503fdcf6e42a149137",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PK7XAZ45ZC.jpg"
+    },
+    {
+      "path": "assets/images/PK7XHJE5YJ.jpg",
+      "size": 1336504,
+      "sha256": "13f1f75b0d577bd0cc255e91c56801e082b26a86503e230360b275bb2ac41e2f",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PK7XHJE5YJ.jpg"
+    },
+    {
+      "path": "assets/images/PK94SZ45YC.jpg",
+      "size": 1168858,
+      "sha256": "e51aa1265ae449cc65ed5171e14489c60081f9ac4bca008ed8ad5cf0384a3150",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PK94SZ45YC.jpg"
+    },
+    {
+      "path": "assets/images/PK9VGJE5YC.jpg",
+      "size": 194918,
+      "sha256": "e353f35deb5a0a364fb7da53047154961e09434c9799c9418a41ecfc3bdbf7be",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PK9VGJE5YC.jpg"
+    },
+    {
+      "path": "assets/images/PK9YYY45ZJ.jpg",
+      "size": 501506,
+      "sha256": "23dfff11b3c8e973760f31f438cd00cd3226845eb7fcb1ab24dd75626d453e2e",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PK9YYY45ZJ.jpg"
+    },
+    {
+      "path": "assets/images/PKADJZ4XYC.jpg",
+      "size": 540465,
+      "sha256": "f562f846df4508907daea4465d39ab39141fd5d8fecc29b9cbe6c54d88b43c25",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PKADJZ4XYC.jpg"
+    },
+    {
+      "path": "assets/images/PKB8SJ45ZJ.jpg",
+      "size": 245849,
+      "sha256": "b24f6797c304d481b7d6e871a739f21dcaebd156a84b321923146589dd23b5ac",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PKB8SJ45ZJ.jpg"
+    },
+    {
+      "path": "assets/images/PKC4MJZ45YC.jpg",
+      "size": 2263282,
+      "sha256": "91eed702e67c1ae29c57d9cb1d49b38882de0100dfed498e5344f3a7514bc4f5",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PKC4MJZ45YC.jpg"
+    },
+    {
+      "path": "assets/images/PKC9UJEXYJ.jpg",
+      "size": 591628,
+      "sha256": "a0e35f196c7b3779dab8c31cad33c5e4dbe2890efe6527a29034f38022dc2e81",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PKC9UJEXYJ.jpg"
+    },
+    {
+      "path": "assets/images/PKCEE9J45YJ.jpg",
+      "size": 329050,
+      "sha256": "725192e04455533a94de751ccb49f1600ca0f3c736c50fed81d4643ba1a8b661",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PKCEE9J45YJ.jpg"
+    },
+    {
+      "path": "assets/images/PKCGQ43U3C.jpg",
+      "size": 146822,
+      "sha256": "ca0a2322c84ff25cf9c1544705fcc7fcb8249e8f85ab0ddbf262b6e95b1b9e4d",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PKCGQ43U3C.jpg"
+    },
+    {
+      "path": "assets/images/PKCMYLJ45YC.jpg",
+      "size": 438023,
+      "sha256": "0c18eb77686f9a5f10faf4004d8e56bf5a13a6b8ae00c8ed108fcac567b7f14b",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PKCMYLJ45YC.jpg"
+    },
+    {
+      "path": "assets/images/PKD4GJ45ZC.jpg",
+      "size": 218659,
+      "sha256": "1e5a20c8d664bf5142aa59bd3300f3c3342fc3286f87e4b9e081c878a548e42a",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PKD4GJ45ZC.jpg"
+    },
+    {
+      "path": "assets/images/PKEBPCEXZC.jpg",
+      "size": 676245,
+      "sha256": "9c73de30d6312461c418c145334a2989c60f11f24641c1b84a9af1218a00506e",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PKEBPCEXZC.jpg"
+    },
+    {
+      "path": "assets/images/PKFKVJ45ZJ.jpg",
+      "size": 298807,
+      "sha256": "b9604690565caeb3b5f59d1a3831435dcf27b1144211024757d7fe18743ab5f2",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PKFKVJ45ZJ.jpg"
+    },
+    {
+      "path": "assets/images/PKGT93E5ZJ.jpg",
+      "size": 2040542,
+      "sha256": "5d3b52a155de25644d557cba775689bf21e21fc09bd57013632ef823a2c0c88c",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PKGT93E5ZJ.jpg"
+    },
+    {
+      "path": "assets/images/PKHFSJ45ZC.jpg",
+      "size": 243839,
+      "sha256": "0db83cb7cd9784ca118ce9da8133e02338b1baace691e4d8ecbce47f10ae98bd",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PKHFSJ45ZC.jpg"
+    },
+    {
+      "path": "assets/images/PKHMBHXQYC.jpg",
+      "size": 665046,
+      "sha256": "fa2f5b15e6b902dbdb739cb9528f420bc33f07ba3cc6f4049e8c96e668106e04",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PKHMBHXQYC.jpg"
+    },
+    {
+      "path": "assets/images/PKJ833ZE5YJ.jpg",
+      "size": 348935,
+      "sha256": "cbbe1bdf21baacc6dd0a5cb73d19e78bdffb6bc56f47e9f3f35d87fbc480bb61",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PKJ833ZE5YJ.jpg"
+    },
+    {
+      "path": "assets/images/PKJK8UAQZC.jpg",
+      "size": 307632,
+      "sha256": "eaf4225e60e046f7cc27a8b74f0dc40d3baa04d42ac634f877855f2a33f9b713",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PKJK8UAQZC.jpg"
+    },
+    {
+      "path": "assets/images/PKNG7J45YJ.jpg",
+      "size": 621354,
+      "sha256": "5c4f8bfaf46e3a4afdaac9d32a1cbccbf497639e9ffbf9af7f470f829bbfc39f",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PKNG7J45YJ.jpg"
+    },
+    {
+      "path": "assets/images/PKQKZYEXYC.jpg",
+      "size": 196489,
+      "sha256": "411f9a6ae35351493b6f0598ff8b794d17dd1482f3d326d1a86cac19205a7b7f",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PKQKZYEXYC.jpg"
+    },
+    {
+      "path": "assets/images/PKSDBJEXZC.jpg",
+      "size": 194516,
+      "sha256": "e7ebc1b899930a89e49c828ec08f9b79d587d97fc7c79d8a5d79d11d05606e37",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PKSDBJEXZC.jpg"
+    },
+    {
+      "path": "assets/images/PKT3R756CC.jpg",
+      "size": 234296,
+      "sha256": "1f7d13ba13d11e6564c92817a983e90adee56cc907e09309f1d4fba6a6e7d48c",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PKT3R756CC.jpg"
+    },
+    {
+      "path": "assets/images/PKTBYZE5ZC.jpg",
+      "size": 699099,
+      "sha256": "8f5e89db8015f764ba65dd0d3afb5d5bb8601fb50ee0a3ace40e0792d5b66e46",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PKTBYZE5ZC.jpg"
+    },
+    {
+      "path": "assets/images/PKTW4J45ZC.jpg",
+      "size": 220811,
+      "sha256": "dde2e921d19e53330dfa837a81e5e08178c22306797f83b11e3a33948b34ea94",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PKTW4J45ZC.jpg"
+    },
+    {
+      "path": "assets/images/PKWC7JEXYC.jpg",
+      "size": 296043,
+      "sha256": "3435d67fd24b5c765365434c08964931afe6559b15ed24f59e2873c177f24069",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PKWC7JEXYC.jpg"
+    },
+    {
+      "path": "assets/images/PKX69C45ZC.jpg",
+      "size": 424682,
+      "sha256": "7374c21311f0ffbd8ac8f1d9bd40b6c01c7cb8d456f17e9213844812f73662cf",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PKX69C45ZC.jpg"
+    },
+    {
+      "path": "assets/images/PKYL3YEXYC.jpg",
+      "size": 601221,
+      "sha256": "7b6f5c51163018d4519f7472336cc248112df34cd0dacc66441f61533ce2f6af",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PKYL3YEXYC.jpg"
+    },
+    {
+      "path": "assets/images/PKZZBBC4XZJ.jpg",
+      "size": 157278,
+      "sha256": "57e7b29e16d486017b7a390d18265b29b6b80a6985d85bf69ef2a5cb570b3042",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/images/PKZZBBC4XZJ.jpg"
+    },
+    {
+      "path": "assets/posters/01-poster.jpg",
+      "size": 14181,
+      "sha256": "afcf87959c5fcadc0f562a7e32123dafe590128a71bddf5352ac2bfae434a7e7",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/posters/01-poster.jpg"
+    },
+    {
+      "path": "assets/posters/02-poster.jpg",
+      "size": 14181,
+      "sha256": "afcf87959c5fcadc0f562a7e32123dafe590128a71bddf5352ac2bfae434a7e7",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/posters/02-poster.jpg"
+    },
+    {
+      "path": "assets/posters/09-poster.jpg",
+      "size": 14181,
+      "sha256": "afcf87959c5fcadc0f562a7e32123dafe590128a71bddf5352ac2bfae434a7e7",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/posters/09-poster.jpg"
+    },
+    {
+      "path": "assets/posters/10-poster.jpg",
+      "size": 14181,
+      "sha256": "afcf87959c5fcadc0f562a7e32123dafe590128a71bddf5352ac2bfae434a7e7",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/posters/10-poster.jpg"
+    },
+    {
+      "path": "assets/posters/13-poster.jpg",
+      "size": 14181,
+      "sha256": "afcf87959c5fcadc0f562a7e32123dafe590128a71bddf5352ac2bfae434a7e7",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/posters/13-poster.jpg"
+    },
+    {
+      "path": "assets/posters/14-poster.jpg",
+      "size": 14181,
+      "sha256": "afcf87959c5fcadc0f562a7e32123dafe590128a71bddf5352ac2bfae434a7e7",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/posters/14-poster.jpg"
+    },
+    {
+      "path": "assets/posters/15-poster.jpg",
+      "size": 14181,
+      "sha256": "afcf87959c5fcadc0f562a7e32123dafe590128a71bddf5352ac2bfae434a7e7",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/posters/15-poster.jpg"
+    },
+    {
+      "path": "assets/posters/19-poster.png",
+      "size": 19013,
+      "sha256": "401581be786e120ee78a76b5d7547bfa2b7c21c567a4ae1f186f506b6da65a03",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/posters/19-poster.png"
+    },
+    {
+      "path": "assets/posters/22-poster.png",
+      "size": 19013,
+      "sha256": "401581be786e120ee78a76b5d7547bfa2b7c21c567a4ae1f186f506b6da65a03",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/posters/22-poster.png"
+    },
+    {
+      "path": "assets/posters/23-poster.png",
+      "size": 19013,
+      "sha256": "401581be786e120ee78a76b5d7547bfa2b7c21c567a4ae1f186f506b6da65a03",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/posters/23-poster.png"
+    },
+    {
+      "path": "assets/posters/24-poster.png",
+      "size": 19013,
+      "sha256": "401581be786e120ee78a76b5d7547bfa2b7c21c567a4ae1f186f506b6da65a03",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/posters/24-poster.png"
+    },
+    {
+      "path": "assets/posters/25-poster.png",
+      "size": 19013,
+      "sha256": "401581be786e120ee78a76b5d7547bfa2b7c21c567a4ae1f186f506b6da65a03",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/assets/posters/25-poster.png"
+    },
+    {
+      "path": "assets/videos/01-视频1-线上实验教学平台视频简介-视频-1-线上实验教学平台视频简介.mp4",
+      "size": 47321493,
+      "sha256": "c168bf475d7420d73efb6be074741c94aa05b00d2c03428cccf067e05aa51a95",
+      "repo": "network-system-security-book-videos-02",
+      "storage": "split",
+      "part_size": 47185920,
+      "parts": [
+        "payload/assets/videos/01-视频1-线上实验教学平台视频简介-视频-1-线上实验教学平台视频简介.mp4.part001",
+        "payload/assets/videos/01-视频1-线上实验教学平台视频简介-视频-1-线上实验教学平台视频简介.mp4.part002"
+      ],
+      "part_sha256": [
+        "bba95f86707c6ad52db2fd25295441887358a602793c5de3a4fadbca5189f499",
+        "dce7af26c9e8325aa9fb49a5f1fca86bf8fa84c0b26df7bae904ca3dc213feec"
+      ]
+    },
+    {
+      "path": "assets/videos/02-视频2-线上实验教学平台访问方法介绍.mp4",
+      "size": 10512609,
+      "sha256": "27f41862a95781ab9166d4efc0c1235df3d8fe4b5f5b38501e5945af9102d497",
+      "repo": "network-system-security-book-videos-01",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/02-视频2-线上实验教学平台访问方法介绍.mp4"
+    },
+    {
+      "path": "assets/videos/03-视频1-1-网络安全内涵视频讲解-视频1-1-网络安全内涵视频讲解.mp4",
+      "size": 162906647,
+      "sha256": "ab7661032e38d0ba4e4ec45d0227c340169d71282342a8feedbd42a8e0270b79",
+      "repo": "network-system-security-book-videos-04",
+      "storage": "split",
+      "part_size": 47185920,
+      "parts": [
+        "payload/assets/videos/03-视频1-1-网络安全内涵视频讲解-视频1-1-网络安全内涵视频讲解.mp4.part001",
+        "payload/assets/videos/03-视频1-1-网络安全内涵视频讲解-视频1-1-网络安全内涵视频讲解.mp4.part002",
+        "payload/assets/videos/03-视频1-1-网络安全内涵视频讲解-视频1-1-网络安全内涵视频讲解.mp4.part003",
+        "payload/assets/videos/03-视频1-1-网络安全内涵视频讲解-视频1-1-网络安全内涵视频讲解.mp4.part004"
+      ],
+      "part_sha256": [
+        "581a9cd52bb3bb0fc500e2a73a3076bf1591bf02eb772d2f4346bc3a8e368fe0",
+        "90084807b18785a932864fb6316583013b8240b902190fbc66e9fc3591516e83",
+        "d3ac32545217612f7a6b99db204afc90f46b5a31428b6e7a81eaf67193a04b71",
+        "df666ef2be0f968925d12526ddd93ab498f77b30e81581f175b1e8caa8d84dab"
+      ]
+    },
+    {
+      "path": "assets/videos/04-视频1-2-网络安全模型视频讲解-视频1-2-网络安全模型视频讲解.mp4",
+      "size": 320966966,
+      "sha256": "5b9baee725cf303f3d737bc27fe1349f023474e4efb4f8a2dc2d8f69a217e42a",
+      "repo": "network-system-security-book-videos-01",
+      "storage": "split",
+      "part_size": 47185920,
+      "parts": [
+        "payload/assets/videos/04-视频1-2-网络安全模型视频讲解-视频1-2-网络安全模型视频讲解.mp4.part001",
+        "payload/assets/videos/04-视频1-2-网络安全模型视频讲解-视频1-2-网络安全模型视频讲解.mp4.part002",
+        "payload/assets/videos/04-视频1-2-网络安全模型视频讲解-视频1-2-网络安全模型视频讲解.mp4.part003",
+        "payload/assets/videos/04-视频1-2-网络安全模型视频讲解-视频1-2-网络安全模型视频讲解.mp4.part004",
+        "payload/assets/videos/04-视频1-2-网络安全模型视频讲解-视频1-2-网络安全模型视频讲解.mp4.part005",
+        "payload/assets/videos/04-视频1-2-网络安全模型视频讲解-视频1-2-网络安全模型视频讲解.mp4.part006",
+        "payload/assets/videos/04-视频1-2-网络安全模型视频讲解-视频1-2-网络安全模型视频讲解.mp4.part007"
+      ],
+      "part_sha256": [
+        "bf9589c37d544c92505d714436965e5df2b06925118e18a7242b6a7aed1ef6d0",
+        "6036f12df251c1aeb3b5d0f3b4a7d6be4d59101b0809345316e01adafd3353d6",
+        "33adda688a1889693ac2232aa0033e0d0b7abdf9519c3e6a04a529a426b242df",
+        "ac1a530407c709e6b051de2c76f5f864fe47bbafd8f6361c4c32943a99f15ab3",
+        "b0a1e4ae6455961ae6362240714572fb60e50f45b6fa19f77ef4036826988466",
+        "7eda0d314883a7aceea05893695fcdb0389006334461a64427d866c219640326",
+        "3406f507c821eaf093f78ae92418bffca8aee3f2ba01a40868a450e5e75f0a21"
+      ]
+    },
+    {
+      "path": "assets/videos/05-视频1-3-WPDRRC模型六大环节的逻辑关系演示动画-视频1-3-WPDRRC.mp4",
+      "size": 3070411,
+      "sha256": "36ec6a51ef047c4cbd3e706ed82f1c448ea267b3d133aee0f77ec765ad074f0a",
+      "repo": "network-system-security-book-videos-02",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/05-视频1-3-WPDRRC模型六大环节的逻辑关系演示动画-视频1-3-WPDRRC.mp4"
+    },
+    {
+      "path": "assets/videos/06-视频2-1-DES算法视频讲解-视频2-1-DES算法视频讲解.mp4",
+      "size": 118390942,
+      "sha256": "eb3e120c042e7de7a80d4d11205dd9411cb0a722de1e997f4190eebd8c90bd18",
+      "repo": "network-system-security-book-videos-03",
+      "storage": "split",
+      "part_size": 47185920,
+      "parts": [
+        "payload/assets/videos/06-视频2-1-DES算法视频讲解-视频2-1-DES算法视频讲解.mp4.part001",
+        "payload/assets/videos/06-视频2-1-DES算法视频讲解-视频2-1-DES算法视频讲解.mp4.part002",
+        "payload/assets/videos/06-视频2-1-DES算法视频讲解-视频2-1-DES算法视频讲解.mp4.part003"
+      ],
+      "part_sha256": [
+        "4bf7f82c2bbd43a4ec0e47a67400f4d44333571af4abafcea63d0a2b3883061b",
+        "a4119c9b04b81baf32b81f8438be51a877d6460636a612906be28a205bfb6a9c",
+        "c16a474af78e1f34137efaf4bdbf45091778a90580e92d43fa08e53a7c7f32a9"
+      ]
+    },
+    {
+      "path": "assets/videos/07-视频3-1-消息认证方案设计视频讲解-视频3-1-消息认证方案设计视频讲解.mp4",
+      "size": 190422755,
+      "sha256": "07f6a45fd0621ae1fbffcdfdbba9149c820608a29818df4132d4dbd08fff35ac",
+      "repo": "network-system-security-book-videos-04",
+      "storage": "split",
+      "part_size": 47185920,
+      "parts": [
+        "payload/assets/videos/07-视频3-1-消息认证方案设计视频讲解-视频3-1-消息认证方案设计视频讲解.mp4.part001",
+        "payload/assets/videos/07-视频3-1-消息认证方案设计视频讲解-视频3-1-消息认证方案设计视频讲解.mp4.part002",
+        "payload/assets/videos/07-视频3-1-消息认证方案设计视频讲解-视频3-1-消息认证方案设计视频讲解.mp4.part003",
+        "payload/assets/videos/07-视频3-1-消息认证方案设计视频讲解-视频3-1-消息认证方案设计视频讲解.mp4.part004",
+        "payload/assets/videos/07-视频3-1-消息认证方案设计视频讲解-视频3-1-消息认证方案设计视频讲解.mp4.part005"
+      ],
+      "part_sha256": [
+        "691f475d70df3dac75d84d3d70c7bb0ef84888fef5c369b1bd451350f6754394",
+        "3fe8319fe6b8eee2bd46a69fc0bb2780b06d2ba237a6b6c5f5b745e81abd18d1",
+        "6997836fd4b89fd9b34eeaa904613f0d8264c09915a65de01f237841c64d5b81",
+        "a5cd123f5d10fcb7c286b5fe7312b3ec668fd669fd09c229813cc949ceefec63",
+        "e6c1f54b9bb2cad55f5393308cf003b3e55ba0b0dc312a40d7208492eeaaa741"
+      ]
+    },
+    {
+      "path": "assets/videos/08-视频3-2-Kerberos认证视频讲解-视频3-2-Kerberos认证视频讲.mp4",
+      "size": 279590321,
+      "sha256": "c6d9ca6dc146e3a216dfa9698a3a99a00b3f4e164191d3346ce36ee3d593202e",
+      "repo": "network-system-security-book-videos-02",
+      "storage": "split",
+      "part_size": 47185920,
+      "parts": [
+        "payload/assets/videos/08-视频3-2-Kerberos认证视频讲解-视频3-2-Kerberos认证视频讲.mp4.part001",
+        "payload/assets/videos/08-视频3-2-Kerberos认证视频讲解-视频3-2-Kerberos认证视频讲.mp4.part002",
+        "payload/assets/videos/08-视频3-2-Kerberos认证视频讲解-视频3-2-Kerberos认证视频讲.mp4.part003",
+        "payload/assets/videos/08-视频3-2-Kerberos认证视频讲解-视频3-2-Kerberos认证视频讲.mp4.part004",
+        "payload/assets/videos/08-视频3-2-Kerberos认证视频讲解-视频3-2-Kerberos认证视频讲.mp4.part005",
+        "payload/assets/videos/08-视频3-2-Kerberos认证视频讲解-视频3-2-Kerberos认证视频讲.mp4.part006"
+      ],
+      "part_sha256": [
+        "86626f62ad949c2b16e81457f45e632c24b900ca1df55e9098be3340856b9fbd",
+        "a555bebefbe251e92fb864f06647eed502f726dc9eed8e09dae3cd304eb8fcf1",
+        "7344a8d2b6cd09e01637e9e701776a4dc615db32bbce59629fb454a23c259fc3",
+        "abc927e84a9bdebad9e795d25b008f26100eb5fe40b7784581b2f8198505100c",
+        "f985715a3a01b8a3c5a8ad94cd361ccf3be9e74cd68a97757db3782fb458672f",
+        "28e9aa8b0c1aa0be4b6cd4d8223a10959c6d3dbf72750d14dc1481fc269d4a16"
+      ]
+    },
+    {
+      "path": "assets/videos/09-视频4-1-ARP欺骗攻击示例动画-视频4-1-ARP欺骗攻击示例动画.mp4",
+      "size": 3548611,
+      "sha256": "198fd34a735d5adc898357813117048eca1f0e84a065b9efd2b2b2ff9b1c0e6c",
+      "repo": "network-system-security-book-videos-04",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/09-视频4-1-ARP欺骗攻击示例动画-视频4-1-ARP欺骗攻击示例动画.mp4"
+    },
+    {
+      "path": "assets/videos/10-视频4-2-MAC地址欺骗攻击示例动画-视频4-2-MAC地址欺骗攻击示例动画.mp4",
+      "size": 4247934,
+      "sha256": "a60c102faf1cd9af9a8fbcf5f6871f0fefa1eb16e6cf4aef15ad931a88617e91",
+      "repo": "network-system-security-book-videos-03",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/10-视频4-2-MAC地址欺骗攻击示例动画-视频4-2-MAC地址欺骗攻击示例动画.mp4"
+    },
+    {
+      "path": "assets/videos/11-视频4-3-DHCP欺骗攻击示例动画-视频4-3-DHCP欺骗攻击示例动画.mp4",
+      "size": 6839845,
+      "sha256": "8dfd831f9808b915f87933a2ac29a80c4407888bb738e8e84aca37538a0f8adb",
+      "repo": "network-system-security-book-videos-03",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/11-视频4-3-DHCP欺骗攻击示例动画-视频4-3-DHCP欺骗攻击示例动画.mp4"
+    },
+    {
+      "path": "assets/videos/12-视频4-4-域名欺骗攻击示例动画-视频4-4-域名欺骗攻击示例动画.mp4",
+      "size": 8595415,
+      "sha256": "86b5015587fcf35cbfbda1c3628eeafffce81a4d1446a9ca8bd858435749c0b9",
+      "repo": "network-system-security-book-videos-04",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/12-视频4-4-域名欺骗攻击示例动画-视频4-4-域名欺骗攻击示例动画.mp4"
+    },
+    {
+      "path": "assets/videos/13-视频4-5-生成树欺骗攻击示例动画-视频4-5-生成树欺骗攻击示例动画.mp4",
+      "size": 2480848,
+      "sha256": "3c450b0d431d1a83b2b1d6da4497292824e4c4a615f1e1dce3535394c3dbde47",
+      "repo": "network-system-security-book-videos-04",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/13-视频4-5-生成树欺骗攻击示例动画-视频4-5-生成树欺骗攻击示例动画.mp4"
+    },
+    {
+      "path": "assets/videos/14-视频4-6-路由欺骗攻击示例动画-视频4-6-路由欺骗攻击示例动画.mp4",
+      "size": 4228312,
+      "sha256": "96e7a6d1e109c1b5c25d2010760bc6f7b28f2754883941fbc810647e3a3ff70f",
+      "repo": "network-system-security-book-videos-02",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/14-视频4-6-路由欺骗攻击示例动画-视频4-6-路由欺骗攻击示例动画.mp4"
+    },
+    {
+      "path": "assets/videos/15-视频5-1-IKE建立安全关联的过程动画-视频5-1-IKE建立安全关联的过程动.mp4",
+      "size": 5572287,
+      "sha256": "5757bd7a5aaf629c719f2bf241f34f648ef22d765d7bd948fce57a29dcba08c9",
+      "repo": "network-system-security-book-videos-02",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/15-视频5-1-IKE建立安全关联的过程动画-视频5-1-IKE建立安全关联的过程动.mp4"
+    },
+    {
+      "path": "assets/videos/16-视频5-2-TLS记录协议封装过程动画-视频5-2-TLS记录协议封装过程动画.mp4",
+      "size": 5295002,
+      "sha256": "9adea27ff4d25c1c80e97ad343214da7bd262ff235b314a6405aea99d7b6b1ed",
+      "repo": "network-system-security-book-videos-04",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/16-视频5-2-TLS记录协议封装过程动画-视频5-2-TLS记录协议封装过程动画.mp4"
+    },
+    {
+      "path": "assets/videos/17-视频5-3-TLS握手协议的工作过程动画-视频5-3-TLS握手协议的工作过程动.mp4",
+      "size": 3749646,
+      "sha256": "ad46db7c773bfe35b1d4a6bc778188f6650c4742aeeeac602d9c710a2c62910d",
+      "repo": "network-system-security-book-videos-03",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/17-视频5-3-TLS握手协议的工作过程动画-视频5-3-TLS握手协议的工作过程动.mp4"
+    },
+    {
+      "path": "assets/videos/18-视频6-1-IEEE-802.1X认证过程动画-视频6-1-IEEE-802.1.mp4",
+      "size": 12935851,
+      "sha256": "6168f90f3bba87a42fcedc03da71598bd0d873253f76866eb616e71adcbe7549",
+      "repo": "network-system-security-book-videos-02",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/18-视频6-1-IEEE-802.1X认证过程动画-视频6-1-IEEE-802.1.mp4"
+    },
+    {
+      "path": "assets/videos/19-视频6-2-Portal认证过程动画-视频6-2-Portal认证过程动画.mp4",
+      "size": 10604281,
+      "sha256": "fb1b3803291ccf302f72998464491d6af19247c92a78dbf0d641e806843c9a96",
+      "repo": "network-system-security-book-videos-02",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/19-视频6-2-Portal认证过程动画-视频6-2-Portal认证过程动画.mp4"
+    },
+    {
+      "path": "assets/videos/20-视频7-1-传统防火墙视频讲解-视频7-1-传统防火墙视频讲解.mp4",
+      "size": 237692996,
+      "sha256": "3e342411d26e041c5b478edc8e839e468b615e403808d3d645bc44f60b54a03a",
+      "repo": "network-system-security-book-videos-03",
+      "storage": "split",
+      "part_size": 47185920,
+      "parts": [
+        "payload/assets/videos/20-视频7-1-传统防火墙视频讲解-视频7-1-传统防火墙视频讲解.mp4.part001",
+        "payload/assets/videos/20-视频7-1-传统防火墙视频讲解-视频7-1-传统防火墙视频讲解.mp4.part002",
+        "payload/assets/videos/20-视频7-1-传统防火墙视频讲解-视频7-1-传统防火墙视频讲解.mp4.part003",
+        "payload/assets/videos/20-视频7-1-传统防火墙视频讲解-视频7-1-传统防火墙视频讲解.mp4.part004",
+        "payload/assets/videos/20-视频7-1-传统防火墙视频讲解-视频7-1-传统防火墙视频讲解.mp4.part005",
+        "payload/assets/videos/20-视频7-1-传统防火墙视频讲解-视频7-1-传统防火墙视频讲解.mp4.part006"
+      ],
+      "part_sha256": [
+        "1526f9bbd79e4daa9bd071131ed40cac398c51a34829e5cdeb0746a7d6cb1792",
+        "b3f8708790385d878c87caacad38a3171ccd0ddfb5e06f946bced743c6e34e96",
+        "21e5ed17d552212ff27b3fc35a1fa484c3f33b5da4c5fbcf6a9ea8b8b90e2eac",
+        "77b04caf9731fad61a04f9a1703ce7bc126410f6e036ddf6472e1df7bbdbd266",
+        "c2cda37583089652bb948489ce38a130ffefe29019cff9f2853be9b496ab5c88",
+        "d2ccf73903dc32443ebfa6780e76f6f33621c0761e0687920383becbc17e1c16"
+      ]
+    },
+    {
+      "path": "assets/videos/21-视频8-1-基于IAM的云服务访问示例-视频8-1-基于IAM的云服务访问示例.mp4",
+      "size": 9883582,
+      "sha256": "5af470607f03f7f96bb9609af3f877083b647ed5886a125d52bd31edf5fe33cf",
+      "repo": "network-system-security-book-videos-01",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/21-视频8-1-基于IAM的云服务访问示例-视频8-1-基于IAM的云服务访问示例.mp4"
+    },
+    {
+      "path": "assets/videos/22-视频8-2-SASE访问实现过程动画-视频8-2-SASE访问实现过程动画.mp4",
+      "size": 20271092,
+      "sha256": "6b7cd55760d5c8a9415b10dea8f8d66457513bd5709beaa5da8077ee5ed4cd52",
+      "repo": "network-system-security-book-videos-01",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/22-视频8-2-SASE访问实现过程动画-视频8-2-SASE访问实现过程动画.mp4"
+    },
+    {
+      "path": "assets/videos/23-视频9-1-安全管理流程的动态性与闭环性动画-视频9-1-安全管理流程的动态性与.mp4",
+      "size": 5412815,
+      "sha256": "aa057a792913803b32c8f5a5f3bec4ed3124ab87335bbb530e309182e6be1af8",
+      "repo": "network-system-security-book-videos-01",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/23-视频9-1-安全管理流程的动态性与闭环性动画-视频9-1-安全管理流程的动态性与.mp4"
+    },
+    {
+      "path": "assets/videos/24-视频9-2-钓鱼邮件剧本流程演示动画-视频9-2-钓鱼邮件剧本流程演示动画.mp4",
+      "size": 10053480,
+      "sha256": "e2a2c04159c69938a2556538d29429137941a72b7f77cb54d59daecea54d163d",
+      "repo": "network-system-security-book-videos-02",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/24-视频9-2-钓鱼邮件剧本流程演示动画-视频9-2-钓鱼邮件剧本流程演示动画.mp4"
+    },
+    {
+      "path": "assets/videos/25-视频10-1-自动化运维流程示例动画-视频10-1-自动化运维流程示例动画.mp4",
+      "size": 4049699,
+      "sha256": "aed5b45e0cbde83290edb6ad63b2b3378096791a8bf0a261496a58a3505b84ae",
+      "repo": "network-system-security-book-videos-01",
+      "storage": "direct",
+      "repo_path": "payload/assets/videos/25-视频10-1-自动化运维流程示例动画-视频10-1-自动化运维流程示例动画.mp4"
+    },
+    {
+      "path": "chapters/01-前言.md",
+      "size": 6668,
+      "sha256": "b7b9f2acbb837c739a3e18d29c384d11bc1749decf1113c2984976e0c6698a6a",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/chapters/01-前言.md"
+    },
+    {
+      "path": "chapters/02-能力图谱使用说明.md",
+      "size": 14948,
+      "sha256": "40e559a815bc16d105f5fefcd7748d2978a3f90cc3b853bd3d32c6b086269321",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/chapters/02-能力图谱使用说明.md"
+    },
+    {
+      "path": "chapters/03-实验教学平台说明.md",
+      "size": 1611,
+      "sha256": "46ce8c3854135452a96d0dbb819c9ff704874c0302199be0a6e6729b875722ca",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/chapters/03-实验教学平台说明.md"
+    },
+    {
+      "path": "chapters/04-第1章-系统观下的网络安全.md",
+      "size": 103827,
+      "sha256": "78abd20fd9a96e2945bd2efde4f5773f6e5eb6ed0bfe408ce22498cd65216a7a",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/chapters/04-第1章-系统观下的网络安全.md"
+    },
+    {
+      "path": "chapters/05-第2章-密码学基础.md",
+      "size": 42568,
+      "sha256": "056d9957dbd26c769a77d8650c5a1a6fe8b07340c109d942df8b65eea86357aa",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/chapters/05-第2章-密码学基础.md"
+    },
+    {
+      "path": "chapters/06-第3章-认证技术.md",
+      "size": 49595,
+      "sha256": "f83bdd1a102641ea7c0ac0e22bb7f6b29eac07b06fbd03a78c1095481257c771",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/chapters/06-第3章-认证技术.md"
+    },
+    {
+      "path": "chapters/07-第4章-网络攻击.md",
+      "size": 83442,
+      "sha256": "c93cffae30750f7b0c2e2f05bb0095bf09d52268fd5482cf473bed334ac0fb4b",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/chapters/07-第4章-网络攻击.md"
+    },
+    {
+      "path": "chapters/08-第5章-安全协议及应用.md",
+      "size": 65158,
+      "sha256": "3c648c2d440fd104e115c5111d0978825a8156385a259212c8e01ae4379c15a3",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/chapters/08-第5章-安全协议及应用.md"
+    },
+    {
+      "path": "chapters/09-第6章-设备安全与接入控制.md",
+      "size": 59951,
+      "sha256": "d33465a3a4d501b67b219f9b2d743fb95805343dfc69dd2e1a25958520da299f",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/chapters/09-第6章-设备安全与接入控制.md"
+    },
+    {
+      "path": "chapters/10-第7章-网络边界安全.md",
+      "size": 67964,
+      "sha256": "82b3f63e7d695f067aaacd13450121246e3a3ea89c20b734f41eb9adc6f9b607",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/chapters/10-第7章-网络边界安全.md"
+    },
+    {
+      "path": "chapters/11-第8章-云安全.md",
+      "size": 77099,
+      "sha256": "cc1bbb8fc260510297a045277198036a448ab3884e74a21c717f3a4d1c3e92dd",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/chapters/11-第8章-云安全.md"
+    },
+    {
+      "path": "chapters/12-第9章-网络安全运营.md",
+      "size": 103759,
+      "sha256": "197d8d9b901ee5fa748708302adf01b0bee89e7564be0b8cccfceb0d0dd1153d",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/chapters/12-第9章-网络安全运营.md"
+    },
+    {
+      "path": "chapters/13-第10章-网络安全方案设计.md",
+      "size": 109200,
+      "sha256": "68133490af19ad681cf88ddc69f05443b5545b161ab54335efa3d1970f28ade4",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/chapters/13-第10章-网络安全方案设计.md"
+    },
+    {
+      "path": "chapters/14-附录-本教材图标说明.md",
+      "size": 31,
+      "sha256": "082fef6459ce096d45b85f2c68b7c008a3133a473c4167c38e7f2b3a3958f5db",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/chapters/14-附录-本教材图标说明.md"
+    },
+    {
+      "path": "html/01-前言.html",
+      "size": 20560,
+      "sha256": "485abd02ef1860b1c6314de75dc4083b0703f249087e5d34e9aad353c252a40d",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/html/01-前言.html"
+    },
+    {
+      "path": "html/02-能力图谱使用说明.html",
+      "size": 33335,
+      "sha256": "59a7ec077b0734639f953ea1275ddd83f9dae86ee857a9f6bb903af1b2a3e2b8",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/html/02-能力图谱使用说明.html"
+    },
+    {
+      "path": "html/03-实验教学平台说明.html",
+      "size": 9238,
+      "sha256": "5a2504014b79f6d81fc6f97d4894196b4bad58c8b0d45079ba3c679caca3610b",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/html/03-实验教学平台说明.html"
+    },
+    {
+      "path": "html/04-第1章-系统观下的网络安全.html",
+      "size": 127447,
+      "sha256": "2dcb719e43197a45bec4795f99b6eaa558d9286495699e3322ec26684fc0292d",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/html/04-第1章-系统观下的网络安全.html"
+    },
+    {
+      "path": "html/05-第2章-密码学基础.html",
+      "size": 70496,
+      "sha256": "48900b2165535d91a3721a4e010cfb2387dbc9ae0ee8c4262ca97cc40da0add2",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/html/05-第2章-密码学基础.html"
+    },
+    {
+      "path": "html/06-第3章-认证技术.html",
+      "size": 80656,
+      "sha256": "7b29eccb1abd64c45165e1fb14b0923dfb651a875f5ef4232d12173370a57e5e",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/html/06-第3章-认证技术.html"
+    },
+    {
+      "path": "html/07-第4章-网络攻击.html",
+      "size": 273712,
+      "sha256": "4cda732b08e9f50c0b46e3005b5bf8826278b9f047d4e70d276e718a2163ebbd",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/html/07-第4章-网络攻击.html"
+    },
+    {
+      "path": "html/08-第5章-安全协议及应用.html",
+      "size": 190081,
+      "sha256": "b73a7126e6987dbd0a64470453c7e0c5778f69ef3a7020a7b28d5db5ccf5a5b2",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/html/08-第5章-安全协议及应用.html"
+    },
+    {
+      "path": "html/09-第6章-设备安全与接入控制.html",
+      "size": 129310,
+      "sha256": "ad710e0d25f1b47e525df5a3dff371834ebe4d57b565f59fee9617cf6968e60d",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/html/09-第6章-设备安全与接入控制.html"
+    },
+    {
+      "path": "html/10-第7章-网络边界安全.html",
+      "size": 185876,
+      "sha256": "4ec6f25aae875df56a34cb0e9bfdea69a5e20727158e23da6d585fe0a005ba94",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/html/10-第7章-网络边界安全.html"
+    },
+    {
+      "path": "html/11-第8章-云安全.html",
+      "size": 148961,
+      "sha256": "25c43d49bdeedfdce6387c87100b8f189af2cbf36e050605d3a90fe3d316a143",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/html/11-第8章-云安全.html"
+    },
+    {
+      "path": "html/12-第9章-网络安全运营.html",
+      "size": 181588,
+      "sha256": "7bcaeed2529c21e31024d662dab1d2ef57b004418b0e241b691105dc240e5b15",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/html/12-第9章-网络安全运营.html"
+    },
+    {
+      "path": "html/13-第10章-网络安全方案设计.html",
+      "size": 138891,
+      "sha256": "07776aecec4cbbf6ba25563597908ce087a29eb58b4778a6e0923068bfc770c9",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/html/13-第10章-网络安全方案设计.html"
+    },
+    {
+      "path": "html/14-附录-本教材图标说明.html",
+      "size": 7167,
+      "sha256": "4b30ae1dff5612a7a8d31d91559a3d005fc9127a983404a4fa5c4865e4312d5e",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/html/14-附录-本教材图标说明.html"
+    },
+    {
+      "path": "media/知识树.html",
+      "size": 2556,
+      "sha256": "743cb3201707d209bb9d2efb18ffa79c37c3e5378490061687140ccbae81c048",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/media/知识树.html"
+    },
+    {
+      "path": "media/视频列表.html",
+      "size": 10183,
+      "sha256": "97e3f6c19fa8e1e28ff083cdfb95e1511cdd4462d51fbe6516dac35820deb68c",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/media/视频列表.html"
+    },
+    {
+      "path": "media/试卷/01-1.8-习题.md",
+      "size": 4323,
+      "sha256": "a716b9df4a6819bc0472ac1f0e32106db5bc25d5b84fabd7ae876e6348cb268f",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/media/试卷/01-1.8-习题.md"
+    },
+    {
+      "path": "media/试卷/02-2.8-习题.md",
+      "size": 4401,
+      "sha256": "371301517d015c32040f10ab4f936ca20e61f2e5437ed500c5322704e51be593",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/media/试卷/02-2.8-习题.md"
+    },
+    {
+      "path": "media/试卷/03-3.7-习题.md",
+      "size": 4562,
+      "sha256": "028729a8ef0d7dca6dddf9559b1b5e52ac208bd6a5140742d01fda7f9907f8e1",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/media/试卷/03-3.7-习题.md"
+    },
+    {
+      "path": "media/试卷/04-4.9-习题.md",
+      "size": 5566,
+      "sha256": "399a4b972c742618266412bec3e92a77ec34a02099db0a2dd0560ef0dde8a54d",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/media/试卷/04-4.9-习题.md"
+    },
+    {
+      "path": "media/试卷/05-5.7-习题.md",
+      "size": 5602,
+      "sha256": "a834176478992de9c73232664c27980242288234773337c8260b36098b096331",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/media/试卷/05-5.7-习题.md"
+    },
+    {
+      "path": "media/试卷/06-6.8-习题.md",
+      "size": 4059,
+      "sha256": "0703ae44d7710d1d55d87e81b6e38588c4dfdab5bd085ab604b6f19c1372aea8",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/media/试卷/06-6.8-习题.md"
+    },
+    {
+      "path": "media/试卷/07-7.6-习题.md",
+      "size": 6907,
+      "sha256": "69695df1dac8ee2982608907687911a003fb0ded447d611b362f7549a80685fb",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/media/试卷/07-7.6-习题.md"
+    },
+    {
+      "path": "media/试卷/08-8.8-习题.md",
+      "size": 8685,
+      "sha256": "9a1406a53684f85efa649c3b9b373ebedb016e98727e3e2257a6f9e1ecf76ff4",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/media/试卷/08-8.8-习题.md"
+    },
+    {
+      "path": "media/试卷/09-9.10-习题.md",
+      "size": 4876,
+      "sha256": "8635a07f982cc8ea98bba725b7b231fd8a7de8638119d9e749bd760554cfc1a5",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/media/试卷/09-9.10-习题.md"
+    },
+    {
+      "path": "media/试卷/10-10.5-习题.md",
+      "size": 3783,
+      "sha256": "c8ab44717ea33464544549054ed34172c7bb9579b8300d442ed17a341560c5be",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/media/试卷/10-10.5-习题.md"
+    },
+    {
+      "path": "media/试卷合集.html",
+      "size": 80494,
+      "sha256": "a93963218e20625de12055332a288ebfa8a2baa92c72bcf3e03416b24b892f87",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/media/试卷合集.html"
+    },
+    {
+      "path": "media/试卷合集.md",
+      "size": 53022,
+      "sha256": "5a9a0ba0ee23aa1be9cfa4649d1d5016c81bd705616eb03647827f83dab7b4b6",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/media/试卷合集.md"
+    },
+    {
+      "path": "media/资源清单.md",
+      "size": 15268,
+      "sha256": "741be94a0565ddc9f7e027f3b7d17156c9e0e6468c5d3768c5f1011f2d5e2090",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/media/资源清单.md"
+    },
+    {
+      "path": "raw/assemble.js",
+      "size": 5532,
+      "sha256": "382c1717ec890b9df85d2046e66b185e42d35a8f65195e0cd1a75507b810ce8b",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/assemble.js"
+    },
+    {
+      "path": "raw/assemble_media.js",
+      "size": 36103,
+      "sha256": "bd32817fc70262ced6cb7bf9668fe3f9dfabfc0f798ae16485356461054be843",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/assemble_media.js"
+    },
+    {
+      "path": "raw/assets_map.json",
+      "size": 56779,
+      "sha256": "a42876d095a1c0efbfed6027e241ea68565c38d749d7a4f143d08c16fd1336e0",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/assets_map.json"
+    },
+    {
+      "path": "raw/crawl_0001.md",
+      "size": 47013,
+      "sha256": "f800fb630902454897c2db71e95a178a21b89a09c1f8d10604a3d6c17952efa9",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0001.md"
+    },
+    {
+      "path": "raw/crawl_0002.md",
+      "size": 21150,
+      "sha256": "33c0f8a20acf44c002fb119211a01c85d85d73ea02de391ae409e64879977d50",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0002.md"
+    },
+    {
+      "path": "raw/crawl_0003.md",
+      "size": 34129,
+      "sha256": "85bb70a6c301b9d6317fdc442c8225d626fab0f0fc94b16cb07c664010f93f5e",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0003.md"
+    },
+    {
+      "path": "raw/crawl_0004.md",
+      "size": 4072,
+      "sha256": "8cb0b541f1fde23d95e2f197f9498bdd94ce6b4211daa66b61243d8edba5b9b7",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0004.md"
+    },
+    {
+      "path": "raw/crawl_0005.md",
+      "size": 14171,
+      "sha256": "85e54eb3d1cea4423fe5c938c38a25ec54e9805256f4d88bcb0123693eee14ed",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0005.md"
+    },
+    {
+      "path": "raw/crawl_0006.md",
+      "size": 13696,
+      "sha256": "6bf27d4100ffbd1b9a6ac727ae88919dac3fcf238fb0dbc95f3afa3ec4638aa7",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0006.md"
+    },
+    {
+      "path": "raw/crawl_0007.md",
+      "size": 7043,
+      "sha256": "205233b0c9c6733e3f2013d1e58777d1a547fcec71873a9e1ec4a49a8225de8f",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0007.md"
+    },
+    {
+      "path": "raw/crawl_0008.md",
+      "size": 26983,
+      "sha256": "1b09cadc0e661660a640e042461bf6becd2d19bc04eec04bc082a538390bd624",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0008.md"
+    },
+    {
+      "path": "raw/crawl_0009.md",
+      "size": 9248,
+      "sha256": "c6a2cee25d8b76c51c999b7c7abacf19620b0fa22c46b04b8dd71d50cce672d3",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0009.md"
+    },
+    {
+      "path": "raw/crawl_0010.md",
+      "size": 10939,
+      "sha256": "ed23d2c1a0c7f6bd1fc12ba4ea369584051abdb51aa6e7dcda183af2ebdb05f8",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0010.md"
+    },
+    {
+      "path": "raw/crawl_0011.md",
+      "size": 26671,
+      "sha256": "d1cee398ba32f0b60c81087958e621cf727c281a8e025dca04a91b0d4994e6b9",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0011.md"
+    },
+    {
+      "path": "raw/crawl_0012.md",
+      "size": 20784,
+      "sha256": "a80869ca06681da305af528bba6fa101da0bd9ef72e32f72f8b653b04fb691c2",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0012.md"
+    },
+    {
+      "path": "raw/crawl_0013.md",
+      "size": 3791,
+      "sha256": "215520d27c1e64b5786f792bbcf47272505681b3cb670a2bdc837e09c00ddcbd",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0013.md"
+    },
+    {
+      "path": "raw/crawl_0014.md",
+      "size": 4293,
+      "sha256": "a8c647c205417509e9c09176b7e3758dcf24fad47e68cd8162430248df8d0f15",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0014.md"
+    },
+    {
+      "path": "raw/crawl_0015.md",
+      "size": 8646,
+      "sha256": "c08d3df019402bca940c0e6b5158b1c0e1bd8d5e8bb67c96d2d0873aee9f99bc",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0015.md"
+    },
+    {
+      "path": "raw/crawl_0016.md",
+      "size": 35646,
+      "sha256": "55b81d1f01dff27e37f02f2a25dee052ee354b96cf506f455e62176f0c1b0c99",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0016.md"
+    },
+    {
+      "path": "raw/crawl_0017.md",
+      "size": 12700,
+      "sha256": "6f3e063c04452d5bfa12039dde53a1e6189e1a6e4046549a38608d7b136336ca",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0017.md"
+    },
+    {
+      "path": "raw/crawl_0018.md",
+      "size": 3869,
+      "sha256": "06eedb74833051138631becab3dbd2ac9c15a584a869fe2a195b2148dd6aab53",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0018.md"
+    },
+    {
+      "path": "raw/crawl_0019.md",
+      "size": 6296,
+      "sha256": "78f1ea4814efcb223653361d9715dd9cc0dd7206014600d124e4f4706655e1bc",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0019.md"
+    },
+    {
+      "path": "raw/crawl_0020.md",
+      "size": 19755,
+      "sha256": "39ef90a8e64841c9d9899ed5eb52c11088b777043c48687af7aeb3d61cab0d0d",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0020.md"
+    },
+    {
+      "path": "raw/crawl_0021.md",
+      "size": 12162,
+      "sha256": "ffe5682454777819354d51a8077ef9ed4a3869144a495c04748c3025864dae43",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0021.md"
+    },
+    {
+      "path": "raw/crawl_0022.md",
+      "size": 8527,
+      "sha256": "8c64016db5304ef8a895e5bf47c1c42d34442e11322f9ea8adfe2119ca080ace",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0022.md"
+    },
+    {
+      "path": "raw/crawl_0023.md",
+      "size": 6272,
+      "sha256": "7d36e124734ee6e4c923354fd94d89d7a5c0f0ead511023ca6b1293a7b35ef0f",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0023.md"
+    },
+    {
+      "path": "raw/crawl_0024.md",
+      "size": 37167,
+      "sha256": "4e7ae906e2320806666c4c68428e36ff7a881d816bea31c309408bfbd673980d",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0024.md"
+    },
+    {
+      "path": "raw/crawl_0025.md",
+      "size": 10930,
+      "sha256": "85e770aa56117836d9cd36b3fd9b509106c200516061f4cf0ff8cb8df95087dc",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0025.md"
+    },
+    {
+      "path": "raw/crawl_0026.md",
+      "size": 6668,
+      "sha256": "6b786a8c4ae03bef7b35fedfab8f02631a30d4b45e0ffea131ce942fd38917c4",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0026.md"
+    },
+    {
+      "path": "raw/crawl_0027.md",
+      "size": 30887,
+      "sha256": "873c09f8b7a432da77bb89930562cccd79c7ac264615011dec828968d3ab82b2",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0027.md"
+    },
+    {
+      "path": "raw/crawl_0028.md",
+      "size": 23276,
+      "sha256": "9fc8890cc102d63fc2f48d8c6fdd0250c0360352a1bc1ab60b04a039279acce8",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0028.md"
+    },
+    {
+      "path": "raw/crawl_0029.md",
+      "size": 9748,
+      "sha256": "d27c2d8e5a785d05e4210eb436febe93efa38c836b8058c18035d951c3f1b625",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0029.md"
+    },
+    {
+      "path": "raw/crawl_0030.md",
+      "size": 11777,
+      "sha256": "bd5961cbe6eb882ef6c6c0bedf70ab40e2dc6bcddf2d887dd5ba80dc9c19f126",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0030.md"
+    },
+    {
+      "path": "raw/crawl_0031.md",
+      "size": 4560,
+      "sha256": "f8c30192d08976847c9b08df65cd9de2d9982b07e4120c4d6627536053fe1897",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0031.md"
+    },
+    {
+      "path": "raw/crawl_0032.md",
+      "size": 18204,
+      "sha256": "cfd355d7a969aef4e9522ab93454ce72eb0fe91395e632d674dcac3eee41d1ad",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0032.md"
+    },
+    {
+      "path": "raw/crawl_0033.md",
+      "size": 30314,
+      "sha256": "677f85ad0db866c00548a3d7abc0c375aa902085397b1f583320bedb3b8fce5a",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0033.md"
+    },
+    {
+      "path": "raw/crawl_0034.md",
+      "size": 21437,
+      "sha256": "f739ce02435cfe77a936162dc84a851ab67bc345101270b7361e443ef46b10c5",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0034.md"
+    },
+    {
+      "path": "raw/crawl_0035.md",
+      "size": 52177,
+      "sha256": "d46139238ade217d98954b6fc129c68f561ba509d12e8816c0b78ebde7e3a317",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0035.md"
+    },
+    {
+      "path": "raw/crawl_0036.md",
+      "size": 40223,
+      "sha256": "4ad67e59f09b063236f578d118bec48dcd5f32e5b1a708ff6881e36e71d3ca49",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0036.md"
+    },
+    {
+      "path": "raw/crawl_0037.md",
+      "size": 820,
+      "sha256": "8c1b29ac75f8950efe3435e2aa4164cfc2308b184f321d514d375f938d0bce73",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/crawl_0037.md"
+    },
+    {
+      "path": "raw/download_assets.js",
+      "size": 5045,
+      "sha256": "012fbccd099132f933317163d8d9c515a03552b7eff2590b243e48a1293e6996",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/download_assets.js"
+    },
+    {
+      "path": "raw/final_dump.md",
+      "size": 824238,
+      "sha256": "135510522a0036aefb5d6a0c77176039bb9177fb1452ef43b7ca7bfb856ee760",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/final_dump.md"
+    },
+    {
+      "path": "raw/fix_01.json",
+      "size": 55581,
+      "sha256": "2b20f73b5039ece00e6c0514faae0740acd8259a1013ea71bd509986d4e00c15",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/fix_01.json"
+    },
+    {
+      "path": "raw/fix_02.json",
+      "size": 121326,
+      "sha256": "a61ae1e5b8c5a58293e7b4bdc7da206fa9366d0d54d9644657d4805671618af4",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/fix_02.json"
+    },
+    {
+      "path": "raw/fix_03.json",
+      "size": 49213,
+      "sha256": "5b745e8dd401115b5d4f5846aac79a1313fd72b461a609720eb77c9fdb39e8dc",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/fix_03.json"
+    },
+    {
+      "path": "raw/knowledge_tree.json",
+      "size": 2381,
+      "sha256": "aae78fd0071a08dae3a46d2bf8377eb1950f1694a19c9790bc41db22156e5a2d",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/knowledge_tree.json"
+    },
+    {
+      "path": "raw/level_content.json",
+      "size": 681276,
+      "sha256": "2947f3b3df49c9cf3aefa864f144c57e442843fe6ec375ca60c0244554dcccff",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/level_content.json"
+    },
+    {
+      "path": "raw/level_content_stats.json",
+      "size": 7876,
+      "sha256": "548aad7cbfbd8c190b4426b4b0e3618d611a025700eba046fd246df68b96db55",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/level_content_stats.json"
+    },
+    {
+      "path": "raw/level_doc_p0.jpg",
+      "size": 15674,
+      "sha256": "9d3aff817c00cd5a915c8db1c37ffcd59f7f292d98314c233aab8b4e0c63ed52",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/level_doc_p0.jpg"
+    },
+    {
+      "path": "raw/level_doc_p1.jpg",
+      "size": 66608,
+      "sha256": "e0507ea36282f615797d51c6bec473ec76d35485bb46e7238faaf1366a5a6b56",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/level_doc_p1.jpg"
+    },
+    {
+      "path": "raw/level_doc_p2.jpg",
+      "size": 58127,
+      "sha256": "c022ccadabe9e8bfb33e0af891a84cef1b9f9ba85e68492afebcb914e6ddc570",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/level_doc_p2.jpg"
+    },
+    {
+      "path": "raw/level_doc_sample.json",
+      "size": 187560,
+      "sha256": "afa4af424e1905a4a1368c6d804407c232e0fb510a270b0b6bdae587b0ef50c8",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/level_doc_sample.json"
+    },
+    {
+      "path": "raw/level_doc_text.json",
+      "size": 70010,
+      "sha256": "60eb7b5dd5a55d37ac1c5784a6d12c3c9ee03acd54f776085d4080994923ac09",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/level_doc_text.json"
+    },
+    {
+      "path": "raw/level_page_test.jpg",
+      "size": 51321,
+      "sha256": "0edfa6c71eb8067b455216b6ddd9acb40d12a927fa83bb04554778ee811751a5",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/level_page_test.jpg"
+    },
+    {
+      "path": "raw/level_page_test.json",
+      "size": 68512,
+      "sha256": "ea5bf4a83e7e531693fe052a3aecf7c82321273ac235af1b184adbca9c8e59f2",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/level_page_test.json"
+    },
+    {
+      "path": "raw/level_preview_data.json",
+      "size": 35604,
+      "sha256": "e5558abc9ef10fae9d358bc1889423454b13d44ab100038821f951d762265b74",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/level_preview_data.json"
+    },
+    {
+      "path": "raw/level_preview_ids.json",
+      "size": 1798,
+      "sha256": "acf12b454f0332b6dda05bff2f308688d8db229c0c458aa6c5736639a6679191",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/level_preview_ids.json"
+    },
+    {
+      "path": "raw/level_probe.json",
+      "size": 22100,
+      "sha256": "871985a28fbbd2b07198860c4d868276e60f268116e89db63b5075a8ed67d21f",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/level_probe.json"
+    },
+    {
+      "path": "raw/level_queue.json",
+      "size": 14660,
+      "sha256": "87f5a7af8eb3ca0c8e9cf6614b3ca32fcd024e3f8107c44c3cb4582f61205a55",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/level_queue.json"
+    },
+    {
+      "path": "raw/level_sample_pages.json",
+      "size": 55980,
+      "sha256": "eceb7b9271a701932a1f1950d42095136fc27dd8a23ccb67c6cd442afc7598bd",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/level_sample_pages.json"
+    },
+    {
+      "path": "raw/level_stage1_F337HB86JJ.json",
+      "size": 26,
+      "sha256": "f7ccf0b2c6f71f51203017d0a3091dfcfc3d9fe27014154a0867c8a3cfb0ecf9",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/level_stage1_F337HB86JJ.json"
+    },
+    {
+      "path": "raw/level_stage1_F38JS22EKC.json",
+      "size": 27,
+      "sha256": "ba9994ba7bbcb2af9ac01ee3c9ece016720911dad30c4fa9d60b5a1a602f0c3e",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/level_stage1_F38JS22EKC.json"
+    },
+    {
+      "path": "raw/level_stage1_F3NAS22E3C.json",
+      "size": 27,
+      "sha256": "982a2150dbd74f070212693b0c2a9bb9d2d73d56f2f14b1cff4e3b7773ed675a",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/level_stage1_F3NAS22E3C.json"
+    },
+    {
+      "path": "raw/level_stage1_FKBWQN8RJJ.json",
+      "size": 27,
+      "sha256": "c5d61f1832d86b509baf815a50ad02eef4c043ab01d4f1d95b22e4f2819440a8",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/level_stage1_FKBWQN8RJJ.json"
+    },
+    {
+      "path": "raw/level_stage1_FKCHCH24KC.json",
+      "size": 26,
+      "sha256": "a36cc1da4e671aa360b969a1eb68701ca6e4dd97e9da8dc6f8eaf484e7dd8e5f",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/level_stage1_FKCHCH24KC.json"
+    },
+    {
+      "path": "raw/level_stage1_FKGJ6ND6JC.json",
+      "size": 27,
+      "sha256": "c5d61f1832d86b509baf815a50ad02eef4c043ab01d4f1d95b22e4f2819440a8",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/level_stage1_FKGJ6ND6JC.json"
+    },
+    {
+      "path": "raw/level_stage1_FKQKDMDRJJ.json",
+      "size": 25,
+      "sha256": "2cb749dca665bd0903e62fbc49750cd7b45a73993dcd5e8b5a97fff3c2c9be22",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/level_stage1_FKQKDMDRJJ.json"
+    },
+    {
+      "path": "raw/level_stage1_FKSZF7H93C.json",
+      "size": 25,
+      "sha256": "5992a03e242074d6b0074466b6ccd2f64fce31f550c07d061af12d1a85c9190e",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/level_stage1_FKSZF7H93C.json"
+    },
+    {
+      "path": "raw/level_stage1_FKWACH243J.json",
+      "size": 27,
+      "sha256": "1679dee192ce679ac1a0a8dcec45f6c6a50bef6512e0ceb005e7eff39cfdebbc",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/level_stage1_FKWACH243J.json"
+    },
+    {
+      "path": "raw/level_stage1_FKZUX77L3J.json",
+      "size": 25,
+      "sha256": "5992a03e242074d6b0074466b6ccd2f64fce31f550c07d061af12d1a85c9190e",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/level_stage1_FKZUX77L3J.json"
+    },
+    {
+      "path": "raw/level_stage1_P3VU2MDRJC.json",
+      "size": 27,
+      "sha256": "1853446a0f1b5fe14657b028b4fa3b46414f7cf82c7ad22c4d698ec5b4fde1e1",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/level_stage1_P3VU2MDRJC.json"
+    },
+    {
+      "path": "raw/level_stage1_PK2L442EKJ.json",
+      "size": 27,
+      "sha256": "a55d29c61fa1dcb6aa400f352e886ef3454cf2dbddd6261beacc4d9ed626f23c",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/level_stage1_PK2L442EKJ.json"
+    },
+    {
+      "path": "raw/level_stage1_PK9ZNE24KC.json",
+      "size": 27,
+      "sha256": "1679dee192ce679ac1a0a8dcec45f6c6a50bef6512e0ceb005e7eff39cfdebbc",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/level_stage1_PK9ZNE24KC.json"
+    },
+    {
+      "path": "raw/level_stage1_PKY56HN43J.json",
+      "size": 27,
+      "sha256": "1679dee192ce679ac1a0a8dcec45f6c6a50bef6512e0ceb005e7eff39cfdebbc",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/level_stage1_PKY56HN43J.json"
+    },
+    {
+      "path": "raw/level_stage1b_F38JS22EKC.json",
+      "size": 44,
+      "sha256": "3dc55486371227fce575a98fcefac4059be7f08c7d5771f0d66fee5ce74b63e0",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/level_stage1b_F38JS22EKC.json"
+    },
+    {
+      "path": "raw/level_stage1b_P3VU2MDRJC.json",
+      "size": 148,
+      "sha256": "2a9baf379356555baffd03de374900e118369ece56b2f64953ac0641f5eadfa0",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/level_stage1b_P3VU2MDRJC.json"
+    },
+    {
+      "path": "raw/level_stage1b_PK2L442EKJ.json",
+      "size": 76,
+      "sha256": "eb3d697bce1af7268f4d1c08faff065b3808f208bc4e12303ecaae513b8fb589",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/level_stage1b_PK2L442EKJ.json"
+    },
+    {
+      "path": "raw/level_stage1b_PK9ZNE24KC.json",
+      "size": 27,
+      "sha256": "04c88c95cb4bcc1b3341ceace3d78239ee31e21b14a36f86fbf506373eaeb191",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/level_stage1b_PK9ZNE24KC.json"
+    },
+    {
+      "path": "raw/level_weboffice.json",
+      "size": 11454,
+      "sha256": "60109240723f11d7bc8952dbf6a992d994c3e747fc2061720e56f26bf264aaec",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/level_weboffice.json"
+    },
+    {
+      "path": "raw/levels_extract_F337HB86JJ.json",
+      "size": 139619,
+      "sha256": "1ac51fc52500598b00abe4e6c87c3556ce80386b65627aec42777e8f5be272ce",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_F337HB86JJ.json"
+    },
+    {
+      "path": "raw/levels_extract_F353G286CC.json",
+      "size": 18974,
+      "sha256": "eda7d6a40d81a04bfc150c2cb3fdbe3737bfca7bd5c4aa267f29269c182e432e",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_F353G286CC.json"
+    },
+    {
+      "path": "raw/levels_extract_F36PSNNEKC.json",
+      "size": 17405,
+      "sha256": "bae7bb62248b43c3146609c44fb2faae44be16bbd59ea17f853ec0059029403a",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_F36PSNNEKC.json"
+    },
+    {
+      "path": "raw/levels_extract_F38JS22EKC.json",
+      "size": 196499,
+      "sha256": "66b31f194840d54aea0fd5ecaf4e93ad48fe9b3f253586fc5f6f7d8d6cce2f49",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_F38JS22EKC.json"
+    },
+    {
+      "path": "raw/levels_extract_F3MU7774KC.json",
+      "size": 149477,
+      "sha256": "52ed91c8e607c9872ff0db07d9448131c641adc894d1ce2dfcff5b1a0773c107",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_F3MU7774KC.json"
+    },
+    {
+      "path": "raw/levels_extract_F3NAS22E3C.json",
+      "size": 204823,
+      "sha256": "971c2c854f83e1ecee4281a8d2d9c61d84e7af27196d9f39d3397e4e4ba86fb7",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_F3NAS22E3C.json"
+    },
+    {
+      "path": "raw/levels_extract_F3QWN4N43C.json",
+      "size": 24683,
+      "sha256": "0c545a3199869ef33419a748d3b1013d25809701ff1b3bb0464c510b2361f98e",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_F3QWN4N43C.json"
+    },
+    {
+      "path": "raw/levels_extract_F3QYSD523C.json",
+      "size": 92306,
+      "sha256": "515e56260d689ad7b6a211cd3449e5febb448198bb25293a257856ea1fdfd37e",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_F3QYSD523C.json"
+    },
+    {
+      "path": "raw/levels_extract_F3S7QND6CJ.json",
+      "size": 18994,
+      "sha256": "320dd123c0477abd47cda7ef91e465b6b4bfea438e93d689a56cc37059177520",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_F3S7QND6CJ.json"
+    },
+    {
+      "path": "raw/levels_extract_F3TQS8XN3C.json",
+      "size": 14914,
+      "sha256": "9876da9412a3a130171ba031f1335ea9becc9850a997e7866016ad7aa1fba39a",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_F3TQS8XN3C.json"
+    },
+    {
+      "path": "raw/levels_extract_F3W77ZP43J.json",
+      "size": 17833,
+      "sha256": "bf7abfd78282609f8349e668529124501bf6f5ccd21ff59ed276ce60bd4e7dd0",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_F3W77ZP43J.json"
+    },
+    {
+      "path": "raw/levels_extract_F3WM6H243C.json",
+      "size": 16451,
+      "sha256": "67fca87c80cdb5abb811adc61a9f3c02cc3d4bc81ed81a1db0bf6aa5459d1bae",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_F3WM6H243C.json"
+    },
+    {
+      "path": "raw/levels_extract_FKBWQN8RJJ.json",
+      "size": 86908,
+      "sha256": "26b44c4c1779a9f668c7f84bdddd87fb153bba7d26487b6fb92d7f2bcaae2189",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_FKBWQN8RJJ.json"
+    },
+    {
+      "path": "raw/levels_extract_FKCHCH24KC.json",
+      "size": 122465,
+      "sha256": "71e6dff0c26d9c9a8e9017933d372a91952975ac57f99fa2976b025535998b8b",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_FKCHCH24KC.json"
+    },
+    {
+      "path": "raw/levels_extract_FKG8Y3E5ZJ.json",
+      "size": 144351,
+      "sha256": "2dad73d381b90e645a579406b6c1af0aac8bea9b3555c12b82d91438a6b7cca0",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_FKG8Y3E5ZJ.json"
+    },
+    {
+      "path": "raw/levels_extract_FKGJ6ND6JC.json",
+      "size": 185929,
+      "sha256": "f49d8d3c9354b353ced3dd0f4574f5673e7a6d86f22f6f7d313bf00f99e7bbdf",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_FKGJ6ND6JC.json"
+    },
+    {
+      "path": "raw/levels_extract_FKHUHYF43J.json",
+      "size": 62528,
+      "sha256": "0a4c1069b330be9d83a18020fa8b14d1f4c0afe3aec029de019d8e7791d294bf",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_FKHUHYF43J.json"
+    },
+    {
+      "path": "raw/levels_extract_FKJDHH774KJ.json",
+      "size": 70957,
+      "sha256": "939bc882042602e6452f1be8ba874cefb4f51c1fc6ad1f5093a21dc53e16d747",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_FKJDHH774KJ.json"
+    },
+    {
+      "path": "raw/levels_extract_FKQKDMDRJJ.json",
+      "size": 107275,
+      "sha256": "1e71266f2e628e96212b37b5d28e41b98e4bff4e67927dd8b4128745bb28ee14",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_FKQKDMDRJJ.json"
+    },
+    {
+      "path": "raw/levels_extract_FKSZF7H93C.json",
+      "size": 55484,
+      "sha256": "99c4654a5a59e9a4629b3693069270fb80714a3a644d24c8fccdd5c694f83a7e",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_FKSZF7H93C.json"
+    },
+    {
+      "path": "raw/levels_extract_FKU3ZSCNKC.json",
+      "size": 66008,
+      "sha256": "0f0cae1e92edb2f3fb16757d01c4e8cb49dd54b1f9d93eefe029c0bf25a4b66a",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_FKU3ZSCNKC.json"
+    },
+    {
+      "path": "raw/levels_extract_FKWACH243J.json",
+      "size": 177158,
+      "sha256": "b915e9b7df95217cb7e84381c2466222d0edfee64b54443c597fc8f00821b320",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_FKWACH243J.json"
+    },
+    {
+      "path": "raw/levels_extract_FKZ7L286CC.json",
+      "size": 18011,
+      "sha256": "111abef1eaffd0bc8a04504ad59343c3142846f2d2a70baf606309c378462024",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_FKZ7L286CC.json"
+    },
+    {
+      "path": "raw/levels_extract_FKZUX77L3J.json",
+      "size": 70025,
+      "sha256": "0ac3d26e2c345dc733e66be75c09fd9fb2f01a4ffa221423ff6efa49bd914e23",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_FKZUX77L3J.json"
+    },
+    {
+      "path": "raw/levels_extract_P3A38774KJ.json",
+      "size": 20274,
+      "sha256": "8e7d4624d0b99407f8ccd5bfaf5d4cf8c8f12013b1082b824dcbb704e95e39b8",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_P3A38774KJ.json"
+    },
+    {
+      "path": "raw/levels_extract_P3A3LVXQZJ.json",
+      "size": 26455,
+      "sha256": "ce0b89e16d8f57536ee877c6bc817380cb0ca29a019a50b7490f2c453d6b4bd7",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_P3A3LVXQZJ.json"
+    },
+    {
+      "path": "raw/levels_extract_P3BEJ724KJ.json",
+      "size": 37622,
+      "sha256": "ab66bfa43781eb81ddaaf1bf5ba8fc5cf60c8ec929c448c9c00d46cf05497207",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_P3BEJ724KJ.json"
+    },
+    {
+      "path": "raw/levels_extract_P3EJQ5J2KJ.json",
+      "size": 56082,
+      "sha256": "8b4f65aae53401e0e039f9a2daac63766d3ee98948102d32f63f916a296196f8",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_P3EJQ5J2KJ.json"
+    },
+    {
+      "path": "raw/levels_extract_P3GX928RJC.json",
+      "size": 124829,
+      "sha256": "0847170636c5c832a5f2a20b26f81bc0ba1eda9b3cc48428e916fd7a4d6867dc",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_P3GX928RJC.json"
+    },
+    {
+      "path": "raw/levels_extract_P3HU5TXWZJ.json",
+      "size": 142736,
+      "sha256": "b03bc6fbb9d8f82ddac3f39f1775c9ce3c88b5130ebf35d5409a0cd764ba08c7",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_P3HU5TXWZJ.json"
+    },
+    {
+      "path": "raw/levels_extract_P3PP7YPEKC.json",
+      "size": 131069,
+      "sha256": "3dbffbe7f280cf8d9c6b3c1359ad700bde17170b2e67a71214b1846f5713f962",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_P3PP7YPEKC.json"
+    },
+    {
+      "path": "raw/levels_extract_P3RD2B86JC.json",
+      "size": 133328,
+      "sha256": "2626535facd709db201189475a7f44c8946a5e668e76b8c49046187ff80a4dd0",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_P3RD2B86JC.json"
+    },
+    {
+      "path": "raw/levels_extract_P3VU2MDRJC.json",
+      "size": 292905,
+      "sha256": "96e57f02fbce4f3208a878db6be5398171248e9c70787660b36588c247573e67",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_P3VU2MDRJC.json"
+    },
+    {
+      "path": "raw/levels_extract_P3WU62DRJJ.json",
+      "size": 90856,
+      "sha256": "4ae3c54fb92d6fc19cbe6abb7cafc00ea4c626ddb2738053fba2c45a0e7c7b97",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_P3WU62DRJJ.json"
+    },
+    {
+      "path": "raw/levels_extract_PK2L442EKJ.json",
+      "size": 220867,
+      "sha256": "15770f2076bf33c2f902a483a76e1e9dd13b9da5f908a4523831354187eaaad4",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_PK2L442EKJ.json"
+    },
+    {
+      "path": "raw/levels_extract_PK5VREH9KC.json",
+      "size": 21906,
+      "sha256": "c4e9747d9bd889eca6a82a0b8c200d0cfd499229a05313cbe40540ad138b1e1f",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_PK5VREH9KC.json"
+    },
+    {
+      "path": "raw/levels_extract_PK89XND6JC.json",
+      "size": 110630,
+      "sha256": "533253b56cb9bdeb8594c3e6f65bdd0d54e87e65d529c2137a141c3de7cc1aa2",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_PK89XND6JC.json"
+    },
+    {
+      "path": "raw/levels_extract_PK9ZNE24KC.json",
+      "size": 215105,
+      "sha256": "0026897357c5556a4e0afaa671e524a2b4e30d3a635c39fb50d0a33e7135e753",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_PK9ZNE24KC.json"
+    },
+    {
+      "path": "raw/levels_extract_PKK7YV5WZC.json",
+      "size": 163751,
+      "sha256": "4e7dba1248e81983e1946a7dc32e94e4ee89e46916a19dfceaba548856f4a601",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_PKK7YV5WZC.json"
+    },
+    {
+      "path": "raw/levels_extract_PKMCCHD6CJ.json",
+      "size": 21075,
+      "sha256": "c27c744d8223e776d7edd2487de7ba48d0303ce1ec58dd0865ab50948037d1e2",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_PKMCCHD6CJ.json"
+    },
+    {
+      "path": "raw/levels_extract_PKNZR4HLKC.json",
+      "size": 243982,
+      "sha256": "f3da8dd976b166cf9a72ac5e1c0faaa95fb9c7e7617a84a5620e42d50327ce1b",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_PKNZR4HLKC.json"
+    },
+    {
+      "path": "raw/levels_extract_PKQ3KD5NKJ.json",
+      "size": 109305,
+      "sha256": "f0e181178d139383a6405ccd08587115a441ee044d96cb1ebfeff42b4acc4d68",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_PKQ3KD5NKJ.json"
+    },
+    {
+      "path": "raw/levels_extract_PKQU9N86CC.json",
+      "size": 104749,
+      "sha256": "adda8764421793e644574cf0b881fef940544fba44ffa186b539f75dee699012",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_PKQU9N86CC.json"
+    },
+    {
+      "path": "raw/levels_extract_PKY56HN43J.json",
+      "size": 114248,
+      "sha256": "abb6e2cc172698c0f81a4f920f046fa09fae8900551b8c18fd75aee12ef308f4",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_PKY56HN43J.json"
+    },
+    {
+      "path": "raw/levels_extract_PKY6RHNEKJ.json",
+      "size": 216825,
+      "sha256": "d534ecddfe8867ee32f3ef4ef4b46bf86ab2eefd8cb51869c1aa3099dfd5cd6c",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_PKY6RHNEKJ.json"
+    },
+    {
+      "path": "raw/levels_extract_PKZAQ5CN3J.json",
+      "size": 67108,
+      "sha256": "f1a2b1489b692a6ca5bfd32615ae477d82444ce47a0e6962db765e834adcafb8",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_extract_PKZAQ5CN3J.json"
+    },
+    {
+      "path": "raw/levels_iframes.json",
+      "size": 10270,
+      "sha256": "ce4741233b38e303748cfcbc071725c0c1474a8fdcd7bcb5551f1b18c8a9cab6",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_iframes.json"
+    },
+    {
+      "path": "raw/levels_menu.json",
+      "size": 9643,
+      "sha256": "dbda64dd7eaff3d2b195c2d2409ad19c03ffb002e712becda552685d82d6328b",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/levels_menu.json"
+    },
+    {
+      "path": "raw/media.json",
+      "size": 1846390,
+      "sha256": "34c7098fa374b1e5c0643c437f8f03350d7f8b43b0fdd3bd58d58fcbdb19040d",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/media.json"
+    },
+    {
+      "path": "raw/media_all.json",
+      "size": 1193075,
+      "sha256": "744cfa691d973f64e581c4d76fa5096c5871bd50b574ee4195612e8e7f46b724",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/media_all.json"
+    },
+    {
+      "path": "raw/media_batch_00.json",
+      "size": 165215,
+      "sha256": "03da639d33e0d27cc3fb02c62d9921c7254a7a04652e7e449f0d28ffd7ac5077",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/media_batch_00.json"
+    },
+    {
+      "path": "raw/media_batch_01.json",
+      "size": 151024,
+      "sha256": "cdedb4c69dda3645f4a16da7f6923e6bd4b60be93df9ee4f002d6f3615b23f2c",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/media_batch_01.json"
+    },
+    {
+      "path": "raw/media_batch_02.json",
+      "size": 195080,
+      "sha256": "f2621336f1694dbe8768e41787ee28ff2eaa6003a88a6f79ca2bd2fc5b1c0386",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/media_batch_02.json"
+    },
+    {
+      "path": "raw/media_batch_03.json",
+      "size": 260237,
+      "sha256": "55d0c3921a981f92701e1cddcdff4331aec76c68effe5e3c8f654f8f0dae155f",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/media_batch_03.json"
+    },
+    {
+      "path": "raw/media_before_levels.json",
+      "size": 1051370,
+      "sha256": "2e668cea0e0e090aa4c38d26d897af814c7c05201907598532911522a8b2c399",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/media_before_levels.json"
+    },
+    {
+      "path": "raw/merge_levels.js",
+      "size": 1774,
+      "sha256": "34119d1b3cd7e330c000d074d02c4edfade29df351d29665cd62d6af430ebb02",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/merge_levels.js"
+    },
+    {
+      "path": "raw/paper_4aaf05c7.json",
+      "size": 5292,
+      "sha256": "33bbebfc0be308766048f646eb179034fb29658881adb7ee2c5b69550f5944b6",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/paper_4aaf05c7.json"
+    },
+    {
+      "path": "raw/papers/01.json",
+      "size": 6504,
+      "sha256": "5f897d8c989278e8d5230ae65ca4c7a3a33902cbaddc81389ff763c43ddfc07e",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/papers/01.json"
+    },
+    {
+      "path": "raw/papers/02.json",
+      "size": 6534,
+      "sha256": "40761370a9be5e0ae352f23a416e0bc718821cc35640b4fd59dad72dde5b8ad1",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/papers/02.json"
+    },
+    {
+      "path": "raw/papers/03.json",
+      "size": 6695,
+      "sha256": "8b78e973e9aa8fc3e8b2c2afca96cdd0c0fbf99aeebe7524b1372226da4959cf",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/papers/03.json"
+    },
+    {
+      "path": "raw/papers/04.json",
+      "size": 8267,
+      "sha256": "3635b0700dc8f6fc758937bf16767fc507a357c403f79cf70222f4f653b7b76b",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/papers/04.json"
+    },
+    {
+      "path": "raw/papers/05.json",
+      "size": 8713,
+      "sha256": "ad2d8c3ea6e96ae16f84c34c027b95289944d418b2a8afe6f7ddbadbe520ecca",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/papers/05.json"
+    },
+    {
+      "path": "raw/papers/06.json",
+      "size": 5795,
+      "sha256": "7cb8a75aeb1fd6e2090c4bd54c41589a9e97bc394899dab27bccff1f737d7e31",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/papers/06.json"
+    },
+    {
+      "path": "raw/papers/07.json",
+      "size": 9580,
+      "sha256": "54064c0c1807a885e2c9fe17b040251af37f72c0897d59e51e4052ea0aab8dd2",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/papers/07.json"
+    },
+    {
+      "path": "raw/papers/08.json",
+      "size": 10770,
+      "sha256": "94bd18a438b895f5adc0591bb6cd189706e775a86739e6655137ba15e1439c1b",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/papers/08.json"
+    },
+    {
+      "path": "raw/papers/09.json",
+      "size": 7009,
+      "sha256": "f919399abc7747835d01e8ce66024d65e54a21d20adae0692c874662c5c78f01",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/papers/09.json"
+    },
+    {
+      "path": "raw/papers/10.json",
+      "size": 5341,
+      "sha256": "b656ca12b786f2cf72dbedddf02d730266703a366d2e4adc8cde0a105e5476be",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/papers/10.json"
+    },
+    {
+      "path": "raw/rebuild_levels.js",
+      "size": 7233,
+      "sha256": "815e10ca7dc608746896b7ccf27d94452a733cec669f79efb48b675d05890133",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/rebuild_levels.js"
+    },
+    {
+      "path": "raw/retry_01.json",
+      "size": 108152,
+      "sha256": "274539eac8a7c8a78465555626c77f93e024ca17dc5151d5184161f5f00d6bcc",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/retry_01.json"
+    },
+    {
+      "path": "raw/retry_02.json",
+      "size": 57012,
+      "sha256": "5918c6fa21f8763cd4fb2e08dcd165d6f1b3a2e8bd2e9a28b2f6b944a97c2bb0",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/retry_02.json"
+    },
+    {
+      "path": "raw/retry_03.json",
+      "size": 183855,
+      "sha256": "c3fb9540636bc80ecddf270f7a86b2ecf916a9343b48c4c3325653c08d1840a1",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/retry_03.json"
+    },
+    {
+      "path": "raw/urc_api.js",
+      "size": 1935,
+      "sha256": "9769b79e99ba78c0140df8474cf1142f125bb086d4f3b7000e41a0736d249792",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/urc_api.js"
+    },
+    {
+      "path": "raw/urc_crypto.js",
+      "size": 448,
+      "sha256": "3a55e661f58186286313eede46d5a59df8adffdeb3a5c9dd1392802be2c4bcaf",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/urc_crypto.js"
+    },
+    {
+      "path": "raw/urc_index.js",
+      "size": 1372947,
+      "sha256": "294ccfa1f008f3ac80ac1e64593a9948e7c671169c3761906a7138d7754c064b",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/urc_index.js"
+    },
+    {
+      "path": "raw/urc_preview.js",
+      "size": 3988,
+      "sha256": "677b26a3c13a054d8270a7f95ba4fde27658030d2158419842663b18f5d68acc",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/urc_preview.js"
+    },
+    {
+      "path": "raw/videos.json",
+      "size": 13524,
+      "sha256": "9beb440ab09a54ef323a3db65ee3560d49f4977b920dc008160e3ba3430e0060",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/videos.json"
+    },
+    {
+      "path": "raw/wo_app-ready-pc.64478f1b.chunk.zh-CN.js",
+      "size": 276637,
+      "sha256": "000b585e06e876b4f6cfc1a198d865456b5aa6fc84ce8b4d980a08a811b5d8bf",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/wo_app-ready-pc.64478f1b.chunk.zh-CN.js"
+    },
+    {
+      "path": "raw/wo_app_ready.js",
+      "size": 1838057,
+      "sha256": "7be1791a6190d87d57579def6efd782b2009f8981a66cb7026585e7f0db5c26f",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/wo_app_ready.js"
+    },
+    {
+      "path": "raw/wo_common.2b1d9006.chunk.zh-CN.js",
+      "size": 178059,
+      "sha256": "64a0f33be568b79a1ca5179ca387e9a62097ac59bf8e476a8c432e11f6a27453",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/wo_common.2b1d9006.chunk.zh-CN.js"
+    },
+    {
+      "path": "raw/wo_pc.41cffd25.chunk.zh-CN.js",
+      "size": 153757,
+      "sha256": "c54067141810cb61d2a388943278a92979754e137062be499ea2821479aa9065",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/wo_pc.41cffd25.chunk.zh-CN.js"
+    },
+    {
+      "path": "raw/wo_pdf_app.js",
+      "size": 690013,
+      "sha256": "15a4ee44f3864a5b0780e38453e4855558cd82df020c2c319459175846eddc18",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/raw/wo_pdf_app.js"
+    },
+    {
+      "path": "网络系统安全-全文.md",
+      "size": 786423,
+      "sha256": "76b6dd246b04d177d6197ecbc7a1742b2d74fc0355dcbfbe8e52d6055790eeef",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/网络系统安全-全文.md"
+    },
+    {
+      "path": "网络系统安全-图文版.html",
+      "size": 1508081,
+      "sha256": "a5322fd2867cd66efd5edff1661368fd7c1ba9c8ea49fba5397edf0bcad93063",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/网络系统安全-图文版.html"
+    },
+    {
+      "path": "网络系统安全-图文版.md",
+      "size": 1399664,
+      "sha256": "9872373cb5f08fd6a64ee3a103c1e46ba4ab2c00a941475a731658a2ca48f0f5",
+      "repo": "network-system-security-book",
+      "storage": "direct",
+      "repo_path": "payload/网络系统安全-图文版.md"
+    }
+  ]
+}

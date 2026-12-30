@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>能力图谱使用说明｜网络系统安全</title><style>
+:root{--ink:#1f2329;--muted:#6b7280;--line:#e5e7eb;--accent:#2f5ea8;--bg:#eef0f3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Songti SC","SimSun","Source Han Serif SC","Noto Serif CJK SC",serif;font-size:17px;line-height:1.95}
+.shell{margin-left:300px;min-height:100vh}
+.book{max-width:860px;margin:0 auto;background:#fff;padding:64px 72px 96px;box-shadow:0 2px 24px rgba(0,0,0,.08)}
+.sidebar{position:fixed;left:0;top:0;bottom:0;width:300px;z-index:30;background:#f7f8fa;border-right:1px solid var(--line);overflow-y:auto;overscroll-behavior:contain;font-family:"Microsoft YaHei","PingFang SC",sans-serif;font-size:13px;line-height:1.6}
+.sb-head{padding:20px 18px 14px;border-bottom:1px solid var(--line);background:#fff}
+.sb-book{font-size:15px;font-weight:700;color:var(--ink);letter-spacing:1px}
+.sb-sub{font-size:12px;color:var(--muted);margin-top:4px}
+.sb-sub a{color:var(--accent);text-decoration:none}
+.sb-nav{padding:10px 8px 48px}
+.sb-tree,.sb-tree ul{list-style:none;margin:0;padding:0}
+.sb-tree ul{padding-left:10px;margin-left:8px;border-left:1px dashed #dde2e9}
+.sb-tree li{margin:0}
+.sb-tree a,.sb-t{display:block;padding:5px 8px;border-radius:4px;color:#374151;text-decoration:none;font-size:13px;line-height:1.55;word-break:break-word}
+.sb-tree a:hover{background:#eaf0fa;color:var(--accent)}
+.sb-tree a.active{background:#e3ecfa;color:var(--accent);font-weight:600}
+.sb-tree>.sb-branch>.sb-row>a{font-weight:600;color:#1f2937}
+.sb-row{display:flex;align-items:flex-start;gap:2px}
+.sb-row>a,.sb-row>.sb-t{flex:1;min-width:0}
+.sb-caret{flex:none;width:20px;height:22px;margin-top:3px;padding:0;border:0;background:transparent;color:#9aa3af;font-size:11px;line-height:1;cursor:pointer;border-radius:4px}
+.sb-caret:hover{background:#e5e9f0;color:#4b5563}
+.sb-branch.collapsed>.sb-row>.sb-caret{transform:rotate(-90deg)}
+.sb-branch.collapsed>ul{display:none}
+.sb-toggle{display:none;position:fixed;left:12px;bottom:16px;z-index:40;padding:9px 14px;border:1px solid #cfd6df;border-radius:20px;background:#fff;color:var(--accent);font-size:13px;box-shadow:0 2px 10px rgba(0,0,0,.12);cursor:pointer}
+h1{font-size:30px;text-align:center;margin:0 0 8px;letter-spacing:2px}
+.subtitle{text-align:center;color:var(--muted);font-size:14px;margin-bottom:6px}
+.notice{background:#f7f9fc;border:1px solid var(--line);border-left:4px solid var(--accent);padding:14px 18px;font-size:13px;color:#4b5563;line-height:1.8;margin:26px 0 40px;text-indent:0}
+h2{font-size:24px;margin:56px 0 20px;padding-bottom:10px;border-bottom:1px solid var(--line);font-weight:700}
+h3{font-size:20px;margin:38px 0 14px;font-weight:700}
+h4{font-size:17px;margin:26px 0 10px;font-weight:700;color:#2b3440}
+h5,h6{font-size:16px;margin:20px 0 8px;font-weight:700;color:#374151}
+p{text-indent:2em;margin:0 0 14px;text-align:justify}
+p.formula{text-indent:0;text-align:center;margin:8px 0}
+p.formula img{max-height:2.8em;max-width:90%;vertical-align:middle}
+figure{text-align:center;margin:24px 0}
+figure img{max-width:100%;height:auto;border-radius:2px}
+figcaption{font-size:14px;color:var(--muted);margin-top:8px;text-indent:0}
+figure.video video{width:100%;max-height:520px;background:#000}
+table{border-collapse:collapse;margin:18px auto;font-size:15px;max-width:100%;display:block;overflow-x:auto}
+td{border:1px solid #cfd6df;padding:8px 12px;vertical-align:top}
+tr:first-child td{background:#f4f6f9;font-weight:600}
+ul,ol{margin:0 0 16px 2em;padding-left:1.2em}
+li{margin:4px 0}
+.embed{margin:22px 0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fafbfc}
+.src-link{margin:10px 0 22px;font-size:13px;text-indent:0}
+.src-link a{color:var(--accent)}
+.embed-h{font-size:13px;color:#4b5563;background:#f1f4f8;padding:8px 14px;border-bottom:1px solid var(--line);text-indent:0}
+.embed iframe{width:100%;height:640px;border:0;background:#fff;display:block}
+.embed-a{padding:8px 14px;font-size:12px;color:var(--muted);display:flex;gap:12px;flex-wrap:wrap;align-items:center;text-indent:0}
+.embed-a a{color:var(--accent)}
+.embed-a .paper-local{font-weight:600}
+.embed-a code{font-size:11px;color:#6b7280;word-break:break-all}
+.toc{columns:2;column-gap:40px;font-size:14px;line-height:2;text-indent:0}
+.toc a{color:var(--ink);text-decoration:none}
+.toc a:hover{color:var(--accent)}
+@media (max-width:1100px){
+.shell{margin-left:0}
+.sidebar{transform:translateX(-100%);transition:transform .22s ease;box-shadow:2px 0 18px rgba(0,0,0,.14);width:290px}
+.sidebar.open{transform:none}
+.sb-toggle{display:block}
+.book{max-width:860px}
+}
+@media (max-width:760px){.book{padding:32px 22px}h2{font-size:21px}}
+@media print{.shell{margin-left:0}.sidebar,.sb-toggle{display:none}body{background:#fff}.book{box-shadow:none;max-width:none;padding:0}.embed iframe{display:none}}
+</style></head>
+<body><aside class="sidebar" id="sidebar">
+<div class="sb-head"><div class="sb-book">能力图谱使用说明</div><div class="sb-sub">1 节 · <a href="../网络系统安全-图文版.html">返回全书</a></div></div>
+<nav class="sb-nav"><ul class="sb-tree"><li class="sb-leaf"><a href="#sec-1">能力图谱使用说明</a></li></ul></nav>
+</aside>
+<button class="sb-toggle" id="sbToggle" type="button" aria-label="打开目录">目录</button><div class="shell"><main class="book"><h1 id="sec-1">能力图谱使用说明</h1>
+<div class="subtitle">《网络系统安全》· 图文版</div>
+<div class="notice">图片已保存至 <code>../assets/</code>；交互内容需联网并登录平台。</div>
+<p>作为教学设计与内容开发的主线，能力与素质图谱是本教材的创新与特色之一。正确理解图谱的构建与使用有利于充分发挥本教材的教学价值，下面从图谱的构建与使用两个维度说明。</p>
+<h3>1. 产出导向的能力与素质图谱构建</h3>
+<p>遵循工程教育专业认证所倡导的OBE（outcome based education，基于产出的教育）教学理念，采用反向设计方法，以网络安全工程师、网络系统工程师、网络测试工程师等相关职业角色的岗位职业能力与素质为出发点，参考中国工程教育认证协会给出的通用毕业要求，确定了支撑岗位职业能力与素质的毕业要求，进一步支撑毕业要求，以更加细化的能力与素质描述给出课程的教学目标，并将课程目标落实到教材各章的教学子目标，建立了四级结构的能力与素质图谱（注：简称“能力图谱”），如表1所示。其中，英文缩写“PC”表示职业能力（professional competencies），“GO”表示毕业要求（graduate outcomes），“CLO” 表示课程教学目标（course learning objectives），“SO”表示相关章的教学子目标（sub-objective）。为了更简明地表达能力图谱，图 1 删除了表 1 中各级能力的文字描述，仅保留了对应的编码，给出了图形结构的能力与素质图谱，读者可以从图1中更加直观、明确地看到各项能力与素质的演进路径。</p><p>表 1    能力与素质图谱的完整描述</p><table><tbody><tr><td>职业能力分项</td><td>对应的毕业要求</td><td>对应的课程教学目标</td><td>关联的相关章子目标</td></tr><tr><td>PC-1 专业基础扎实：具有分析和解决网络安全问题所需的计算机、网络、信息安全、法律法规知识</td><td>GO-1 工程知识：具备从事网络工程专业工作所需的数学与自然科学的教学基础与网络、计算机科学与网络工程专业知识，能够将其用于解决复杂网络工程问题</td><td>CLO-1 能够利用计算机系统与网络安全相关知识，依据网络安全相关的体系结构或模型，对复杂网络安全问题及其产生与防范的原理或机制进行推演与分析</td><td>SO-1-1 到 SO-10-1</td></tr><tr><td>CLO-2 能够综合运用网络安全多元技术知识，结合网络安全法律、法规与伦理，对网络安全求解方法或解决方案的正确性与合理性、先进性与有效性进行分析和综合比较</td><td>SO-2-2<br>SO-3-2<br>SO-4-2<br>SO-5-2<br>SO-6-2<br>SO-7-2<br>SO-9-2</td></tr><tr><td>PC-2 分析能力强：系统性综合技术、流程、人为等因素，准确识别和快速定位复杂网络安全问题及其根源</td><td>GO-2 问题分析：具备解决复杂网络工程问题的计算思维和工程意识，能够应用数学与自然科学、计算机科学与网络工程的基本原理与方法，识别、分析和表达复杂网络系统规划与设计、开发和应用中的问题，并通过文献研究与利用，获得有效结论</td><td>CLO-3 能够立足全局安全，运用网络安全原理和应用背景知识，从安全性、经济性、合规性等角度识别与分析网络系统的安全问题与需求，定位其中的关键问题与需求，区分技术与非技术性问题与需求，理清不同问题或需求之间的依赖或制约关系，并进行恰当的表达</td><td>SO-1-2<br>SO-2-3<br>SO-3-3<br>SO-4-3<br>SO-6-3<br>SO-7-3<br>SO-2-3<br>SO-8-2<br>SO-9-3<br>SO-10-2</td></tr><tr><td>CLO-4 理解网络安全问题的求解方法与解决方案不是唯一的，能够借助多源文献与信息资源的查阅与研读、不同网络安全知识与技术的利用，获得求解问题与满足需求的不同思路、方法与方案</td><td>SO-2-4<br>SO-3-4<br>SO-4-4<br>SO-5-3<br>SO-6-4<br>SO-7-4<br>SO-8-3<br>SO-9-4</td></tr><tr><td>CLO-5 能够面向网络系统安全问题与需求的可能求解思路、方法与解决方案，从安全性、经济性、合规性等影响因素进行考虑不同的技术与非技术性角度分析，并考虑可行性与有效性，通过比较与综合获得合适、可用的思路、方法或方案</td><td>SO-2-5<br>SO-3-5<br>SO-4-5<br>SO-5-4<br>SO-6-5<br>SO-7-5<br>SO-8-4</td></tr><tr><td>PC-3 设计能力强：<br>根据网络系统生命周期设计解决方案，考虑各种影响因素，并在解决问题中有创新意识与思维</td><td>GO-3 设计解决方案：能够面向网络系统生命周期和工程实践的基本环节，设计针对复杂网络工程问题、满足特定应用需求的解决方案，并在设计环节中体现创新意识，考虑社会、健康、安全、法律、文化以及环境等因素</td><td>CLO-6 具有网络安全系统观，能够在网络安全技术性问题与需求之外，将经济与成本、法律与伦理、社会与文化、可持续发展等影响因素，作为网络安全需求或问题空间的一部分，在设计网络安全解决方案中予以综合考虑</td><td>SO-1-3<br>SO-2-6<br>SO-3-6<br>SO-4-6<br>SO-5-5<br>SO-6-6<br>SO-9-5<br>SO-10-3</td></tr><tr><td>CLO-7 具有创新意识，能够在网络安全解决方案设计中，针对安全痛、难点问题，积极有效地采用网络安全先进技术、思想与方法；或就多元安全需求与影响因素之间所存在的制约与冲突，能够给出独到的或具有一定创新性的解决思路、方法或方案，进行合理的消解或折衷</td><td>SO-5-6<br>SO-10-4</td></tr><tr><td>PC-4 实战能力强：具有网络安全部署、防御与对抗能力</td><td>GO-4 使用现代工具：能够针对复杂网络工程问题，开发、选择与使用恰当的技术、资源、环境和工具，用于复杂网络工程问题及解决方案的规划与设计、部署与实施、测试与模拟，并能够理解其局限性</td><td>CLO-8 能够根据网络系统安全设计与实现、测试与验证等需要，选择恰当的安全技术与工具、设备与资源，用于网络工程相关问题或其求解方案的分析、设计、部署与测试</td><td>SO-4-7<br>SO-5-7<br>SO-6-7<br>SO-7-6<br>SO-9-6<br>SO-10-5</td></tr><tr><td>CLO-9 能够选择与运用网络安全、软件定义网络、人工智能等领域适当的虚拟仿真工具，进行网络系统安全解决方案的模拟与分析，并能理解模拟系统与真实系统之间的异同点</td><td>SO-4-8<br>SO-8-5</td></tr><tr><td>PC-5 高度的责任感：充分认识网络安全对于国家、企业和个人的重要性，和个人履职中应具备的行为约束、责任担当与职业忠诚</td><td>GO-5 工程与社会：能够基于网络工程相关背景知识进行合理分析，评价网络工程实践和复杂网络工程问题解决方案对社会、健康、安全、法律、文化以及可持续发展的影响，并理解应承担的责任</td><td>CLO-10 能够认识网络系统安全对经济、社会、法律等方面的影响，认识网络安全技术与工具的双刃性，了解针对网络安全设计与实施、运行与监管所制定的技术标准、行业规范、产业政策与法律法规，认识依标、合规、遵章、守法对于网络系统安全设计、实施与运行的必要性与重要性</td><td>SO-1-4<br>SO-3-7<br>SO-5-8<br>SO-6-8<br>SO-7-7<br>SO-8-6<br>SO-9-7<br>SO-10-6</td></tr><tr><td>CLO-11 能够结合网络应用背景，综合运用网络安全和网络应用领域相关知识与方法，分析与评价网络系统安全解决方案在所对应的应用领域，对于社会、健康、安全、法律以及文化的可能影响，以及这些影响对网络系统安全解决方案设计与实施的制约，并理解方案所涉及的相关组织与个体在方案设计与实施中应承担的责任</td><td>SO-9-8</td></tr><tr><td>PC-6 团队能力强：具备在网络安全多学科团队中的个人履职与协同工作能力</td><td>GO-6 个人与团队：能够在多学科背景下的团队中承担个体、团队成员以及负责人的角色</td><td>CLO-12 能够理解网络安全规划、设计、实施、运维等活动和网络安全项目实施中的多学科协同和团队协作特性</td><td>SO-1-5<br>SO-9-9</td></tr><tr><td>CLO-13 能够在多学科背景的网络安全项目团队或团队协同的网络安全实践活动中，根据需要担任成员或负责人的角色，有效完成个人分工，积极和其他成员进行信息共享、协调与合作，达成预期的项目或团队工作目标</td><td>SO-10-7</td></tr><tr><td>PC-7 社会责任能力强：具有安全强国、为民的强烈责任，严格遵守安全职业规范</td><td>GO-7 伦理和职业规范：具备工程报国、工程为民的意识，具有人文社会科学素养和社会责任感，能够理解和应用工程伦理，在工程实践中遵守工程职业道德、规范和相关法律，履行责任</td><td>CLO-14 正确认识网络工程师的时代责任和历史使命，正确认识远大抱负和脚踏实地，具有网络安全报国、网络安全为民的使命担当意识和奋斗精神</td><td>SO-1-6</td></tr><tr><td>CLO-15 理解网络安全职业规范与工程伦理的内涵，认识网络安全技术与工具的双刃性，在网络系统的安全建设与实践活动中遵守国家和国际通行的网络安全法律法规，恪守职业规范，践行与国家核心价值、公共安全、社会福祉、可持续发展保持一致的责任与担当</td><td>SO-4-9</td></tr><tr><td>PC-8 沟通能力强：具有安全业务多元协作、安全要求准确表达、安全风险高效传达、安全决策有效支持等所需的口头与书面沟通能力</td><td>GO-8 沟通：能够就复杂网络工程问题或活动，与业界同行、社会公众等不同对象进行有效沟通和交流，包括撰写报告和设计文稿、陈述发言、清晰表达观点或回应指令，并具备一定的国际视野，能够在跨文化背景下进行沟通和交流</td><td>CLO-16 能够依照网络安全相关的技术标准或行业规范，就网络安全问题、技术方法、解决方案等，以文稿、图表、报告等方式，进行准确、规范的撰写；并能够根据沟通目标与对象、场景的不同，进行有效的口头陈述与交流</td><td>SO-4-10<br>SO-5-9<br>SO-6-9<br>SO-7-8<br>SO-9-10<br>SO-10-8</td></tr><tr><td>PC-9 国际视野广：具有跟踪国际网络安全动态和外语交流的能力；能理解跨国攻防规则，能够向非技术人员说明技术风险</td><td>CLO-17 具有对网络安全新技术、新应用、新热点的敏感性，能够通过查阅标准文档、检索技术网站、研读科技文献与产业发展报告等方式，了解和跟踪国内外网络安全技术发展动态</td><td>SO-2-7<br>SO-4-11<br>SO-5-10<br>SO-8-7</td></tr><tr><td>PC-10 自主学习能力强：具有跟踪技术发展和终身学习的意识与能力</td><td>GO-9 终身学习：具有自主学习和终身学习的意识，有不断学习和适应发展</td><td>CLO-18 能够认识网络安全技术与需求快速发展背景下，自主和终身学习对于网络工程师的重要性与必要性，并能够借助多元方式与途径，自主学习与获取网络安全领域相关的新问题、新知识、新技术与新方法</td><td>SO-1-7<br>SO-7-9<br>SO-9-11</td></tr></tbody></table><p>职业能力分项	对应的毕业要求	对应的课程教学目标	关联的相关章子目标<br>PC-1 专业基础扎实：具有分析和解决网络安全问题所需的计算机、网络、信息安全、法律法规知识	　　GO-1 工程知识：具备从事网络工程专业工作所需的数学与自然科学的教学基础与网络、计算机科学与网络工程专业知识，能够将其用于解决复杂网络工程问题	　　CLO-1 能够利用计算机系统与网络安全相关知识，依据网络安全相关的体系结构或模型，对复杂网络安全问题及其产生与防范的原理或机制进行推演与分析	SO-1-1 到 SO-10-1<br>CLO-2 能够综合运用网络安全多元技术知识，结合网络安全法律、法规与伦理，对网络安全求解方法或解决方案的正确性与合理性、先进性与有效性进行分析和综合比较	SO-2-2<br>SO-3-2<br>SO-4-2<br>SO-5-2<br>SO-6-2<br>SO-7-2<br>SO-9-2<br>PC-2 分析能力强：系统性综合技术、流程、人为等因素，准确识别和快速定位复杂网络安全问题及其根源	　　GO-2 问题分析：具备解决复杂网络工程问题的计算思维和工程意识，能够应用数学与自然科学、计算机科学与网络工程的基本原理与方法，识别、分析和表达复杂网络系统规划与设计、开发和应用中的问题，并通过文献研究与利用，获得有效结论	　　CLO-3 能够立足全局安全，运用网络安全原理和应用背景知识，从安全性、经济性、合规性等角度识别与分析网络系统的安全问题与需求，定位其中的关键问题与需求，区分技术与非技术性问题与需求，理清不同问题或需求之间的依赖或制约关系，并进行恰当的表达	SO-1-2<br>SO-2-3<br>SO-3-3<br>SO-4-3<br>SO-6-3<br>SO-7-3<br>SO-2-3<br>SO-8-2<br>SO-9-3<br>SO-10-2<br>CLO-4 理解网络安全问题的求解方法与解决方案不是唯一的，能够借助多源文献与信息资源的查阅与研读、不同网络安全知识与技术的利用，获得求解问题与满足需求的不同思路、方法与方案	SO-2-4<br>SO-3-4<br>SO-4-4<br>SO-5-3<br>SO-6-4<br>SO-7-4<br>SO-8-3<br>SO-9-4<br>CLO-5 能够面向网络系统安全问题与需求的可能求解思路、方法与解决方案，从安全性、经济性、合规性等影响因素进行考虑不同的技术与非技术性角度分析，并考虑可行性与有效性，通过比较与综合获得合适、可用的思路、方法或方案	SO-2-5<br>SO-3-5<br>SO-4-5<br>SO-5-4<br>SO-6-5<br>SO-7-5<br>SO-8-4<br>PC-3 设计能力强：<br>根据网络系统生命周期设计解决方案，考虑各种影响因素，并在解决问题中有创新意识与思维	　　GO-3 设计解决方案：能够面向网络系统生命周期和工程实践的基本环节，设计针对复杂网络工程问题、满足特定应用需求的解决方案，并在设计环节中体现创新意识，考虑社会、健康、安全、法律、文化以及环境等因素	　　CLO-6 具有网络安全系统观，能够在网络安全技术性问题与需求之外，将经济与成本、法律与伦理、社会与文化、可持续发展等影响因素，作为网络安全需求或问题空间的一部分，在设计网络安全解决方案中予以综合考虑	SO-1-3<br>SO-2-6<br>SO-3-6<br>SO-4-6<br>SO-5-5<br>SO-6-6<br>SO-9-5<br>SO-10-3<br>CLO-7 具有创新意识，能够在网络安全解决方案设计中，针对安全痛、难点问题，积极有效地采用网络安全先进技术、思想与方法；或就多元安全需求与影响因素之间所存在的制约与冲突，能够给出独到的或具有一定创新性的解决思路、方法或方案，进行合理的消解或折衷	SO-5-6<br>SO-10-4<br>PC-4 实战能力强：具有网络安全部署、防御与对抗能力	　　GO-4 使用现代工具：能够针对复杂网络工程问题，开发、选择与使用恰当的技术、资源、环境和工具，用于复杂网络工程问题及解决方案的规划与设计、部署与实施、测试与模拟，并能够理解其局限性	　　CLO-8 能够根据网络系统安全设计与实现、测试与验证等需要，选择恰当的安全技术与工具、设备与资源，用于网络工程相关问题或其求解方案的分析、设计、部署与测试	SO-4-7<br>SO-5-7<br>SO-6-7<br>SO-7-6<br>SO-9-6<br>SO-10-5<br>CLO-9 能够选择与运用网络安全、软件定义网络、人工智能等领域适当的虚拟仿真工具，进行网络系统安全解决方案的模拟与分析，并能理解模拟系统与真实系统之间的异同点	SO-4-8<br>SO-8-5<br>PC-5 高度的责任感：充分认识网络安全对于国家、企业和个人的重要性，和个人履职中应具备的行为约束、责任担当与职业忠诚	　　GO-5 工程与社会：能够基于网络工程相关背景知识进行合理分析，评价网络工程实践和复杂网络工程问题解决方案对社会、健康、安全、法律、文化以及可持续发展的影响，并理解应承担的责任	　　CLO-10 能够认识网络系统安全对经济、社会、法律等方面的影响，认识网络安全技术与工具的双刃性，了解针对网络安全设计与实施、运行与监管所制定的技术标准、行业规范、产业政策与法律法规，认识依标、合规、遵章、守法对于网络系统安全设计、实施与运行的必要性与重要性	SO-1-4<br>SO-3-7<br>SO-5-8<br>SO-6-8<br>SO-7-7<br>SO-8-6<br>SO-9-7<br>SO-10-6<br>CLO-11 能够结合网络应用背景，综合运用网络安全和网络应用领域相关知识与方法，分析与评价网络系统安全解决方案在所对应的应用领域，对于社会、健康、安全、法律以及文化的可能影响，以及这些影响对网络系统安全解决方案设计与实施的制约，并理解方案所涉及的相关组织与个体在方案设计与实施中应承担的责任	SO-9-8<br>PC-6 团队能力强：具备在网络安全多学科团队中的个人履职与协同工作能力	　　GO-6 个人与团队：能够在多学科背景下的团队中承担个体、团队成员以及负责人的角色	　　CLO-12 能够理解网络安全规划、设计、实施、运维等活动和网络安全项目实施中的多学科协同和团队协作特性	SO-1-5<br>SO-9-9<br>CLO-13 能够在多学科背景的网络安全项目团队或团队协同的网络安全实践活动中，根据需要担任成员或负责人的角色，有效完成个人分工，积极和其他成员进行信息共享、协调与合作，达成预期的项目或团队工作目标	SO-10-7<br>PC-7 社会责任能力强：具有安全强国、为民的强烈责任，严格遵守安全职业规范	　　GO-7 伦理和职业规范：具备工程报国、工程为民的意识，具有人文社会科学素养和社会责任感，能够理解和应用工程伦理，在工程实践中遵守工程职业道德、规范和相关法律，履行责任	　　CLO-14 正确认识网络工程师的时代责任和历史使命，正确认识远大抱负和脚踏实地，具有网络安全报国、网络安全为民的使命担当意识和奋斗精神	SO-1-6<br>CLO-15 理解网络安全职业规范与工程伦理的内涵，认识网络安全技术与工具的双刃性，在网络系统的安全建设与实践活动中遵守国家和国际通行的网络安全法律法规，恪守职业规范，践行与国家核心价值、公共安全、社会福祉、可持续发展保持一致的责任与担当	SO-4-9<br>PC-8 沟通能力强：具有安全业务多元协作、安全要求准确表达、安全风险高效传达、安全决策有效支持等所需的口头与书面沟通能力	　　GO-8 沟通：能够就复杂网络工程问题或活动，与业界同行、社会公众等不同对象进行有效沟通和交流，包括撰写报告和设计文稿、陈述发言、清晰表达观点或回应指令，并具备一定的国际视野，能够在跨文化背景下进行沟通和交流	　　CLO-16 能够依照网络安全相关的技术标准或行业规范，就网络安全问题、技术方法、解决方案等，以文稿、图表、报告等方式，进行准确、规范的撰写；并能够根据沟通目标与对象、场景的不同，进行有效的口头陈述与交流	SO-4-10<br>SO-5-9<br>SO-6-9<br>SO-7-8<br>SO-9-10<br>SO-10-8<br>PC-9 国际视野广：具有跟踪国际网络安全动态和外语交流的能力；能理解跨国攻防规则，能够向非技术人员说明技术风险	CLO-17 具有对网络安全新技术、新应用、新热点的敏感性，能够通过查阅标准文档、检索技术网站、研读科技文献与产业发展报告等方式，了解和跟踪国内外网络安全技术发展动态	SO-2-7<br>SO-4-11<br>SO-5-10<br>SO-8-7<br>PC-10 自主学习能力强：具有跟踪技术发展和终身学习的意识与能力	　　GO-9 终身学习：具有自主学习和终身学习的意识，有不断学习和适应发展	　　CLO-18 能够认识网络安全技术与需求快速发展背景下，自主和终身学习对于网络工程师的重要性与必要性，并能够借助多元方式与途径，自主学习与获取网络安全领域相关的新问题、新知识、新技术与新方法	SO-1-7<br>SO-7-9<br>SO-9-11</p><figure><img src="../assets/images/P3FRHK4XZC.jpg" alt="图 1 网络安全能力与素质简图" loading="lazy"><figcaption>图 1 网络安全能力与素质简图</figcaption></figure>
+<h3>2. 能力与素质图谱的使用</h3>
+<p>依托图 1 和表 1 的图谱，可提供产出导向的多元化、个性化教学新体验。</p>
+<h4>（1）支持能力与素质达成导向的学习</h4>
+<p>基于图 1 和表 1 的图谱，学习不再是按部就班、顺着教材目录的内容或知识学习，而是源于岗位职业能力与素质、支撑毕业要求、以教学目标达成为导向的学习。图 1 和表 1 展示的每项职业能力或素质，可以按表或按图索骥，找到对应的毕业要求、课程教学目标和相应章节的子目标，并进一步通过查找对应章节的学习指南，明确相应的学习内容与任务。</p>
+<h4>（2）支持多样化的课程设置与教学</h4>
+<p>对应职业岗位能力与素质要求的多元性，表 1 给出了多项毕业要求，并支撑毕业要求给出了本教材的多项教学目标。显然，这么多目标仅通过一门课程难以完全实现，除非专业大幅增加该课程的学时与学分。更具可行性的方案是，通过在能力图谱中进行必要的筛选与取舍，进行多样化的课程设置。</p><p>参考方案1。覆盖全部或多个能力与素质项，设置由多门课程组成的、分层进阶的网络安全课程体系。表 2 给出了一个课程群设置的示例。其中，“网络系统安全”课程作为基础，面向全体学生，以理实一体的专业核心课程形式开设；“网络系统安全综合实践”课程作为进阶，面向全体学生，以独立设置专业综合实践课程形式开设；“网络安全创新实践专题”课程作为高阶，面向部分特殊兴趣学生，作为专业创新课程、毕业设计或学生课外科技创新项目开设。该方案适用于以网络安全为培养特色或开设了网络安全方向的专业。</p><p>参考方案2。专业或教师可根据所在专业的个性化人才培养定位，自主选择表 1 中的某几项能力与素质项，设置对应的专项课程，具体可借鉴表 2 中相关课程的教学目标。</p><p>参考方案3。专业已进行了安全课程的设置，并明确了课程所对应的毕业要求，教师可根据所在专业已有的课程设置及所需支撑的毕业要求，在表 1 中找到对应的毕业要求与教学目标，并进一步确定相应的子目标与教学内容。</p><p>表2  基于能力图谱的课程群设置示例</p><table><tbody><tr><td>课程名</td><td>分阶特性</td><td>关联的职业能力</td><td>支撑的毕业要求</td><td>对应的课程目标</td></tr><tr><td>网络系统安全</td><td>基础</td><td>PC-1</td><td>GO-1</td><td>CLO-1</td></tr><tr><td>PC-2</td><td>GO-2</td><td>CLO-3、CL-4、CLO-5</td></tr><tr><td>PC-4</td><td>GO-4</td><td>CLO-8</td></tr><tr><td>PC-5</td><td>GO-5</td><td>CLO-10</td></tr><tr><td>PC-3</td><td>GO-3</td><td>CLO-6、CLO-7</td></tr><tr><td>网络系统安全综合实践</td><td>进阶</td><td>PC-4</td><td>GO-4</td><td>CLO-9</td></tr><tr><td>PC-5</td><td>GO-5</td><td>CLO-11</td></tr><tr><td>PC-8</td><td>GO-8</td><td>CLO-16</td></tr><tr><td>PC-10</td><td>GO-9</td><td>CLO-18</td></tr><tr><td>PC-2</td><td>GO-2</td><td>CLO-3</td></tr><tr><td>网络安全创新实践专题</td><td>高阶</td><td>PC-3</td><td>GO-3</td><td>CLO-7</td></tr><tr><td>PC-4</td><td>GO-4</td><td>CLO-8 或 CLO-9</td></tr><tr><td>PC-6</td><td>GO-6</td><td>CLO-13</td></tr><tr><td>PC-9</td><td>GO-8</td><td>CLO-17</td></tr><tr><td>PC-10</td><td>GO-9</td><td>CLO-18</td></tr></tbody></table><p>课程名	分阶特性	关联的职业能力	支撑的毕业要求	对应的课程目标<br>网络系统安全	基础	PC-1	GO-1	CLO-1<br>PC-2	GO-2	CLO-3、CL-4、CLO-5<br>PC-4	GO-4	CLO-8<br>PC-5	GO-5	CLO-10<br>PC-3	GO-3	CLO-6、CLO-7<br>网络系统安全综合实践	进阶	PC-4	GO-4	CLO-9<br>PC-5	GO-5	CLO-11<br>PC-8	GO-8	CLO-16<br>PC-10	GO-9	CLO-18<br>PC-2	GO-2	CLO-3<br>网络安全创新实践专题	高阶	PC-3	GO-3	CLO-7<br>PC-4	GO-4	CLO-8 或 CLO-9<br>PC-6	GO-6	CLO-13<br>PC-9	GO-8	CLO-17<br>PC-10	GO-9	CLO-18</p><p>一旦课程方案确定，教师可根据所确定的课程教学目标，利用各课程教学目标所对应的内容模块及其包含的教学资源，包括正文内容、教学视频、习题、扩展研读、实践活动，构建线上与线下融合、课内与课外联动、理论与实践互促的混合教学模式，促进学生相关能力与素质目标的渐进达成。</p>
+<h4>（3）支持灵活多元的个性化自主学习</h4>
+<p>对自主学习者而言，至少有两种方案可供选择。一是兴趣驱动的自主定制学习，通过查阅表 1 的能力与素质图谱，明确自身的兴趣能力与素质点，并在图谱中沿循该兴趣点关联的学习路径，找到对应的学习内容与资源，开展个性化的自主学习。二是岗位能力驱动的自主定制学习，若学习者拟参加特定安全岗位的招聘，或拟参加网络工程师或安全工程师职业认证，则可对照相关的招聘或认证要求，首先在表 1 中找出对应的一级能力与素质项，进一步循着二级、三级与四级能力项，明确各层级能力的达成路径与学习任务，通过自主学习，达成期待的目标与要求。</p></main></div><script>
+(function(){
+  var sb=document.getElementById('sidebar'),tg=document.getElementById('sbToggle');
+  if(!sb)return;
+  if(tg)tg.addEventListener('click',function(){sb.classList.toggle('open');});
+  sb.addEventListener('click',function(e){
+    var c=e.target.closest('.sb-caret');
+    if(c){e.preventDefault();var li=c.closest('li');if(li)li.classList.toggle('collapsed');return;}
+    var a=e.target.closest('a');
+    if(a&&window.innerWidth<=1100)sb.classList.remove('open');
+  });
+  var links=[].slice.call(sb.querySelectorAll('a[href^="#sec-"]'));
+  var byId={};links.forEach(function(a){byId[a.getAttribute('href').slice(1)]=a;});
+  var heads=Object.keys(byId).map(function(id){return document.getElementById(id);}).filter(Boolean);
+  var last=null,queued=false;
+  function mark(){
+    queued=false;
+    var cur=null;
+    for(var i=0;i<heads.length;i++){
+      if(heads[i].getBoundingClientRect().top<=120)cur=heads[i];else break;
+    }
+    if(cur===last)return;
+    if(last&&byId[last.id])byId[last.id].classList.remove('active');
+    last=cur;
+    if(cur&&byId[cur.id]){var a=byId[cur.id];a.classList.add('active');a.scrollIntoView({block:'nearest'});}
+  }
+  window.addEventListener('scroll',function(){if(!queued){queued=true;requestAnimationFrame(mark);}},{passive:true});
+  mark();
+})();
+</script></body></html>

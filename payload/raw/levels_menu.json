@@ -1,0 +1,281 @@
+{
+  "levels": [
+    {
+      "id": "P3EE4RB93J",
+      "parent": "F3S44RMLKC",
+      "path": "第4章 网络攻击/4.7 实践项目/4.7.1 项目1-欺骗攻击模拟/Level 1",
+      "title": "Level 1"
+    },
+    {
+      "id": "PK6N4BHL3C",
+      "parent": "F3S44RMLKC",
+      "path": "第4章 网络攻击/4.7 实践项目/4.7.1 项目1-欺骗攻击模拟/Level 2",
+      "title": "Level 2"
+    },
+    {
+      "id": "F3FGHB86CJ",
+      "parent": "FKDGMB86JJ",
+      "path": "第4章 网络攻击/4.7 实践项目/4.7.2 项目1-欺骗攻击模拟（平台）/Level 1",
+      "title": "Level 1"
+    },
+    {
+      "id": "P3YR7MD6CC",
+      "parent": "FKDGMB86JJ",
+      "path": "第4章 网络攻击/4.7 实践项目/4.7.2 项目1-欺骗攻击模拟（平台）/Level 2",
+      "title": "Level 2"
+    },
+    {
+      "id": "P3SBR77LKC",
+      "parent": "P34URHHLKJ",
+      "path": "第4章 网络攻击/4.7 实践项目/4.7.3 项目2-拒绝服务攻击与防御（平台）/Level 1",
+      "title": "Level 1"
+    },
+    {
+      "id": "PKNBR7HL3J",
+      "parent": "P34URHHLKJ",
+      "path": "第4章 网络攻击/4.7 实践项目/4.7.3 项目2-拒绝服务攻击与防御（平台）/Level 2",
+      "title": "Level 2"
+    },
+    {
+      "id": "PKTLR7H9KJ",
+      "parent": "P34URHHLKJ",
+      "path": "第4章 网络攻击/4.7 实践项目/4.7.3 项目2-拒绝服务攻击与防御（平台）/Level 3",
+      "title": "Level 3"
+    },
+    {
+      "id": "FKQLA4793J",
+      "parent": "FK642LH9KJ",
+      "path": "第4章 网络攻击/4.7 实践项目/4.7.4 项目3-Web服务攻击模拟/Level 1",
+      "title": "Level 1"
+    },
+    {
+      "id": "F389AE7LKC",
+      "parent": "FK642LH9KJ",
+      "path": "第4章 网络攻击/4.7 实践项目/4.7.4 项目3-Web服务攻击模拟/Level 2",
+      "title": "Level 2"
+    },
+    {
+      "id": "FKSEA4H9KJ",
+      "parent": "FK642LH9KJ",
+      "path": "第4章 网络攻击/4.7 实践项目/4.7.4 项目3-Web服务攻击模拟/Level 3",
+      "title": "Level 3"
+    },
+    {
+      "id": "PK8UDMD6JJ",
+      "parent": "F3TY8BD6JC",
+      "path": "第4章 网络攻击/4.7 实践项目/4.7.5 项目3-Web服务攻击模拟（平台）/Level 1",
+      "title": "Level 1"
+    },
+    {
+      "id": "FKBV8B8RJJ",
+      "parent": "F3TY8BD6JC",
+      "path": "第4章 网络攻击/4.7 实践项目/4.7.5 项目3-Web服务攻击模拟（平台）/Level 2",
+      "title": "Level 2"
+    },
+    {
+      "id": "PKFMDMDRCJ",
+      "parent": "F3TY8BD6JC",
+      "path": "第4章 网络攻击/4.7 实践项目/4.7.5 项目3-Web服务攻击模拟（平台）/Level 3",
+      "title": "Level 3"
+    },
+    {
+      "id": "P3HGDJJ2KC",
+      "parent": "F37TH9543C",
+      "path": "第5章 安全协议及应用/5.5 实践项目/5.5.1 项目4-加密流量采集和解密/Level 1",
+      "title": "Level 1"
+    },
+    {
+      "id": "P3ATDCCNKC",
+      "parent": "F37TH9543C",
+      "path": "第5章 安全协议及应用/5.5 实践项目/5.5.1 项目4-加密流量采集和解密/Level 2",
+      "title": "Level 2"
+    },
+    {
+      "id": "F3GTDJCNKC",
+      "parent": "F37TH9543C",
+      "path": "第5章 安全协议及应用/5.5 实践项目/5.5.1 项目4-加密流量采集和解密/Level 3",
+      "title": "Level 3"
+    },
+    {
+      "id": "FKMHXN8RJC",
+      "parent": "FKCY5N86JJ",
+      "path": "第5章 安全协议及应用/5.5 实践项目/5.5.2 项目4-加密流量的采集和解密（平台）/Level 1",
+      "title": "Level 1"
+    },
+    {
+      "id": "PK8M52D6JJ",
+      "parent": "FKCY5N86JJ",
+      "path": "第5章 安全协议及应用/5.5 实践项目/5.5.2 项目4-加密流量的采集和解密（平台）/Level 2",
+      "title": "Level 2"
+    },
+    {
+      "id": "P34V5N86CJ",
+      "parent": "FKCY5N86JJ",
+      "path": "第5章 安全协议及应用/5.5 实践项目/5.5.2 项目4-加密流量的采集和解密（平台）/Level 3",
+      "title": "Level 3"
+    },
+    {
+      "id": "FKK7BZFE3C",
+      "parent": "PKKMDLX4KC",
+      "path": "第5章 安全协议及应用/5.5 实践项目/5.5.3 项目5-IPSec VPN的设计与实施/Level 1",
+      "title": "Level 1"
+    },
+    {
+      "id": "P367BYP43C",
+      "parent": "PKKMDLX4KC",
+      "path": "第5章 安全协议及应用/5.5 实践项目/5.5.3 项目5-IPSec VPN的设计与实施/Level 2",
+      "title": "Level 2"
+    },
+    {
+      "id": "P3JDBZF4KJ",
+      "parent": "PKKMDLX4KC",
+      "path": "第5章 安全协议及应用/5.5 实践项目/5.5.3 项目5-IPSec VPN的设计与实施/Level 3",
+      "title": "Level 3"
+    },
+    {
+      "id": "PKP5FND6CC",
+      "parent": "FKJ4W2DRCC",
+      "path": "第5章 安全协议及应用/5.5 实践项目/5.5.4 项目5-IPSec VPN的设计与实施（平台）/Level 1",
+      "title": "Level 1"
+    },
+    {
+      "id": "P3CWPN8RCJ",
+      "parent": "FKJ4W2DRCC",
+      "path": "第5章 安全协议及应用/5.5 实践项目/5.5.4 项目5-IPSec VPN的设计与实施（平台）/Level 2",
+      "title": "Level 2"
+    },
+    {
+      "id": "PKJPF286CJ",
+      "parent": "FKJ4W2DRCC",
+      "path": "第5章 安全协议及应用/5.5 实践项目/5.5.4 项目5-IPSec VPN的设计与实施（平台）/Level 3",
+      "title": "Level 3"
+    },
+    {
+      "id": "P3DP7H74KC",
+      "parent": "F34W9AFEKJ",
+      "path": "第6章 设备安全与接入控制/6.6 实践项目/6.6.1 项目6-AAA的配置与管理/Level 1",
+      "title": "Level 1"
+    },
+    {
+      "id": "FKCFH7HE3C",
+      "parent": "F34W9AFEKJ",
+      "path": "第6章 设备安全与接入控制/6.6 实践项目/6.6.1 项目6-AAA的配置与管理/Level 2",
+      "title": "Level 2"
+    },
+    {
+      "id": "F3PWHH74KC",
+      "parent": "F34W9AFEKJ",
+      "path": "第6章 设备安全与接入控制/6.6 实践项目/6.6.1 项目6-AAA的配置与管理/Level 3",
+      "title": "Level 3"
+    },
+    {
+      "id": "P3BDD2D6JJ",
+      "parent": "PK6P8286JC",
+      "path": "第6章 设备安全与接入控制/6.6 实践项目/6.6.2 项目6-AAA的配置与管理（平台）/Level 1",
+      "title": "Level 1"
+    },
+    {
+      "id": "P3U9DN86JC",
+      "parent": "PK6P8286JC",
+      "path": "第6章 设备安全与接入控制/6.6 实践项目/6.6.2 项目6-AAA的配置与管理（平台）/Level 2",
+      "title": "Level 2"
+    },
+    {
+      "id": "PKYE8ND6CC",
+      "parent": "PK6P8286JC",
+      "path": "第6章 设备安全与接入控制/6.6 实践项目/6.6.2 项目6-AAA的配置与管理（平台）/Level 3",
+      "title": "Level 3"
+    },
+    {
+      "id": "FKTNYHNE3C",
+      "parent": "P3AHYH243C",
+      "path": "第7章 网络边界安全/7.4 实践项目/7.4.1 项目7-防火墙的配置与管理/Level 1",
+      "title": "Level 1"
+    },
+    {
+      "id": "PKCY3A72E3J",
+      "parent": "P3AHYH243C",
+      "path": "第7章 网络边界安全/7.4 实践项目/7.4.1 项目7-防火墙的配置与管理/Level 2",
+      "title": "Level 2"
+    },
+    {
+      "id": "P3NKA72E3C",
+      "parent": "P3AHYH243C",
+      "path": "第7章 网络边界安全/7.4 实践项目/7.4.1 项目7-防火墙的配置与管理/Level 3",
+      "title": "Level 3"
+    },
+    {
+      "id": "F3VJN286CC",
+      "parent": "FKHQ4ND6CJ",
+      "path": "第7章 网络边界安全/7.4 实践项目/7.4.2 项目7-防火墙的配置与管理（平台）/Level 1",
+      "title": "Level 1"
+    },
+    {
+      "id": "PKNJ2286JJ",
+      "parent": "FKHQ4ND6CJ",
+      "path": "第7章 网络边界安全/7.4 实践项目/7.4.2 项目7-防火墙的配置与管理（平台）/Level 2",
+      "title": "Level 2"
+    },
+    {
+      "id": "F3MYN286JJ",
+      "parent": "FKHQ4ND6CJ",
+      "path": "第7章 网络边界安全/7.4 实践项目/7.4.2 项目7-防火墙的配置与管理（平台）/Level 3",
+      "title": "Level 3"
+    },
+    {
+      "id": "F3DFQ7243C",
+      "parent": "PKK9ZH2EKC",
+      "path": "第7章 网络边界安全/7.4 实践项目/7.4.3 项目8-网络入侵检测与防御（平台）/Level 1",
+      "title": "Level 1"
+    },
+    {
+      "id": "PKZW6WH2EKJ",
+      "parent": "PKK9ZH2EKC",
+      "path": "第7章 网络边界安全/7.4 实践项目/7.4.3 项目8-网络入侵检测与防御（平台）/Level 2",
+      "title": "Level 2"
+    },
+    {
+      "id": "P3J26QHNE3J",
+      "parent": "PKK9ZH2EKC",
+      "path": "第7章 网络边界安全/7.4 实践项目/7.4.3 项目8-网络入侵检测与防御（平台）/Level 3",
+      "title": "Level 3"
+    },
+    {
+      "id": "F34TE42EKJ",
+      "parent": "F32CGH24KJ",
+      "path": "第8章 云安全/8.6 实践项目/项目9-云防火墙设计与实施（平台）/Level 1",
+      "title": "Level 1"
+    },
+    {
+      "id": "FK57EENE3J",
+      "parent": "F32CGH24KJ",
+      "path": "第8章 云安全/8.6 实践项目/项目9-云防火墙设计与实施（平台）/Level 2",
+      "title": "Level 2"
+    },
+    {
+      "id": "FK8HEENE3J",
+      "parent": "F32CGH24KJ",
+      "path": "第8章 云安全/8.6 实践项目/项目9-云防火墙设计与实施（平台）/Level 3",
+      "title": "Level 3"
+    },
+    {
+      "id": "F3V9CN24KJ",
+      "parent": "FKNCKN243C",
+      "path": "第9章 网络安全运营/9.8 实践项目/项目10-安全态势感知（平台）/Level 1",
+      "title": "Level 1"
+    },
+    {
+      "id": "PKN2JN243C",
+      "parent": "FKNCKN243C",
+      "path": "第9章 网络安全运营/9.8 实践项目/项目10-安全态势感知（平台）/Level 2",
+      "title": "Level 2"
+    },
+    {
+      "id": "PKRKZN2E3J",
+      "parent": "FKNCKN243C",
+      "path": "第9章 网络安全运营/9.8 实践项目/项目10-安全态势感知（平台）/Level 3",
+      "title": "Level 3"
+    }
+  ],
+  "total": 320
+}

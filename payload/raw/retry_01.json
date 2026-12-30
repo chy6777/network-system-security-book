@@ -1,0 +1,1885 @@
+{
+  "done": false,
+  "errors": [],
+  "items": [
+    {
+      "blocks": [
+        {
+          "lv": 3,
+          "t": "h",
+          "x": "2.3.2　DES算法"
+        },
+        {
+          "t": "p",
+          "x": "数据加密标准（data encryption standard，DES）是一种采用Feistel密码结构对数据分组加密处理的对称加密算法，是最早被广泛使用的对称加密算法之一。Feistel密码结构作为一种用于构建分组密码的通用方法，其流程如图2-5所示。其中，轮函数F作用于数据的右半部分，是算法安全的关键，它需要足够复杂，以抵抗各种密码分析攻击，如差分密码分析和线性密码分析。不同的分组加密算法都有其特定的轮函数设计，从而满足特定的安全需求和性能要求。"
+        },
+        {
+          "alt": "",
+          "dw": 206,
+          "h": 3246,
+          "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=F3NJ23EXZJ",
+          "t": "img",
+          "w": 1091
+        },
+        {
+          "t": "p",
+          "x": "图2-5　Feistel密码结构"
+        },
+        {
+          "t": "p",
+          "x": "在Feistel密码结构中，输入的明文数据分组被分为左右各Ｗ比特的两半，即L0 和R0 。第i轮加密时，输入左半Li -1、右半Ri -1和密钥Ki ，输出分别为左右两半Li 和Ri 。左半Li 直接由原来的右半Ri -1换位而来；对原来的右半Ri -1和子密钥Ki 由轮函数F进行计算，将计算结果与原左半Li -1进行异或运算，得到右半Ri 。每轮迭代结构相同，但每轮子密钥不同。经过n轮迭代后，交换左半部分和右半部分最终输出密文分组。"
+        },
+        {
+          "t": "p",
+          "x": "Feistel结构的安全性依赖于分组长度、密钥长度、迭代次数、子密钥生成算法及轮函数F。分组长度和密钥长度越长，安全性越高，但效率会降低，折衷安全性与效率，一般取64比特或128比特。迭代轮数增多，亦可提高安全性，典型轮数是16。轮函数F和子密钥生成算法越复杂，抗攻击就越强，安全性越高。Feistel密码结构在解密时，采用相同的迭代流程，不同的是将密文作为算法输入，并逆序地使用子密钥Ki 。"
+        },
+        {
+          "t": "p",
+          "x": "DES算法将明文数据分成64比特大小的数据分组，按照Feistel密码结构进行16轮迭代，每轮使用一个48位的子密钥。这些子密钥通过子密钥生成器从56位的主密钥中生成，这样既可以保持算法效率又可以增加密码体制的复杂性。轮函数F是DES每轮迭代的核心运算函数，包含扩展E、与子密钥异或、S盒替换和置换P这4步运算，具体设计如图2-6所示。函数F中使用了8个6比特，输入4比特输出的S盒来实现替换，由此增加了算法的复杂性。"
+        },
+        {
+          "alt": "",
+          "dw": 516,
+          "h": 1997,
+          "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=FKD523E5YC",
+          "t": "img",
+          "w": 1523
+        },
+        {
+          "t": "p",
+          "x": "图2-6　DES加密算法中函数F的设计"
+        },
+        {
+          "t": "p",
+          "x": "DES算法目前为止无法从密码体制分析进行破译，只能通过对56位密钥进行穷举分析。若以1秒109 次的速率计算，穷举分析破译DES算法平均需要1.13年；若以1秒1013 次的速率计算，破译该算法平均仅需约1小时。因此，随着计算能力的快速提升，DES算法于20世纪90年代末被普遍认为是不安全的。"
+        },
+        {
+          "t": "p",
+          "x": "视频2-1为DES算法讲解。"
+        },
+        {
+          "h": 720,
+          "poster": "https://editor.hep.com.cn/api/v2/resource/cover/preview?id=F3L23YFTJC",
+          "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=F3L23YFTJC",
+          "t": "video",
+          "w": 1280
+        },
+        {
+          "t": "p",
+          "x": "视频2-1 DES算法视频讲解\n视频2-1　DES算法视频讲解"
+        }
+      ],
+      "ct": 0,
+      "found": true,
+      "i": 40,
+      "id": "P3Y45CMR3J",
+      "img": 2,
+      "path": "第2章 密码学基础/2.3 对称加密/2.3.2 DES算法",
+      "retry": true,
+      "stale": false,
+      "textLen": 1090,
+      "title": "2.3.2 DES算法",
+      "v": 1,
+      "words": 864
+    },
+    {
+      "blocks": [
+        {
+          "lv": 3,
+          "t": "h",
+          "x": "2.3.3　3DES算法"
+        },
+        {
+          "t": "p",
+          "x": "面对DES密钥短带来的不安全性，DES算法的加强版3DES算法作为一种过渡算法应运而生。3DES也称为三重数据加密算法（triple data encryption algorithm，TDEA），其基本思想是通过提升密钥长度，克服DES算法由于密钥长度不足而面临被破解的困境，同时实现与DES算法的兼容。为此，它采用“DES加密-DES解密-DES加密”的组合流程，对明文数据执行三次DES算法。如图2-7所示，第一个DES加密使用密钥K1 ，第二个DES解密使用密钥K2 ，第三个DES加密使用密钥K3 。当3DES算法加密流程中的密钥K1 =K2 时，3DES算法就降效等同于一个DES算法。"
+        },
+        {
+          "alt": "",
+          "dw": 516,
+          "h": 542,
+          "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=F35Z3CE5YC",
+          "t": "img",
+          "w": 2229
+        },
+        {
+          "t": "p",
+          "x": "图2-7　3DES算法加密流程"
+        },
+        {
+          "t": "p",
+          "x": "3DES算法协议中规定，K1 和K3 可以使用相同的密钥，此时算法的密钥长度为112比特。但是为了应对计算能力的提升所带来的密钥分析问题，3DES算法协议建议使用3个不同的密钥，此时其有效密钥长度为168比特。若以1秒1013 次的速率计算，破译使用3个不同密钥的3DES算法平均需要约5.8×1020 年，故而通过穷举攻击对其进行破解已无实际可能。3DES算法虽为过渡算法，但仍是目前数据加密领域的主流算法之一。"
+        }
+      ],
+      "ct": 0,
+      "found": true,
+      "i": 41,
+      "id": "PK6MPCB6KJ",
+      "img": 1,
+      "path": "第2章 密码学基础/2.3 对称加密/2.3.3 3DES算法",
+      "retry": true,
+      "stale": false,
+      "textLen": 533,
+      "title": "2.3.3 3DES算法",
+      "v": 0,
+      "words": 379
+    },
+    {
+      "blocks": [
+        {
+          "lv": 3,
+          "t": "h",
+          "x": "2.3.4　AES算法"
+        },
+        {
+          "t": "p",
+          "x": "高级加密标准（advanced encryption standard，AES）是为了彻底解决DES短密钥安全性不足所开发的新一代数据加密标准，由比利时密码学家 Joan Daemen 和 Vincent Rijmen 设计，于2001年由美国国家标准与技术研究院（NIST）发布，是目前应用最广泛的加密算法之一。AES是面向字节的算法，将明文分为16个字节大小的数据分组进行操作，效率比3DES高，更适用于大规模的数据场景。AES的密钥长度可以是128 比特、192 比特或 256 比特，具体参数见表2-2。AES-128使用长度为16字节（128比特）的密钥，迭代10轮，每轮迭代使用16字节的轮密钥进行运算。AES-192和AES-256分别使用24字节（192比特）和32字节（256比特）的密钥，迭代分别为12轮和14轮，每轮迭代使用的轮密钥长度均为16字节。"
+        },
+        {
+          "t": "p",
+          "x": "表2-2　AES算法参数"
+        },
+        {
+          "rows": [
+            [
+              "算法",
+              "密钥长度（字节）",
+              "每轮的密钥长度(字节)",
+              "操作轮数"
+            ],
+            [
+              "AES-128",
+              "16",
+              "16",
+              "1"
+            ],
+            [
+              "AES-192",
+              "24",
+              "16",
+              "12"
+            ],
+            [
+              "AES-256",
+              "32",
+              "16",
+              "14"
+            ]
+          ],
+          "t": "table"
+        },
+        {
+          "t": "p",
+          "x": "算法\t密钥长度（字节）\t每轮的密钥长度(字节)\t操作轮数\nAES-128\t16\t16\t1\nAES-192\t24\t16\t12\nAES-256\t32\t16\t14"
+        },
+        {
+          "t": "p",
+          "x": "以密钥长度为128的AES算法为例，说明具体的加密流程。如图2-8所示，将明文数据分为128比特大小的分组，以字节形式存储在4×4的矩阵中。算法开始时，首先进行初始变换，将明文矩阵与轮密钥矩阵rk[0]逐字节地进行异或运算。接着，进入主循环，进行10轮迭代操作后输出密文，其中的第1轮到第9轮迭代均需要经过字节替换、行移位置换、列混淆替换和轮密钥加等４个步骤，第10轮只进行字节替换、行移位置换和轮密钥加３个步骤。上述迭代操作中，字节替换是用一张被称为S盒的固定表来执行字节到字节的替换；行移位置换是将行和行进行简单的换位；列混淆替换是将列中每一个字节替换成该列所有字节的一个函数，可以通过查表实现；轮密钥使用当前的数据块和轮密钥进行简单的异或运算。解密过程则是对上述加密过程进行逆运算。"
+        },
+        {
+          "alt": "",
+          "dw": 516,
+          "h": 3225,
+          "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=P3M53JEXZJ",
+          "t": "img",
+          "w": 2169
+        },
+        {
+          "t": "p",
+          "x": "图2-8　AES-128算法加密流程"
+        },
+        {
+          "t": "p",
+          "x": "对于密钥长度为128的AES算法，若以1秒1013 次的速率计算，破译AES算法平均需要约5.3×1017 年。当密钥长度为192时，若以1秒1013 次的速率计算，破译平均需要约9.8×1036 年。当密钥长度为256时，若以1秒1013 次的速率计算，破译平均需要约1.8×1056 年。显然，密钥长度越长，安全性越高，但加密的开销也会越高。折衷安全性与加密开销，128 比特的密钥长度最为常用。"
+        },
+        {
+          "t": "p",
+          "x": "对称加密算法因其高效性而常用于大量数据的加密。对称加密算法实现原理公开，其安全性取决于双方共享的对称密钥。然而以人工方式预共享对称密钥通常伴随着高昂的成本，为此可考虑选择非对称加密算法。"
+        }
+      ],
+      "ct": 0,
+      "found": true,
+      "i": 42,
+      "id": "FKFSRJBR3J",
+      "img": 1,
+      "path": "第2章 密码学基础/2.3 对称加密/2.3.4 AES算法",
+      "retry": true,
+      "stale": false,
+      "textLen": 1142,
+      "title": "2.3.4 AES算法",
+      "v": 0,
+      "words": 843
+    },
+    {
+      "blocks": [
+        {
+          "lv": 2,
+          "t": "h",
+          "x": "非对称加密\n2.4"
+        },
+        {
+          "t": "p",
+          "x": "非对称加密又称公开密钥密码或公钥密码，其对数据的加密与解密采用两把不同的密钥，分别为公之于众的公钥和由持有人私有的私钥。公开密钥解决了对称加密方式中的密钥分配问题。非对称加密算法主要用于密钥交换、数字签名和认证等安全机制中，典型算法有DH、RSA、ECC等。"
+        }
+      ],
+      "ct": 0,
+      "found": true,
+      "i": 43,
+      "id": "P3K7VJBRKJ",
+      "img": 0,
+      "path": "第2章 密码学基础/2.4\t非对称加密",
+      "retry": true,
+      "stale": false,
+      "textLen": 138,
+      "title": "2.4\t非对称加密",
+      "v": 0,
+      "words": 122
+    },
+    {
+      "blocks": [
+        {
+          "lv": 3,
+          "t": "h",
+          "x": "2.4.1　DH算法"
+        },
+        {
+          "t": "p",
+          "x": "Diffie-Hellman密钥交换算法简称DH算法，由Whitfield Diffie和Martin Hellman于1976年提出，是公钥密码学的开端之一。与对称算法的替换和置换操作完全不同，DH算法及此后出现的公钥密码算法主要利用数学原理实现数据安全。"
+        },
+        {
+          "t": "p",
+          "x": "DH算法的初衷是解决密钥分配问题。其利用离散对数原理，使得通信双方在不共享私有密钥的情况下，通过各自选取的私有密钥和公开的参数计算用于双方交换的公钥，以通过公开通道交换得到的公钥为基础，进一步生成一个随机的、临时的、只能被双方共享的密钥，用于加密通信过程中的数据。"
+        },
+        {
+          "alt": "latex",
+          "dw": 72,
+          "h": 18,
+          "src": "https://urc-thumb.oss-cn-beijing.aliyuncs.com/resource-temp/17667314452711766731445003.svg",
+          "t": "img",
+          "w": 72
+        },
+        {
+          "alt": "latex",
+          "dw": 70,
+          "h": 21,
+          "src": "https://urc-thumb.oss-cn-beijing.aliyuncs.com/resource-temp/17667314596711766731459421.svg",
+          "t": "img",
+          "w": 71
+        },
+        {
+          "alt": "latex",
+          "dw": 101,
+          "h": 20,
+          "src": "https://urc-thumb.oss-cn-beijing.aliyuncs.com/resource-temp/17667315065501766731506310.svg",
+          "t": "img",
+          "w": 101
+        },
+        {
+          "alt": "latex",
+          "dw": 89,
+          "h": 24,
+          "src": "https://urc-thumb.oss-cn-beijing.aliyuncs.com/resource-temp/17667315155711766731515340.svg",
+          "t": "img",
+          "w": 102
+        },
+        {
+          "t": "p",
+          "x": "DH算法的工作过程如图2-9所示。首先，通信双方甲和乙约定一个全局公开的素数p和p的本原根g。接着，甲、乙分别取一个小于p的随机数a和b作为各自的私钥。然后，甲根据计算出公钥Ya，乙根据计算出公钥Yb，双方通过公开的通道交换公钥Ya和Yb。最后，用户甲计算得到K，用户乙计算得到相同的K，K就作为双方共享的对称密钥。"
+        },
+        {
+          "alt": "",
+          "dw": 688,
+          "h": 589,
+          "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=F3RR3JEXYC",
+          "t": "img",
+          "w": 2737
+        },
+        {
+          "t": "p",
+          "x": "图2-9　DH算法"
+        },
+        {
+          "t": "p",
+          "x": "在上述DH算法交换密钥的过程中，私有密钥a和b并未参与交换，因此只有持有者知道，其他通信者无法获得。攻击者若要获得或破解通信双方所共享的对称密钥K，其能使用的已知信息仅限于p、g、Ya和Yb，基于这些信息只有通过求离散对数才能解得a或b以进一步获得K。而当p是一个较大素数时，这种求解离散对数的方法基本是不可行的。也就是说，离散对数的难以计算性提供了DH算法安全性的理论基础。"
+        },
+        {
+          "t": "p",
+          "x": "应该指出，DH算法本身并不是一个用于信息加密与解密处理的算法。其意义在于首次提出了公钥和私钥的概念，并通过公钥交换实现了共享密钥的生成。但由于DH算法没有对通信双方进行身份认证，从而容易受到中间人攻击。当攻击者同时截获了通信双方甲和乙的公钥Ya和Yb，就可以自己运算产生两个公钥Y1和Y2，并将Y1和Y2分别发送给甲和乙，接着攻击者和甲计算出共享密钥K1，与乙则计算出共享密钥K2，然后甲将要发送给乙的信息用共享密钥K1加密，攻击者截获密文并用共享密钥K1解密后再用K2加密发送给乙。如此，用户甲和用户乙之间的信息交互全部都会经过攻击者，攻击者就成为通信参与方甲和乙的“中间人”，并借此窃取敏感信息或发送虚假信息。因此，在实际的应用中还需结合其他的密码变换来提高DH算法的安全性。"
+        }
+      ],
+      "ct": 0,
+      "found": true,
+      "i": 44,
+      "id": "FKJ4TJM63C",
+      "img": 1,
+      "path": "第2章 密码学基础/2.4\t非对称加密/2.4.1 DH算法",
+      "retry": true,
+      "stale": false,
+      "textLen": 966,
+      "title": "2.4.1 DH算法",
+      "v": 0,
+      "words": 829
+    },
+    {
+      "blocks": [
+        {
+          "lv": 3,
+          "t": "h",
+          "x": "2.4.2　RSA算法"
+        },
+        {
+          "t": "p",
+          "x": "Rivest–Shamir–Adleman（RSA）算法作为公钥密码算法的典型代表，由密码学家 Ron Rivest、Adi Shamir 和 Leonard Adleman于1977 年共同提出。该算法基于数论中的大数分解，利用两个大素数乘积易于计算，但将该乘积逆向分解成两个大素数的计算复杂度非常高的特性，实现了具有较高安全性的加密和解密功能。"
+        },
+        {
+          "t": "p",
+          "x": "RSA 算法的关键步骤如下。"
+        },
+        {
+          "t": "p",
+          "x": "（1）密钥生成：接收方选择两个大素数 p 和 q，并计算它们的乘积 n=pq。计算欧拉函数 φ(n)=(p-1)(q-1)。选择一个与 φ(n) 互质的整数 e ，将(n, e)作为公钥发给发送方；同时计算出私钥 (n, d)，使得 ed ≡ 1 (mod φ(n))。"
+        },
+        {
+          "alt": "latex",
+          "dw": 141,
+          "h": 20,
+          "src": "https://urc-thumb.oss-cn-beijing.aliyuncs.com/resource-temp/17667320861081766732085782.svg",
+          "t": "img",
+          "w": 142
+        },
+        {
+          "t": "p",
+          "x": "（2） 加密：发送方将需要加密的明文 m 转换成一个整数 M，满足 0 ≤ M < n，并使用公钥 (n, e) 对 M 进行加密，，即得到密文 C。"
+        },
+        {
+          "alt": "latex",
+          "dw": 138,
+          "h": 22,
+          "src": "https://urc-thumb.oss-cn-beijing.aliyuncs.com/resource-temp/17667321082291766732107875.svg",
+          "t": "img",
+          "w": 139
+        },
+        {
+          "t": "p",
+          "x": "（3） 解密：接收方使用私钥 (n, d) 对收到的密文 C 进行解密，，即得到明文 M。"
+        },
+        {
+          "t": "p",
+          "x": "例如，假设发送方要给接收方发送英文字母L， L依字母序可表示为12，要求按照RSA算法对消息L进行加密处理。相关的具体操作如下。"
+        },
+        {
+          "t": "p",
+          "x": "（1） 接收方选择两个互异的素数：p=5，q=7；"
+        },
+        {
+          "t": "p",
+          "x": "（2） 接收方计算n=pq=35；"
+        },
+        {
+          "t": "p",
+          "x": "（3） 接收方计算φ(n)=(5-1)(7-1)=24；"
+        },
+        {
+          "t": "p",
+          "x": "（4） 接收方选择了比n小且与φ(n)互质的数e=5，由此确定公钥为(35，5)；"
+        },
+        {
+          "t": "p",
+          "x": "（5） 根据ed ≡ 1 (mod φ(n))，d可有多种选择，考虑p=5，可选择了d=29，因为29×5 mod 24 =1，由此确定私钥为(35，29)；"
+        },
+        {
+          "t": "p",
+          "x": "（6） 接收方将公钥(35，5)，发布给发送者。"
+        },
+        {
+          "t": "p",
+          "x": "（7） 发送者使用公钥(35，5)计算密文C=125 (mod 35)=17。接收方在收到密文17后，使用私钥(35，29)，计算M=1729 (mod 35)，解密得到明文M为12，对应字母序为字母L。"
+        },
+        {
+          "t": "p",
+          "x": "就RSA算法的安全性而言，攻击者可基于公钥通过遍历可能的私钥做穷举攻击，遍历的复杂度是O(n），其中n是两个素数p 和 q的乘积。在上述示例中，如攻击者基于公钥(35，5)遍历可能的私钥进行穷举攻击，那么只要猜测35以内可能的素数对组合，需付出的破解代价很低。但如果 n的取值增大为1 024位或更大的2 048位，那么攻击者就不能轻易地完成破译。故RSA算法所使用的密钥位数越多，安全性越高，但是算法运行的速度也越慢。一般要求RSA算法中n的取值至少在600位，常取1 024位。随着大数分解计算能力的上升，n的位数还在进一步上升。"
+        },
+        {
+          "t": "p",
+          "x": "就RSA算法的适用性而言，受限于素数产生技术，RSA生成密钥对的过程复杂，故不适合一次一密的应用场景。此外，由于RSA算法执行中都是较大整数的计算，运算量远大于对称密码算法，算法时间成本高，故而不适用于大批量数据的加密。"
+        }
+      ],
+      "ct": 0,
+      "found": true,
+      "i": 45,
+      "id": "FKLVHJBRKJ",
+      "img": 0,
+      "path": "第2章 密码学基础/2.4\t非对称加密/2.4.2 RSA算法",
+      "retry": true,
+      "stale": false,
+      "textLen": 1211,
+      "title": "2.4.2 RSA算法",
+      "v": 0,
+      "words": 831
+    },
+    {
+      "blocks": [
+        {
+          "lv": 3,
+          "t": "h",
+          "x": "2.4.3　ECC算法"
+        },
+        {
+          "t": "p",
+          "x": "椭圆曲线加密（elliptic curve cryptography，ECC）是一种基于椭圆曲线数学理论的公钥密码算法，已被IEEE公钥密码标准P1363采用，是目前公认的最安全的加密算法之一。"
+        },
+        {
+          "t": "p",
+          "x": "就实现机理而言，ECC算法需要选择一条合适的椭圆曲线，并要求该椭圆曲线满足点的加法和乘法运算。点的加法运算指给定椭圆曲线上的两个点P与Q，P与Q之和是椭圆上的另一个点R；点的乘法运算指给定一个整数k和椭圆曲线上的一个点P，能够在曲线上找到一点Q，使得Q=kP，kP就是将点P与自身相加（点的加法）k次的结果。而从逆运算角度，若未知整数k，即使知道椭圆曲线上的点 P 和 Q，由于离散对数计算的复杂度高，在合理时间内通过反向求解获得满足kP=Q 的整数k非常难实现。"
+        },
+        {
+          "alt": "",
+          "dw": 142,
+          "h": 21,
+          "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNi4zODhleCIgaGVpZ2h0PSIyLjQ2NGV4IiByb2xlPSJpbWciIGZvY3VzYWJsZT0iZmFsc2UiIHZpZXdCb3g9IjAgLTg4My45IDcyNDMuNiAxMDg4LjkiIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBhcmlhLWhpZGRlbj0idHJ1ZSIgc3R5bGU9InZlcnRpY2FsLWFsaWduOiAtMC40NjRleDsiPjxkZWZzPjxwYXRoIGlkPSJNSlgtMS1URVgtSS0xRDQ2NiIgZD0iTTIxIDI4N1EyMSAzMDEgMzYgMzM1VDg0IDQwNlQxNTggNDQyUTE5OSA0NDIgMjI0IDQxOVQyNTAgMzU1UTI0OCAzMzYgMjQ3IDMzNFEyNDcgMzMxIDIzMSAyODhUMTk4IDE5MVQxODIgMTA1UTE4MiA2MiAxOTYgNDVUMjM4IDI3UTI2MSAyNyAyODEgMzhUMzEyIDYxVDMzOSA5NFEzMzkgOTUgMzQ0IDExNFQzNTggMTczVDM3NyAyNDdRNDE1IDM5NyA0MTkgNDA0UTQzMiA0MzEgNDYyIDQzMVE0NzUgNDMxIDQ4MyA0MjRUNDk0IDQxMlQ0OTYgNDAzUTQ5NiAzOTAgNDQ3IDE5M1QzOTEgLTIzUTM2MyAtMTA2IDI5NCAtMTU1VDE1NiAtMjA1UTExMSAtMjA1IDc3IC0xODNUNDMgLTExN1E0MyAtOTUgNTAgLTgwVDY5IC01OFQ4OSAtNDhUMTA2IC00NVExNTAgLTQ1IDE1MCAtODdRMTUwIC0xMDcgMTM4IC0xMjJUMTE1IC0xNDJUMTAyIC0xNDdMOTkgLTE0OFExMDEgLTE1MyAxMTggLTE2MFQxNTIgLTE2N0gxNjBRMTc3IC0xNjcgMTg2IC0xNjVRMjE5IC0xNTYgMjQ3IC0xMjdUMjkwIC02NVQzMTMgLTlUMzIxIDIxTDMxNSAxN1EzMDkgMTMgMjk2IDZUMjcwIC02UTI1MCAtMTEgMjMxIC0xMVExODUgLTExIDE1MCAxMVQxMDQgODJRMTAzIDg5IDEwMyAxMTNRMTAzIDE3MCAxMzggMjYyVDE3MyAzNzlRMTczIDM4MCAxNzMgMzgxUTE3MyAzOTAgMTczIDM5M1QxNjkgNDAwVDE1OCA0MDRIMTU0UTEzMSA0MDQgMTEyIDM4NVQ4MiAzNDRUNjUgMzAyVDU3IDI4MFE1NSAyNzggNDEgMjc4SDI3UTIxIDI4NCAyMSAyODdaIi8+PHBhdGggaWQ9Ik1KWC0xLVRFWC1OLTMyIiBkPSJNMTA5IDQyOVE4MiA0MjkgNjYgNDQ3VDUwIDQ5MVE1MCA1NjIgMTAzIDYxNFQyMzUgNjY2UTMyNiA2NjYgMzg3IDYxMFQ0NDkgNDY1UTQ0OSA0MjIgNDI5IDM4M1QzODEgMzE1VDMwMSAyNDFRMjY1IDIxMCAyMDEgMTQ5TDE0MiA5M0wyMTggOTJRMzc1IDkyIDM4NSA5N1EzOTIgOTkgNDA5IDE4NlYxODlINDQ5VjE4NlE0NDggMTgzIDQzNiA5NVQ0MjEgM1YwSDUwVjE5VjMxUTUwIDM4IDU2IDQ2VDg2IDgxUTExNSAxMTMgMTM2IDEzN1ExNDUgMTQ3IDE3MCAxNzRUMjA0IDIxMVQyMzMgMjQ0VDI2MSAyNzhUMjg0IDMwOFQzMDUgMzQwVDMyMCAzNjlUMzMzIDQwMVQzNDAgNDMxVDM0MyA0NjRRMzQzIDUyNyAzMDkgNTczVDIxMiA2MTlRMTc5IDYxOSAxNTQgNjAyVDExOSA1NjlUMTA5IDU1MFExMDkgNTQ5IDExNCA1NDlRMTMyIDU0OSAxNTEgNTM1VDE3MCA0ODlRMTcwIDQ2NCAxNTQgNDQ3VDEwOSA0MjlaIi8+PHBhdGggaWQ9Ik1KWC0xLVRFWC1OLTNEIiBkPSJNNTYgMzQ3UTU2IDM2MCA3MCAzNjdINzA3UTcyMiAzNTkgNzIyIDM0N1E3MjIgMzM2IDcwOCAzMjhMMzkwIDMyN0g3MlE1NiAzMzIgNTYgMzQ3Wk01NiAxNTNRNTYgMTY4IDcyIDE3M0g3MDhRNzIyIDE2MyA3MjIgMTUzUTcyMiAxNDAgNzA3IDEzM0g3MFE1NiAxNDAgNTYgMTUzWiIvPjxwYXRoIGlkPSJNSlgtMS1URVgtSS0xRDQ2NSIgZD0iTTUyIDI4OVE1OSAzMzEgMTA2IDM4NlQyMjIgNDQyUTI1NyA0NDIgMjg2IDQyNFQzMjkgMzc5UTM3MSA0NDIgNDMwIDQ0MlE0NjcgNDQyIDQ5NCA0MjBUNTIyIDM2MVE1MjIgMzMyIDUwOCAzMTRUNDgxIDI5MlQ0NTggMjg4UTQzOSAyODggNDI3IDI5OVQ0MTUgMzI4UTQxNSAzNzQgNDY1IDM5MVE0NTQgNDA0IDQyNSA0MDRRNDEyIDQwNCA0MDYgNDAyUTM2OCAzODYgMzUwIDMzNlEyOTAgMTE1IDI5MCA3OFEyOTAgNTAgMzA2IDM4VDM0MSAyNlEzNzggMjYgNDE0IDU5VDQ2MyAxNDBRNDY2IDE1MCA0NjkgMTUxVDQ4NSAxNTNINDg5UTUwNCAxNTMgNTA0IDE0NVE1MDQgMTQ0IDUwMiAxMzRRNDg2IDc3IDQ0MCAzM1QzMzMgLTExUTI2MyAtMTEgMjI3IDUyUTE4NiAtMTAgMTMzIC0xMEgxMjdRNzggLTEwIDU3IDE2VDM1IDcxUTM1IDEwMyA1NCAxMjNUOTkgMTQzUTE0MiAxNDMgMTQyIDEwMVExNDIgODEgMTMwIDY2VDEwNyA0NlQ5NCA0MUw5MSA0MFE5MSAzOSA5NyAzNlQxMTMgMjlUMTMyIDI2UTE2OCAyNiAxOTQgNzFRMjAzIDg3IDIxNyAxMzlUMjQ1IDI0N1QyNjEgMzEzUTI2NiAzNDAgMjY2IDM1MlEyNjYgMzgwIDI1MSAzOTJUMjE3IDQwNFExNzcgNDA0IDE0MiAzNzJUOTMgMjkwUTkxIDI4MSA4OCAyODBUNzIgMjc4SDU4UTUyIDI4NCA1MiAyODlaIi8+PHBhdGggaWQ9Ik1KWC0xLVRFWC1OLTMzIiBkPSJNMTI3IDQ2M1ExMDAgNDYzIDg1IDQ4MFQ2OSA1MjRRNjkgNTc5IDExNyA2MjJUMjMzIDY2NVEyNjggNjY1IDI3NyA2NjRRMzUxIDY1MiAzOTAgNjExVDQzMCA1MjJRNDMwIDQ3MCAzOTYgNDIxVDMwMiAzNTBMMjk5IDM0OFEyOTkgMzQ3IDMwOCAzNDVUMzM3IDMzNlQzNzUgMzE1UTQ1NyAyNjIgNDU3IDE3NVE0NTcgOTYgMzk1IDM3VDIzOCAtMjJRMTU4IC0yMiAxMDAgMjFUNDIgMTMwUTQyIDE1OCA2MCAxNzVUMTA1IDE5M1ExMzMgMTkzIDE1MSAxNzVUMTY5IDEzMFExNjkgMTE5IDE2NiAxMTBUMTU5IDk0VDE0OCA4MlQxMzYgNzRUMTI2IDcwVDExOCA2N0wxMTQgNjZRMTY1IDIxIDIzOCAyMVEyOTMgMjEgMzIxIDc0UTMzOCAxMDcgMzM4IDE3NVYxOTVRMzM4IDI5MCAyNzQgMzIyUTI1OSAzMjggMjEzIDMyOUwxNzEgMzMwTDE2OCAzMzJRMTY2IDMzNSAxNjYgMzQ4UTE2NiAzNjYgMTc0IDM2NlEyMDIgMzY2IDIzMiAzNzFRMjY2IDM3NiAyOTQgNDEzVDMyMiA1MjVWNTMzUTMyMiA1OTAgMjg3IDYxMlEyNjUgNjI2IDI0MCA2MjZRMjA4IDYyNiAxODEgNjE1VDE0MyA1OTJUMTMyIDU4MEgxMzVRMTM4IDU3OSAxNDMgNTc4VDE1MyA1NzNUMTY1IDU2NlQxNzUgNTU1VDE4MyA1NDBUMTg2IDUyMFExODYgNDk4IDE3MiA0ODFUMTI3IDQ2M1oiLz48cGF0aCBpZD0iTUpYLTEtVEVYLU4tMkIiIGQ9Ik01NiAyMzdUNTYgMjUwVDcwIDI3MEgzNjlWNDIwTDM3MCA1NzBRMzgwIDU4MyAzODkgNTgzUTQwMiA1ODMgNDA5IDU2OFYyNzBINzA3UTcyMiAyNjIgNzIyIDI1MFQ3MDcgMjMwSDQwOVYtNjhRNDAxIC04MiAzOTEgLTgySDM4OUgzODdRMzc1IC04MiAzNjkgLTY4VjIzMEg3MFE1NiAyMzcgNTYgMjUwWiIvPjxwYXRoIGlkPSJNSlgtMS1URVgtSS0xRDQ0RSIgZD0iTTMzIDE1N1EzMyAyNTggMTA5IDM0OVQyODAgNDQxUTMzMSA0NDEgMzcwIDM5MlEzODYgNDIyIDQxNiA0MjJRNDI5IDQyMiA0MzkgNDE0VDQ0OSAzOTRRNDQ5IDM4MSA0MTIgMjM0VDM3NCA2OFEzNzQgNDMgMzgxIDM1VDQwMiAyNlE0MTEgMjcgNDIyIDM1UTQ0MyA1NSA0NjMgMTMxUTQ2OSAxNTEgNDczIDE1MlE0NzUgMTUzIDQ4MyAxNTNINDg3UTUwNiAxNTMgNTA2IDE0NFE1MDYgMTM4IDUwMSAxMTdUNDgxIDYzVDQ0OSAxM1E0MzYgMCA0MTcgLThRNDA5IC0xMCAzOTMgLTEwUTM1OSAtMTAgMzM2IDVUMzA2IDM2TDMwMCA1MVEyOTkgNTIgMjk2IDUwUTI5NCA0OCAyOTIgNDZRMjMzIC0xMCAxNzIgLTEwUTExNyAtMTAgNzUgMzBUMzMgMTU3Wk0zNTEgMzI4UTM1MSAzMzQgMzQ2IDM1MFQzMjMgMzg1VDI3NyA0MDVRMjQyIDQwNSAyMTAgMzc0VDE2MCAyOTNRMTMxIDIxNCAxMTkgMTI5UTExOSAxMjYgMTE5IDExOFQxMTggMTA2UTExOCA2MSAxMzYgNDRUMTc5IDI2UTIxNyAyNiAyNTQgNTlUMjk4IDExMFEzMDAgMTE0IDMyNSAyMTdUMzUxIDMyOFoiLz48cGF0aCBpZD0iTUpYLTEtVEVYLUktMUQ0NEYiIGQ9Ik03MyA2NDdRNzMgNjU3IDc3IDY3MFQ4OSA2ODNROTAgNjgzIDE2MSA2ODhUMjM0IDY5NFEyNDYgNjk0IDI0NiA2ODVUMjEyIDU0MlEyMDQgNTA4IDE5NSA0NzJUMTgwIDQxOEwxNzYgMzk5UTE3NiAzOTYgMTgyIDQwMlEyMzEgNDQyIDI4MyA0NDJRMzQ1IDQ0MiAzODMgMzk2VDQyMiAyODBRNDIyIDE2OSAzNDMgNzlUMTczIC0xMVExMjMgLTExIDgyIDI3VDQwIDE1MFYxNTlRNDAgMTgwIDQ4IDIxN1Q5NyA0MTRRMTQ3IDYxMSAxNDcgNjIzVDEwOSA2MzdRMTA0IDYzNyAxMDEgNjM3SDk2UTg2IDYzNyA4MyA2MzdUNzYgNjQwVDczIDY0N1pNMzM2IDMyNVYzMzFRMzM2IDQwNSAyNzUgNDA1UTI1OCA0MDUgMjQwIDM5N1QyMDcgMzc2VDE4MSAzNTJUMTYzIDMzMEwxNTcgMzIyTDEzNiAyMzZRMTE0IDE1MCAxMTQgMTE0UTExNCA2NiAxMzggNDJRMTU0IDI2IDE3OCAyNlEyMTEgMjYgMjQ1IDU4UTI3MCA4MSAyODUgMTE0VDMxOCAyMTlRMzM2IDI5MSAzMzYgMzI1WiIvPjwvZGVmcz48ZyBzdHJva2U9ImN1cnJlbnRDb2xvciIgZmlsbD0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjAiIHRyYW5zZm9ybT0ic2NhbGUoMSwtMSkiPjxnIGRhdGEtbW1sLW5vZGU9Im1hdGgiPjxnIGRhdGEtbW1sLW5vZGU9Im1zdXAiPjxnIGRhdGEtbW1sLW5vZGU9IlRlWEF0b20iIGRhdGEtbWp4LXRleGNsYXNzPSJPUkQiPjxnIGRhdGEtbW1sLW5vZGU9Im1pIj48dXNlIGRhdGEtYz0iMUQ0NjYiIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bGluazpocmVmPSIjTUpYLTEtVEVYLUktMUQ0NjYiLz48L2c+PC9nPjxnIGRhdGEtbW1sLW5vZGU9IlRlWEF0b20iIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUyMyw0MTMpIHNjYWxlKDAuNzA3KSIgZGF0YS1tangtdGV4Y2xhc3M9Ik9SRCI+PGcgZGF0YS1tbWwtbm9kZT0ibW4iPjx1c2UgZGF0YS1jPSIzMiIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHhsaW5rOmhyZWY9IiNNSlgtMS1URVgtTi0zMiIvPjwvZz48L2c+PC9nPjxnIGRhdGEtbW1sLW5vZGU9Im1vIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMjA0LjMsMCkiPjx1c2UgZGF0YS1jPSIzRCIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHhsaW5rOmhyZWY9IiNNSlgtMS1URVgtTi0zRCIvPjwvZz48ZyBkYXRhLW1tbC1ub2RlPSJtc3VwIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMjYwLjEsMCkiPjxnIGRhdGEtbW1sLW5vZGU9IlRlWEF0b20iIGRhdGEtbWp4LXRleGNsYXNzPSJPUkQiPjxnIGRhdGEtbW1sLW5vZGU9Im1pIj48dXNlIGRhdGEtYz0iMUQ0NjUiIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bGluazpocmVmPSIjTUpYLTEtVEVYLUktMUQ0NjUiLz48L2c+PC9nPjxnIGRhdGEtbW1sLW5vZGU9IlRlWEF0b20iIHRyYW5zZm9ybT0idHJhbnNsYXRlKDYwNSw0MTMpIHNjYWxlKDAuNzA3KSIgZGF0YS1tangtdGV4Y2xhc3M9Ik9SRCI+PGcgZGF0YS1tbWwtbm9kZT0ibW4iPjx1c2UgZGF0YS1jPSIzMyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHhsaW5rOmhyZWY9IiNNSlgtMS1URVgtTi0zMyIvPjwvZz48L2c+PC9nPjxnIGRhdGEtbW1sLW5vZGU9Im1vIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzNDkwLjksMCkiPjx1c2UgZGF0YS1jPSIyQiIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHhsaW5rOmhyZWY9IiNNSlgtMS1URVgtTi0yQiIvPjwvZz48ZyBkYXRhLW1tbC1ub2RlPSJtaSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDQ5MS4xLDApIj48dXNlIGRhdGEtYz0iMUQ0NEUiIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bGluazpocmVmPSIjTUpYLTEtVEVYLUktMUQ0NEUiLz48L2c+PGcgZGF0YS1tbWwtbm9kZT0ibWkiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUwMjAuMSwwKSI+PHVzZSBkYXRhLWM9IjFENDY1IiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayIgeGxpbms6aHJlZj0iI01KWC0xLVRFWC1JLTFENDY1Ii8+PC9nPjxnIGRhdGEtbW1sLW5vZGU9Im1vIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1ODE0LjMsMCkiPjx1c2UgZGF0YS1jPSIyQiIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHhsaW5rOmhyZWY9IiNNSlgtMS1URVgtTi0yQiIvPjwvZz48ZyBkYXRhLW1tbC1ub2RlPSJtaSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNjgxNC42LDApIj48dXNlIGRhdGEtYz0iMUQ0NEYiIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bGluazpocmVmPSIjTUpYLTEtVEVYLUktMUQ0NEYiLz48L2c+PC9nPjwvZz48L3N2Zz4=",
+          "t": "img",
+          "w": 142
+        },
+        {
+          "t": "p",
+          "x": "就ECC算法的实现过程，首先，需要选定一条满足点的加法和乘法运算的椭圆曲线，通常选用韦尔斯特拉斯（Weierstrass）形式的椭圆曲线方程： ，式中的参数a和b是有限域上的常数；接着，需要在选定的椭圆曲线上找一个点作为基点G，也称为生成点；然后，随机选择一个整数d作为私钥，d是生成公钥 Q 的关键因素之一，需要保密并且只有持有者掌握。最后，将私钥 d 乘以基点 G 作为公钥 Q，即 Q=dG。"
+        },
+        {
+          "t": "p",
+          "x": "就ECC算法的安全性而言，私钥d的难以破解性至关重要。由于椭圆曲线上的离散对数求解难题，即使知道公钥Q 和基点G，也很难在合理可行的时间内反推出满足Q=dG的私钥d，因此ECC算法具有非常高的安全性，关键是寻找到合适的椭圆曲线和生成点。同时，ECC算法具有相对较低的成本与开销，它可使用较短的密钥长度实现与RSA算法相当的安全强度，如256位ECC算法的安全强度可与2 048位RSA算法相当。"
+        },
+        {
+          "t": "p",
+          "x": "就ECC算法的应用而言，目前其应用广泛性尚不如RSA算法。一方面，ECC算法实现推广还受限于企业的专利保护；另一方面，人们对ECC算法的信赖度还不如RSA算法的信赖度，因为曾曝出标准组织提供的椭圆曲线生成随机数发生器存在后门漏洞，导致人们对椭圆曲线技术产生信任顾虑。"
+        }
+      ],
+      "ct": 0,
+      "found": true,
+      "i": 46,
+      "id": "FKATL97R3C",
+      "img": 0,
+      "path": "第2章 密码学基础/2.4\t非对称加密/2.4.3 ECC算法",
+      "retry": true,
+      "stale": false,
+      "textLen": 869,
+      "title": "2.4.3 ECC算法",
+      "v": 0,
+      "words": 708
+    },
+    {
+      "blocks": [
+        {
+          "lv": 2,
+          "t": "h",
+          "x": "密钥管理\n2.5"
+        },
+        {
+          "t": "p",
+          "x": "密码系统的安全性取决于所使用的密码体制，包含加解密算法及对应的密钥。因为各种加解密算法的原理是公开的，所以加解密算法中所涉及的密钥管理对于密码系统安全性就变得至关重要。"
+        }
+      ],
+      "ct": 0,
+      "found": true,
+      "i": 47,
+      "id": "F3JFE9763C",
+      "img": 0,
+      "path": "第2章 密码学基础/2.5\t密钥管理",
+      "retry": true,
+      "stale": false,
+      "textLen": 92,
+      "title": "2.5\t密钥管理",
+      "v": 0,
+      "words": 86
+    },
+    {
+      "blocks": [
+        {
+          "lv": 3,
+          "t": "h",
+          "x": "2.5.1　密钥管理内容"
+        },
+        {
+          "t": "p",
+          "x": "密钥管理是指对密码系统中使用的各种密钥进行有效和安全的管理，主要涉及密钥生成、存储、分发、更新、撤销、备份和审计７个方面。"
+        },
+        {
+          "lv": 5,
+          "t": "h",
+          "x": "（1）密钥生成"
+        },
+        {
+          "t": "p",
+          "x": "密钥应由安全的随机数生成器生成，以确保其具有足够的复杂度和随机性。根据强密码策略，选择合适长度和复杂度的随机数作为密钥，避免使用弱密钥。相较于对称加密算法，非对称加密的密钥需要符合数学特性，其生成难度更高。"
+        },
+        {
+          "lv": 5,
+          "t": "h",
+          "x": "（2）密钥存储"
+        },
+        {
+          "t": "p",
+          "x": "密钥应存储在安全的地方，只有授权实体才能够访问。避免明文存储密钥，也可对存储在系统中的密钥启动强制认证，要求使用者在使用密钥时输入密码。"
+        },
+        {
+          "lv": 5,
+          "t": "h",
+          "x": "（3）密钥分发"
+        },
+        {
+          "t": "p",
+          "x": "将密钥分发给使用者时，为防止密钥被未经授权的人获取，需要使用安全的传输方法，如加密连接、物理传递。密钥分发的安全性直接影响加密系统的安全强度，亦是密钥管理的难点。"
+        },
+        {
+          "lv": 5,
+          "t": "h",
+          "x": "（4）密钥更新"
+        },
+        {
+          "t": "p",
+          "x": "需定期或不定期地更新密钥，可手动或自动地进行密钥轮换。及时更新密钥是防止密钥被泄露或破解的重要措施。"
+        },
+        {
+          "lv": 5,
+          "t": "h",
+          "x": "（5）密钥撤销"
+        },
+        {
+          "t": "p",
+          "x": "在密钥泄露、丢失或不再需要时，应及时撤销或使之失效，以防止未经授权的使用。"
+        },
+        {
+          "lv": 5,
+          "t": "h",
+          "x": "（6）密钥备份"
+        },
+        {
+          "t": "p",
+          "x": "为了应对密钥丢失或损坏的情况，应定期将密钥备份到安全的地方，确保能够进行密钥的及时恢复。"
+        },
+        {
+          "lv": 5,
+          "t": "h",
+          "x": "（7）密钥审计"
+        },
+        {
+          "t": "p",
+          "x": "建立审计机制，记录密钥的生成、分发、轮换和撤销等操作，以便监控密钥的使用，及时发现潜在的安全问题。在设计密码系统时，应遵循最小化使用原则，避免使用过多的密钥。使用适当数量的密钥，可降低管理和维护的复杂性，减少信息泄露的风险。"
+        },
+        {
+          "t": "p",
+          "x": "在设计密码系统时，应遵循最小化使用原则，避免使用过多的密钥。使用适当数量的密钥，可降低管理和维护的复杂性，减少信息泄露的风险。"
+        }
+      ],
+      "ct": 0,
+      "found": true,
+      "i": 48,
+      "id": "PK7KNLHR3C",
+      "img": 0,
+      "path": "第2章 密码学基础/2.5\t密钥管理/2.5.1 密钥管理内容",
+      "retry": true,
+      "stale": false,
+      "textLen": 680,
+      "title": "2.5.1 密钥管理内容",
+      "v": 0,
+      "words": 607
+    },
+    {
+      "blocks": [
+        {
+          "lv": 3,
+          "t": "h",
+          "x": "2.5.2　对称密钥分发"
+        },
+        {
+          "t": "p",
+          "x": "在对称密码系统中，通信双方必须拥有相同的密钥，且该密钥除了通信双方与可信的第三方以外不应被其他通信者获知。因此，对称密码系统的密钥分发既要确保通信双方获得对称密钥，又要保障密钥的保密性。"
+        },
+        {
+          "t": "p",
+          "x": "物理方式的密钥传递虽然安全，但是可操作性差，不适于地理分布广泛或通信参与方繁多的网络通信。更适宜现代通信的对称密钥分发有集中式和分布式两类方法。集中式密钥分配由可以信任的第三方生成对称密钥，并以安全的方式传递给通信双方。分布式密钥分配则是由通信双方协商产生对称密钥，不需要专门的密钥生成和分配中心。"
+        },
+        {
+          "t": "p",
+          "x": "在集中式密钥分配方案中，由密钥分配中心（key distribution center，KDC）负责为通信双方生成并分发对称密钥，并控制通信实体间的安全通信权限。KDC和各通信实体之间拥有一把只有双方知道的长期密钥，也称永久密钥。两个通信实体间安全通信所使用的对称密钥只在一次会话中有效，属于短期密钥，又称会话密钥。为了降低密钥被穷举破译的风险，永久密钥仅在KDC为通信实体分配会话密钥时使用，通信实体之间的信息交互使用一次性的会话密钥。"
+        },
+        {
+          "t": "p",
+          "x": "图2-10给出了一种集中式密钥分配方案的工作流程。KDC与发送方A 共享的永久密钥为Ka，KDC与接收方B共享的永久密钥为Kb。永久密钥可以物理传递，或者预先配置，抑或采用基于DH算法的密钥分配。具体的密钥分配过程如下。"
+        },
+        {
+          "alt": "",
+          "dw": 688,
+          "h": 1951,
+          "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=PKJK8UAQZC",
+          "t": "img",
+          "w": 3153
+        },
+        {
+          "t": "p",
+          "x": "图2-10　集中式密钥分配方案"
+        },
+        {
+          "lv": 5,
+          "t": "h",
+          "x": "（1）密钥申请"
+        },
+        {
+          "t": "p",
+          "x": "当发送方A将要与接收方B进行安全通信时，它将向KDC发送请求信息申请会话密钥，其中包含A的ID、B的ID、随机数N1 ，该信息用永久密钥Ka加密。"
+        },
+        {
+          "lv": 5,
+          "t": "h",
+          "x": "（2）密钥生成"
+        },
+        {
+          "t": "p",
+          "x": "KDC收到来自A的请求消息后，生成会话密钥Ks，将Ks、A的ID、B的ID、随机数运算后的值f(N1 )用Ka加密后发送给A。同时，KDC将会话密钥Ks和A的ID用Kb加密形成会话票据，该票据通常发送给A，由A在随后的通信中转发给B。"
+        },
+        {
+          "lv": 5,
+          "t": "h",
+          "x": "（3）密钥接收"
+        },
+        {
+          "t": "p",
+          "x": "A解密KDC发送的消息获取会话密钥Ks，并将Kb加密的Ks和A的ID信息转发给B。B收到后用Kb解密即可获得会话密钥Ks。通信双方获得了相同的会话密钥，即对称密钥分发完成。"
+        },
+        {
+          "lv": 5,
+          "t": "h",
+          "x": "（4）密钥验证"
+        },
+        {
+          "alt": "latex",
+          "dw": 11,
+          "h": 18,
+          "src": "https://urc-thumb.oss-cn-beijing.aliyuncs.com/resource-temp/17667335231731766733522780.svg",
+          "t": "img",
+          "w": 11
+        },
+        {
+          "t": "p",
+          "x": "在对称密钥分发完成后，接收方B可以再发送由会话密钥Ks加密的随机数N2 ，发送方A再将随机数运算后的值(N2  )发回，以此验证双方都已具有会话密钥。自此，A和B之间建立了一条逻辑上的安全信道，可以使用会话密钥对通信内容进行对称加密。"
+        },
+        {
+          "t": "p",
+          "x": "集中式密钥分配方案中，由密钥分配中心负责密钥的分配，具有管理简单、易于控制的优势。但是，密钥分配中心的计算处理能力会限制系统规模，若遇到大规模的并发处理请求，易形成性能瓶颈。另外，若密钥分配中心出现失效或遭到破坏，会形成单点故障。为了解决集中式密钥分配的这些缺点，分布式密钥分配成为另外一种选择。"
+        },
+        {
+          "t": "p",
+          "x": "在分布式密钥分配中，通信双方可以运用DH算法，在交换参数后各自计算出相同的值作为对称密钥。除了DH算法以外，利用非对称算法来传递对称密钥是另一种更常见的分布式密钥分配方案。如图2-11所示，通信实体所使用的公钥是公开的，其他任意通信方都可以获取。发送方A生成对称密钥Ks，将Ks、A的ID、随机数用接收方B的公钥加密后发送给B。B收到后用私钥解密获得Ks，并将随机数运算值用Ks加密后发送给A，证明已解密获取对称密钥。A和B拥有了相同的对称密钥，双方逻辑上的安全信道建立完成。"
+        },
+        {
+          "alt": "",
+          "dw": 516,
+          "h": 1012,
+          "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=FKWFJCEXYC",
+          "t": "img",
+          "w": 1954
+        },
+        {
+          "t": "p",
+          "x": "图2-11　分布式密钥分配方案"
+        }
+      ],
+      "ct": 0,
+      "found": true,
+      "i": 49,
+      "id": "FK7M2L7RKJ",
+      "img": 2,
+      "path": "第2章 密码学基础/2.5\t密钥管理/2.5.2 对称密钥分发",
+      "retry": true,
+      "stale": false,
+      "textLen": 1420,
+      "title": "2.5.2 对称密钥分发",
+      "v": 0,
+      "words": 1226
+    },
+    {
+      "blocks": [
+        {
+          "lv": 3,
+          "t": "h",
+          "x": "2.5.3　非对称密钥分发"
+        },
+        {
+          "t": "p",
+          "x": "非对称密码系统同时需要公钥和私钥，公钥公开给其他通信实体，用于加密信息，而私钥由通信实体独自持有，用于解密。因此，非对称密钥的分发仅涉及公钥。最简单的公钥分发方式为通信实体直接公开发布，即发送方或接收方直接将公钥发送给需要与它通信的实体。然而，这种分发方式无法验证公钥与发布者身份的真实性。这意味着，如果有其他恶意实体冒充接收方发布了虚假的公钥，发送方可能会将加密信息发送给该恶意实体而非真正的接收方，从而导致流量截获攻击或信息泄露。因此，从发布方式的安全性与真实性角度，需设计更安全的公钥分发机制。公钥分发机制的主要实现方式包括公用目录、公钥机构、公钥证书等。"
+        },
+        {
+          "lv": 5,
+          "t": "h",
+          "x": "（1）公用目录"
+        },
+        {
+          "t": "p",
+          "x": "公用目录是由可信任的系统或组织建立、维护和公布一个公用的动态目录表，该表以二元级组{标识符，公钥}形式给出关于每个用户的目录项，用户可以通过安全认证通信的方式向管理员注册或更新他们的公钥。这种方式可能的问题有三方面：一是公用目录管理机构自身的安全性，如果攻击者成功获取了目录管理机构的密钥或者对目录访问与管理的足够权限，就可以冒充任意用户进行欺骗，并且有可能监听或篡改发往任意用户的消息；二是用户需要登录到公用目录中查找与其通信的接收方的公钥，可能会因中间人攻击而收到伪造的公钥，导致泄密敏感信息；三是当用户量较大时，对公用目录的请求会增加，易导致服务器过载或响应延迟增加。"
+        },
+        {
+          "lv": 5,
+          "t": "h",
+          "x": "（2）公钥机构"
+        },
+        {
+          "t": "p",
+          "x": "引入一个第三方的公钥管理机构，为各个用户建立、维护和控制动态的公用目录。公钥机构为用户查找所需要的公钥，并用自身的私钥加密后传送给用户。采用这种方式时，用户不需要查公钥目录表，减少了由此产生的安全隐患。但每个用户与其他用户通信都需求助于公钥机构，因此公钥机构有可能会成为系统的瓶颈，也因为其重要性而容易成为攻击对象。"
+        },
+        {
+          "lv": 5,
+          "t": "h",
+          "x": "（3）公钥证书"
+        },
+        {
+          "t": "p",
+          "x": "公钥证书是由认证中心（Certificate Authority，CA）为通信实体颁发的数字证书，在数字证书中将持有者标识与公钥绑定，并由CA通过特殊的加密处理形成无法伪造的数字签名。这样的数字签名既可保证公钥的可信度，又不需要公钥管理机构参与每次通信。通信实体之间通信时，彼此只需要将数字证书发给对方，对方首先通过检验CA的数字签名来确定证书的可信性，然后再读取证书持有人的公钥，并用该公钥来加密信息或会话密钥。"
+        },
+        {
+          "t": "p",
+          "x": "显然，公钥证书在３种非对称密钥分发方式中具有较明显的优势，从而也是目前最主流的非对称密钥分发方式。"
+        }
+      ],
+      "ct": 0,
+      "found": true,
+      "i": 50,
+      "id": "PK2P3E7R3J",
+      "img": 0,
+      "path": "第2章 密码学基础/2.5\t密钥管理/2.5.3 非对称密钥分发",
+      "retry": true,
+      "stale": false,
+      "textLen": 1016,
+      "title": "2.5.3 非对称密钥分发",
+      "v": 0,
+      "words": 918
+    },
+    {
+      "blocks": [
+        {
+          "lv": 2,
+          "t": "h",
+          "x": "哈希算法\n2.6"
+        },
+        {
+          "t": "p",
+          "x": "前文介绍的对称加密和非对称加密属于双向变换密码，可实现明文和密文的双向变换，主要用于提供信息的保密性。本节所介绍的哈希算法属于单向变换密码，其将信息变换成密文后无法解密回明文，主要用于保障数据的完整性。"
+        }
+      ],
+      "ct": 0,
+      "found": true,
+      "i": 51,
+      "id": "P3Y4K4H63C",
+      "img": 0,
+      "path": "第2章 密码学基础/2.6\t哈希算法",
+      "retry": true,
+      "stale": false,
+      "textLen": 109,
+      "title": "2.6\t哈希算法",
+      "v": 0,
+      "words": 101
+    },
+    {
+      "blocks": [
+        {
+          "lv": 3,
+          "t": "h",
+          "x": "2.6.2　报文摘要算法MD"
+        },
+        {
+          "t": "p",
+          "x": "报文摘要（message digest，MD）算法，也称为消息摘要算法。它可以将任意长度的报文转换成固定长度的报文摘要，用有限长度的报文摘要来标识某个任意长度报文。报文摘要就如同报文的数字指纹。MD算法的工作原理是将输入数据分成固定大小的块，长度不足则在末尾增加填充位，然后对每个块进行哈希运算，最终合并各个块的结果得到输出的哈希值，具体的分割和合并方式因算法版本不同而有所差别。MD算法的版本包括MD2、MD4和MD5等，其中MD5是最常用的版本，于1991年被提出，它的哈希值长度为128比特。"
+        },
+        {
+          "t": "p",
+          "x": "MD5算法在运算时，将输入分割为512比特的数据块，每个数据块将数据块本身和前一个块的输出作为输入进行64轮迭代，第一个数据块运算时将已经预定义的128比特初始向量作为前一个块的输出。每轮迭代中包含非、与、异或等多项操作，每个数据块运算后输出128比特。用MD5算法计算两个不同报文的摘要，发生碰撞的概率大约是1.47× 10-29 。然而，随着MD5算法的弱点被不断发现，其受碰撞和预映射攻击的风险持续增大，而且计算能力的提升意味着其被暴力破解攻击的时间成本变低，因此MD5算法已逐步被安全散列算法所取代。"
+        }
+      ],
+      "ct": 0,
+      "found": true,
+      "i": 53,
+      "id": "P3JTJ4H63J",
+      "img": 0,
+      "path": "第2章 密码学基础/2.6\t哈希算法/2.6.2 报文摘要算法MD",
+      "retry": true,
+      "stale": false,
+      "textLen": 517,
+      "title": "2.6.2 报文摘要算法MD",
+      "v": 0,
+      "words": 429
+    },
+    {
+      "blocks": [
+        {
+          "lv": 3,
+          "t": "h",
+          "x": "2.6.3　安全散列算法SHA"
+        },
+        {
+          "t": "p",
+          "x": "安全散列算法（Secure Hash Algorithm，SHA）可以将任意长度的消息映射成一个固定长度的摘要。与MD算法类似，SHA算法通过将消息分组并进行一系列的位运算和非线性函数变换，最终得到一个固定长度的输出摘要。但SHA算法采用的函数和变换方式不同，还通过更多的迭代次数和更长的分组长度，进一步提升了算法的安全性。"
+        },
+        {
+          "t": "p",
+          "x": "目前常用的SHA算法包括SHA-1、SHA-2和SHA-3。其中，SHA-1作为最早的版本由RFC 3174定义，其输出的摘要长度为160比特，曾是使用最为广泛的哈希算法；SHA-2由RFC 6234定义，包括SHA-224、SHA-256、SHA-384、SHA-512、SHA-512/224和SHA-512/256，输出摘要长度分别为224、256、384、512、512/224和512/256；SHA-3作为最新版本，由RFC 7693定义，其输出摘要长度有224、256、384和512。"
+        },
+        {
+          "t": "p",
+          "x": "与MD5相比，SHA算法运算更复杂，生成速度更慢，但更安全。以SHA-512算法为例，若要构造具有相同消息摘要的两条消息，需要经过2256 步运算，若要就给定消息摘要寻找原消息，也需要2512 步运算。不过SHA也不是绝对安全的，SHA-1已经被证明存在碰撞攻击的漏洞，SHA-2和SHA-3目前仍被认为是安全的，但也需进一步关注使用方式和持续的安全性评估。"
+        }
+      ],
+      "ct": 0,
+      "found": true,
+      "i": 54,
+      "id": "P3RLCEH63J",
+      "img": 0,
+      "path": "第2章 密码学基础/2.6\t哈希算法/2.6.3 安全散列算法SHA",
+      "retry": true,
+      "stale": false,
+      "textLen": 606,
+      "title": "2.6.3 安全散列算法SHA",
+      "v": 0,
+      "words": 401
+    },
+    {
+      "blocks": [
+        {
+          "lv": 2,
+          "t": "h",
+          "x": "扩展研读\n2.7"
+        },
+        {
+          "t": "p",
+          "x": "1. 请通过查阅国内外密码学研究机构、密码算法标准化组织（如NIST、ISO）以及主流安全厂商发布的技术白皮书、标准草案、研究报告等资料，从“现有密码体系面临的挑战”和“未来密码技术的发展趋势”两个维度，调研当前密码学在网络安全中的应用演进。"
+        },
+        {
+          "t": "p",
+          "x": "2. 请查阅我国著名密码学家王小云院士的学术事迹，了解她在开创我国自主密码算法体系（如SM系列算法）以及推动国产密码标准化建设过程中的关键贡献，并思考以下问题：王小云院士的科研道路向我们展现了怎样的科学家精神与使命担当？面对密码技术的国外垄断，我国为何必须发展自主可控的密码算法？核心技术自主创新与可控对于国家网络与信息安全乃至国家整体安全的战略意义何在？"
+        }
+      ],
+      "ct": 0,
+      "found": true,
+      "i": 55,
+      "id": "F3VSYEHR3C",
+      "img": 0,
+      "path": "第2章 密码学基础/2.7 扩展研读",
+      "retry": true,
+      "stale": false,
+      "textLen": 307,
+      "title": "2.7 扩展研读",
+      "v": 0,
+      "words": 273
+    },
+    {
+      "blocks": [
+        {
+          "lv": 2,
+          "t": "h",
+          "x": "习题\n2.8"
+        },
+        {
+          "h": 3483,
+          "id": "P3YW4P75YC",
+          "src": "https://ct.hep.com.cn/paperOnline/index.html#/?paperUuid=d8b2103a2e3dbf402138dddfbfc212c6&plugin=dbook",
+          "t": "iframe"
+        },
+        {
+          "t": "p",
+          "x": "2.8 习题"
+        }
+      ],
+      "ct": 1,
+      "found": true,
+      "i": 56,
+      "id": "P3U92S5B3C",
+      "img": 0,
+      "path": "第2章 密码学基础/2.8 习题",
+      "retry": true,
+      "stale": false,
+      "textLen": 12,
+      "title": "2.8 习题",
+      "v": 0,
+      "words": 8
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "第3章　认证技术"
+        },
+        {
+          "t": "p",
+          "x": "认证可解决伪造、冒充、篡改等安全问题，是实现网络实体身份验证、数据保护和访问控制的重要手段，可满足网络系统安全的保密性、完整性和抗否认性需求。本章将介绍数字签名、消息认证、身份鉴别等认证技术及其应用，以及相关基础设施PKI和PMI。关联表 1 的能力与素质图谱，本章导学见表3-0。"
+        },
+        {
+          "t": "p",
+          "x": "表3-0　第3章导学"
+        },
+        {
+          "rows": [
+            [
+              "本章教学子目标",
+              "对应的学习内容",
+              "关联的课程教学目标"
+            ],
+            [
+              "SO-3-1　从网络安全基本属性出发，理解认证在保障网络系统安全中的重要作用，理解数字签名、消息认证码、数字证书、Kerberos等认证技术的实现机理",
+              "3.1、3.2、\n3.3、3.4、\n3.5",
+              "CLO-1"
+            ],
+            [
+              "SO-3-2　能够比较、分析和理解多种认证技术（方案）的优缺点，并评估其在不同应用场景中的适用性和可行性",
+              "3.3、3.4",
+              "CLO-2"
+            ],
+            [
+              "SO-3-3　能够就给定的网络系统，分析其中需要运用认证技术的可能场景与具体需求，明确其对系统整体安全的作用与影响",
+              "3.1",
+              "CLO-3"
+            ],
+            [
+              "SO-3-4　理解认证方案实现的多样性，并能根据特定网络系统中的认证需求或问题，应用不同的认证技术或解决思路，给出多种可能的求解方案",
+              "3.3、3.4、\n3.7",
+              "CLO-4"
+            ],
+            [
+              "SO-3-5　就给定网络系统中的认证需求，从安全性、经济性和合规性等多角度，对可能的认证方案进行比较分析，选择合适的认证方案",
+              "3.3、3.4、\n3.7",
+              "CLO-5"
+            ],
+            [
+              "SO-3-6　能够分析不同认证方案中计算复杂度与安全强度之间的相互关系，在特定应用场景下能平衡两者以优化认证方案的性能和安全性",
+              "3.3、3.4",
+              "CLO-6"
+            ],
+            [
+              "SO-3-7　认识典型的认证技术标准和规范，理解制定和遵循技术标准的重要性，建立认证方案设计与选择的合规性意识（确保所设计认证方案的合规性）",
+              "3.5、3.6",
+              "CLO-10"
+            ]
+          ],
+          "t": "table"
+        },
+        {
+          "t": "p",
+          "x": "本章教学子目标\t对应的学习内容\t关联的课程教学目标\nSO-3-1　从网络安全基本属性出发，理解认证在保障网络系统安全中的重要作用，理解数字签名、消息认证码、数字证书、Kerberos等认证技术的实现机理\t3.1、3.2、\n3.3、3.4、\n3.5\tCLO-1\nSO-3-2　能够比较、分析和理解多种认证技术（方案）的优缺点，并评估其在不同应用场景中的适用性和可行性\t3.3、3.4\tCLO-2\nSO-3-3　能够就给定的网络系统，分析其中需要运用认证技术的可能场景与具体需求，明确其对系统整体安全的作用与影响\t3.1\tCLO-3\nSO-3-4　理解认证方案实现的多样性，并能根据特定网络系统中的认证需求或问题，应用不同的认证技术或解决思路，给出多种可能的求解方案\t3.3、3.4、\n3.7\tCLO-4\nSO-3-5　就给定网络系统中的认证需求，从安全性、经济性和合规性等多角度，对可能的认证方案进行比较分析，选择合适的认证方案\t3.3、3.4、\n3.7\tCLO-5\nSO-3-6　能够分析不同认证方案中计算复杂度与安全强度之间的相互关系，在特定应用场景下能平衡两者以优化认证方案的性能和安全性\t3.3、3.4\tCLO-6\nSO-3-7　认识典型的认证技术标准和规范，理解制定和遵循技术标准的重要性，建立认证方案设计与选择的合规性意识（确保所设计认证方案的合规性）\t3.5、3.6\tCLO-10\n注：“SO-m-n”中，“SO”代表子目标，“m”表示第m章，“n”表示所在章的第n个子目标。"
+        }
+      ],
+      "ct": 0,
+      "found": true,
+      "i": 57,
+      "id": "P3UJ42LRKC",
+      "img": 0,
+      "path": "第3章 认证技术",
+      "retry": true,
+      "stale": false,
+      "textLen": 803,
+      "title": "第3章 认证技术",
+      "v": 0,
+      "words": 626
+    },
+    {
+      "blocks": [
+        {
+          "lv": 2,
+          "t": "h",
+          "x": "认证的需求与应用场景\n3.1"
+        },
+        {
+          "t": "p",
+          "x": "分析常见的网络攻击与威胁可知，其中不少是通过消息伪造或篡改、身份冒充或窃取等手段实施的。以图3-1所示的一个简化且具备足够典型性的企业网络系统为例，在该系统的日常运行过程中，存在不少可能因为消息伪造或篡改、身份冒充或窃取引发的安全问题与隐患，例如下列环节或场景。"
+        },
+        {
+          "t": "p",
+          "x": "● 用户接入：非法或恶意用户可能通过本地或远程方式接入网络，破坏用户接入或访问的合法性。"
+        },
+        {
+          "t": "p",
+          "x": "● 资源访问：网络关键资源可能被非法或恶意用户访问和获取，包括对服务器、交换机、路由器等关键设备的越权访问与非法操作，对企业技术、账务、人事和客户等敏感应用与数据的非法访问与获取，破坏了数字资产的安全性。"
+        },
+        {
+          "t": "p",
+          "x": "● 数据传输：在系统服务运行和业务交互的数据传输过程中，数据可能会遭遇篡改或伪造的风险，导致数据泄露或信息误导，破坏传输数据的机密性和完整性。"
+        },
+        {
+          "t": "p",
+          "x": "● 数据来源：在发送端，数据可能因发送者身份的冒充或窃取而受到威胁；在传输过程中，数据可能遭到拦截和篡改。这些情况会损害企业数据来源的合法性和真实性，并危及数据的完整性。"
+        },
+        {
+          "t": "p",
+          "x": "● 数据抵赖：企业大量业务通过电子邮件、在线交易、文档交换完成，可能会出现各种动机或原因导致的冒充或抵赖行为，无法确保所有数据传输和系统操作的责任可追溯，破坏了业务的有效性。"
+        },
+        {
+          "alt": "",
+          "dw": 688,
+          "h": 1481,
+          "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=FKSHCC45ZJ",
+          "t": "img",
+          "w": 3307
+        },
+        {
+          "t": "p",
+          "x": "图3-1　企业网络系统场景"
+        },
+        {
+          "t": "p",
+          "x": "如果将上述企业网络切换到更加复杂的互联网环境中，或添加企业上云业务场景，则产生类似问题的风险会更大、原因会更复杂。通常，网络系统中的冒充、抵赖、伪造和篡改是指以下行为。"
+        },
+        {
+          "t": "p",
+          "x": "● 冒充：通信实体冒充其他通信实体发送消息。"
+        },
+        {
+          "t": "p",
+          "x": "● 抵赖：发送者事后抵赖，不承认发送过消息。"
+        },
+        {
+          "t": "p",
+          "x": "● 伪造：接收者伪造一个消息，声称是其他通信实体发送的。"
+        },
+        {
+          "t": "p",
+          "x": "● 篡改：接收者或攻击者对消息进行了篡改。"
+        },
+        {
+          "t": "p",
+          "x": "解决这些问题的关键在于提供必要的身份鉴别、消息来源验证和完整性检测机制，认证技术由此而生。认证（Authentication）是指验证一个实体（如用户、系统或设备）的身份，以确保其是声称的身份。认证技术的目的包含两个主要方面：一是验证用户或设备的身份，以确保只有合法实体能够访问系统或网络；二是确保数据在传输过程中未被篡改，并确认消息的来源是合法的。认证技术能够有效地保障网络系统的信息安全，为数据交互提供可靠的保护。"
+        }
+      ],
+      "ct": 0,
+      "found": true,
+      "i": 58,
+      "id": "P34AEN96KC",
+      "img": 1,
+      "path": "第3章 认证技术/3.1 认证的需求与应用场景",
+      "retry": true,
+      "stale": false,
+      "textLen": 933,
+      "title": "3.1 认证的需求与应用场景",
+      "v": 0,
+      "words": 823
+    },
+    {
+      "blocks": [
+        {
+          "lv": 2,
+          "t": "h",
+          "x": "数字签名\n3.2"
+        },
+        {
+          "t": "p",
+          "x": "数字签名是重要的认证技术之一，本节将介绍数字签名的作用和内涵、基本实现方案与典型应用。"
+        }
+      ],
+      "ct": 0,
+      "found": true,
+      "i": 59,
+      "id": "F3VA3KE6KJ",
+      "img": 0,
+      "path": "第3章 认证技术/3.2 数字签名",
+      "retry": true,
+      "stale": false,
+      "textLen": 51,
+      "title": "3.2 数字签名",
+      "v": 0,
+      "words": 46
+    },
+    {
+      "blocks": [
+        {
+          "lv": 3,
+          "t": "h",
+          "x": "3.2.1　数字签名内涵"
+        },
+        {
+          "t": "p",
+          "x": "数字签名的基本设计思想在于：为有抗冒充、抵赖、伪造或篡改需求的原始发送数据（也称消息），附加一些特殊的数据，使接收者可以根据所收到的原始数据和附加数据来判断数据来源是否真实可靠、数据在传输过程中是否被篡改或伪造，从而起到确保数据的完整性、真实性和非否认性的作用。这些附加数据常通过对原始数据进行密码变换产生，也被称为数字签名。"
+        },
+        {
+          "t": "p",
+          "x": "数字签名与网络差错控制在基本设计思路上有类似之处，均通过使用原始数据之外的附加或冗余数据来达到相应的目标，只是因为目标不同，在附加数据的计算上会采用不同的算法或处理方案。例如，数据链路层协议的差错控制就是通过对原始数据使用某种差错控制算法（如CRC校验）进行运算，获得相应的差错控制码作为协议数据单元中的附加字段发送给对方，接收方根据所收到的数据与差错控制码来判断数据传输过程中是否有误。而数字签名的目的在于验证数据来源的真实性和数据的完整性，因此对附加数据的特性需满足以下基本要求。"
+        },
+        {
+          "t": "p",
+          "x": "（1）接收者能够核实发送者发送的数字签名，网络中的其他用户不能伪造签名，以解决冒充问题。"
+        },
+        {
+          "t": "p",
+          "x": "（2）发送者不能否认对发送数据的数字签名，以解决抵赖问题。"
+        },
+        {
+          "t": "p",
+          "x": "（3） 接收者不能伪造发送者的数字签名，以解决伪造问题。"
+        },
+        {
+          "t": "p",
+          "x": "（4）接收者或网络中的其他用户不能对发送者的消息进行局部篡改，以解决篡改问题。"
+        },
+        {
+          "t": "p",
+          "x": "满足上述基本要求，数字签名的设计重点在于：首先，签名应只有通过签名者（发送者）的私有信息才能产生，能够借此查验签名者的身份以辨别消息来源；其次，签名与消息应作为一个不可分割的整体，即签名与消息相关，是所发送消息的函数运算结果，对已知的数字签名构造一个新的消息或对已知消息构造一个假冒的数字签名在计算上都是不可行的，以签名和消息的关联性来防止签名的伪造和重用；再次，可在数字签名中加入时间特征，以进一步防止签名的重复使用；最后，数字签名应能精确、唯一地生成，并能公开、精确地验证，以防止抵赖。"
+        }
+      ],
+      "ct": 0,
+      "found": true,
+      "i": 60,
+      "id": "FKV53K46KJ",
+      "img": 0,
+      "path": "第3章 认证技术/3.2 数字签名/3.2.1 数字签名内涵",
+      "retry": true,
+      "stale": false,
+      "textLen": 802,
+      "title": "3.2.1 数字签名内涵",
+      "v": 0,
+      "words": 732
+    },
+    {
+      "blocks": [
+        {
+          "lv": 3,
+          "t": "h",
+          "x": "3.2.2　数字签名实现"
+        },
+        {
+          "t": "p",
+          "x": "为确保上述设计重点的落地，数字签名的实现过程包括数字签名的生成和验证两部分，涉及哈希变换、非对称加解密等操作。"
+        },
+        {
+          "t": "p",
+          "x": "如图3-2所示，在发送方生成数字签名。消息经过哈希函数H作用得到消息摘要，对消息摘要使用发送者的私钥SKA  进行非对称加密运算E，生成的数字单元既与消息相关又无法被网络系统中其他实体伪造，也就是数字签名。将该数字签名作为消息的附加单元一起发送。在接收方验证数字签名。分离出数字签名和消息，对数字签名使用发送者的公钥PKA  进行非对称解密运算D，得到消息摘要，对消息使用哈希函数H计算消息摘要，将解密得到的消息摘要与计算得到的消息摘要进行比较。如果两个摘要一致，说明数字签名是由公钥持有者产生的有效签名，并且消息未被篡改、具有完整性；反之，则签名无效，无法信任签名者的身份，消息可能被篡改。"
+        },
+        {
+          "alt": "",
+          "dw": 516,
+          "h": 602,
+          "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=FK4DCCE5ZC",
+          "t": "img",
+          "w": 2197
+        },
+        {
+          "t": "p",
+          "x": "图3-2　数字签名的实现过程"
+        },
+        {
+          "t": "p",
+          "x": "数字签名的实现过程中，收发双方所使用的哈希函数H由预先选定，如MD5、SHA-256、SHA-3，非对称加解密算法最常见的选择是RSA，但其他算法如数字签名算法（digital signature algorithm，DSA）和椭圆曲线数字签名算法（elliptic curve digital signature algorithm，ECDSA）也在广泛使用。通过对消息的摘要运算来生成数字签名，相较于直接对消息进行非对称加密运算，可以有效降低签名生成的计算开销。"
+        }
+      ],
+      "ct": 0,
+      "found": true,
+      "i": 61,
+      "id": "PKDCCA463C",
+      "img": 1,
+      "path": "第3章 认证技术/3.2 数字签名/3.2.2 数字签名实现",
+      "retry": true,
+      "stale": false,
+      "textLen": 610,
+      "title": "3.2.2 数字签名实现",
+      "v": 0,
+      "words": 476
+    },
+    {
+      "blocks": [
+        {
+          "lv": 3,
+          "t": "h",
+          "x": "3.2.3　数字签名应用"
+        },
+        {
+          "t": "p",
+          "x": "数字签名除了用于解决网络系统中的多种安全问题，还被用于电子商务、电子政务、互联网金融、在线交易、电子文件认证、电子合同等多个领域，防止或解决相关应用中可能出现的数据篡改、身份冒充和交易欺诈等问题。"
+        },
+        {
+          "t": "p",
+          "x": "在满足不同应用需求的过程中，还出现了一些特殊的数字签名方案。例如，盲签名、双重数字签名、代理签名等。盲签名是指签名者对一个盲处理后的消息签名，在不暴露文件内容的情况下通过签名确保消息的可信性和完整性，该方案常用于匿名投票、电子商务、电子政务等需要保护用户隐私的场景。双重数字签名是指签名者对一组捆绑的信息的消息摘要进行签名，常用于电子交易中，对订单信息和支付信息的摘要组合后再进行数字签名，使交易参与的三方在获取不同信息摘要的情况下仍可以验证签名的有效性，确保交易的安全性和隐私性。代理签名常用于代理交易、多级授权、电子合同、线上授权等，它允许代理人使用原始签名者的授权信息和自己的私钥进行签名操作，验证者可以使用原始签名者和代理签名者的公钥来验证签名的有效性。"
+        },
+        {
+          "t": "p",
+          "x": "随着数字签名的应用日益广泛，数字签名技术的标准化变得至关重要，其可以确保不同系统和应用之间的互操作性、兼容性与安全性，使得不同实体之间的数字签名能够被广泛认可和信任，进一步促进数字签名技术的发展和应用。"
+        },
+        {
+          "t": "p",
+          "x": "许多国家和国际机构都制定了数字签名标准。例如，中国国家标准化管理委员会（Standardization Administration of the People's Republic of China ，SAC）发布了《信息安全技术 SM2密码算法加密签名消息语法规范》（GB/T 35275-2017），美国国家标准与技术研究院（National Institute of Standards and Technology，NIST）发布了数字签名标准（Digital Signature Standard，DSS），欧盟颁布了欧洲电子签名指令（EU Directive on Electronic Signatures）和欧洲电子身份指令（EU Regulation on Electronic Identification and Trust Services for Electronic Transactions），ISO和IEC联合发布了数字签名算法标准系列（ISO/IEC 14888），涵盖了公钥密码学、数字签名算法和证书管理等方面。在设计与实施数字签名时，应根据应用领域与所涉及的区域，选择和遵循合适的标准，以确保数字签名的安全性和互操作性。"
+        }
+      ],
+      "ct": 0,
+      "found": true,
+      "i": 62,
+      "id": "F3XSYS4R3C",
+      "img": 0,
+      "path": "第3章 认证技术/3.2 数字签名/3.2.3 数字签名应用",
+      "retry": true,
+      "stale": false,
+      "textLen": 1072,
+      "title": "3.2.3 数字签名应用",
+      "v": 0,
+      "words": 737
+    },
+    {
+      "blocks": [
+        {
+          "lv": 2,
+          "t": "h",
+          "x": "消息认证\n3.3"
+        },
+        {
+          "t": "p",
+          "x": "消息认证是一个验证消息来自可信任的实体且未被篡改的过程，其目的是防御篡改、伪造攻击，以确保数据通信中消息的完整性和抗否认性。除了数字签名，消息认证码是一类常用的消息认证技术。本节首先介绍消息认证码的原理与实现，然后就消息认证码和数字签名在消息认证中的应用，分析与比较几种典型的消息认证实施方案。"
+        }
+      ],
+      "ct": 0,
+      "found": true,
+      "i": 63,
+      "id": "FKRC6JXSERKJ",
+      "img": 0,
+      "path": "第3章 认证技术/3.3 消息认证",
+      "retry": true,
+      "stale": false,
+      "textLen": 155,
+      "title": "3.3 消息认证",
+      "v": 0,
+      "words": 144
+    },
+    {
+      "blocks": [
+        {
+          "lv": 3,
+          "t": "h",
+          "x": "4.7.2　项目1-欺骗攻击模拟（平台）"
+        },
+        {
+          "t": "p",
+          "x": "温馨提醒：本实践项目已部署于线上实验平台，缺少实体资源的学习者或教师可申请使用该版本。"
+        },
+        {
+          "t": "p",
+          "x": "【概要说明】"
+        },
+        {
+          "t": "p",
+          "x": "本实验依托于一个虚拟的网络环境，模拟欺骗攻击及其防御效果，实验整体由两个难度递进的实战任务组成，完成全部任务后，学习者将具备以下能力。"
+        },
+        {
+          "t": "p",
+          "x": "① 理解ARP欺骗和中间人攻击的实现原理；"
+        },
+        {
+          "t": "p",
+          "x": "② 选择和应用合适的虚拟化工具搭建欺骗攻击场景，进行欺骗攻击方案的模拟与攻击流量分析；"
+        },
+        {
+          "t": "p",
+          "x": "③ 通过攻击行为特征的剖析，对ARP欺骗攻击和中间人攻击的防范机制，具备初步的设置思路。"
+        }
+      ],
+      "ct": 0,
+      "found": true,
+      "i": 111,
+      "id": "FKDGMB86JJ",
+      "img": 0,
+      "path": "第4章 网络攻击/4.7 实践项目/4.7.2 项目1-欺骗攻击模拟（平台）",
+      "retry": true,
+      "stale": false,
+      "textLen": 244,
+      "title": "4.7.2 项目1-欺骗攻击模拟（平台）",
+      "v": 0,
+      "words": 212
+    },
+    {
+      "blocks": [
+        {
+          "lv": 3,
+          "t": "h",
+          "x": "4.7.3　项目3-拒绝服务攻击与防御（平台）"
+        },
+        {
+          "t": "p",
+          "x": "温馨提醒：本实践项目已部署于线上实验平台，缺少实体资源的学习者或教师可申请使用该版本。"
+        },
+        {
+          "t": "p",
+          "x": "【概要说明】"
+        },
+        {
+          "t": "p",
+          "x": "拒绝服务攻击（denial of service，DoS）是一种网络攻击形式，其目的是使目标系统的服务不可用，导致合法用户无法访问资源。这种攻击通过消耗目标系统的带宽、服务器资源或网络连接资源，导致正常的服务请求无法得到响应。而分布式拒绝服务攻击（distributed denial of service，DDoS）则是一种更为复杂的攻击方式，它涉及控制多个设备，这些设备同时向目标系统发起大量请求或数据传输，目的是耗尽目标的资源或带宽，最终导致合法用户无法访问服务。本实验依托于一个虚拟的网络环境，模拟DoS和DDoS攻击及其防御效果，实验整体由三个难度递进的实战任务组成，完成全部任务后，学习者将具备以下能力。"
+        },
+        {
+          "t": "p",
+          "x": "① 理解拒绝服务攻击的工作原理及多种实现机制；"
+        },
+        {
+          "t": "p",
+          "x": "② 选择并应用合适的安全测试工具，搭建拒绝服务攻击的模拟环境并实施攻击；"
+        },
+        {
+          "t": "p",
+          "x": "③ 针对多样化的拒绝服务攻击场景，选择并实施恰当的防御技术，进而撰写规范且明确的解决方案。"
+        }
+      ],
+      "ct": 0,
+      "found": true,
+      "i": 114,
+      "id": "P34URHHLKJ",
+      "img": 0,
+      "path": "第4章 网络攻击/4.7 实践项目/4.7.3 项目2-拒绝服务攻击与防御（平台）",
+      "retry": true,
+      "stale": false,
+      "textLen": 484,
+      "title": "4.7.3 项目2-拒绝服务攻击与防御（平台）",
+      "v": 0,
+      "words": 390
+    },
+    {
+      "blocks": [
+        {
+          "lv": 3,
+          "t": "h",
+          "x": "4.7.5　项目3-Web服务攻击模拟（平台）"
+        },
+        {
+          "t": "p",
+          "x": "温馨提醒：本实践项目已部署于线上实验平台，缺少实体资源的学习者或教师可申请使用该版本。"
+        },
+        {
+          "t": "p",
+          "x": "【概要说明】"
+        },
+        {
+          "t": "p",
+          "x": "随着Web应用的广泛部署，Web服务面临着越来越复杂的安全威胁。例如，攻击者可能利用SQL注入、跨站脚本（XSS）或文件上传攻击等手段，试图窃取敏感信息或控制服务器。通过Web服务攻击模拟，我们能够深入了解各种攻击手段的原理和实施方式，从而为有效预防和应对Web服务的安全威胁提供实践依据。本实验由三个难度递进的Web服务攻击实战任务组成，完成全部任务后，学习者将具备以下能力。"
+        },
+        {
+          "t": "p",
+          "x": "① 理解Web服务攻击的工作原理与实现机制；"
+        },
+        {
+          "t": "p",
+          "x": "② 选择和应用合适的安全测试工具，搭建Web攻击模拟环境并实施Web攻击实验；"
+        },
+        {
+          "t": "p",
+          "x": "③ 评判常见Web服务攻击的安全风险，并设计有效的防御策略。"
+        }
+      ],
+      "ct": 0,
+      "found": true,
+      "i": 122,
+      "id": "F3TY8BD6JC",
+      "img": 0,
+      "path": "第4章 网络攻击/4.7 实践项目/4.7.5 项目3-Web服务攻击模拟（平台）",
+      "retry": true,
+      "stale": false,
+      "textLen": 352,
+      "title": "4.7.5 项目3-Web服务攻击模拟（平台）",
+      "v": 0,
+      "words": 292
+    },
+    {
+      "blocks": [
+        {
+          "lv": 2,
+          "t": "h",
+          "x": "扩展研读\n4.8"
+        },
+        {
+          "t": "p",
+          "x": "1. 请通过查阅《国家网络空间安全战略》《中国互联网络发展状况统计报告》以及360、奇安信、卡巴斯基、赛门铁克等国内外网络安全企业发布的攻击态势报告与年度威胁分析，了解近年来网络攻击行为的演变趋势，特别关注人工智能给网络攻击所带来的变化。重点就高级持续性威胁（APT）、勒索软件、供应链攻击等新型攻击手段，分析其主要技术特征、攻击路径及当前面临的防御难点，认识网络攻击日益智能化、复杂化的发展态势。"
+        },
+        {
+          "t": "p",
+          "x": "2. 以下PDF给出了“黑客的类别”和“网络道德与伦理”的简要说明，请以此为基础，进一步通过政策文件研读（如《网络安全法》《数据安全法》），以及近年来黑客事件的公开报道等多种学习途径，思考与理解强化网络安全伦理观、法律意识与技术责任感的重要性。"
+        },
+        {
+          "h": 600,
+          "id": "F3P4DK9UKJ",
+          "src": "https://dbook.hep.com.cn/api/v2/resource/preview?id=F3P4DK9UKJ",
+          "t": "iframe"
+        }
+      ],
+      "ct": 0,
+      "found": true,
+      "i": 126,
+      "id": "FKGW8K9G3J",
+      "img": 0,
+      "path": "第4章 网络攻击/4.8 扩展研读",
+      "retry": true,
+      "stale": false,
+      "textLen": 329,
+      "title": "4.8 扩展研读",
+      "v": 0,
+      "words": 282
+    },
+    {
+      "blocks": [
+        {
+          "lv": 2,
+          "t": "h",
+          "x": "习题\n4.9"
+        },
+        {
+          "h": 4163,
+          "id": "FKX92EH5ZC",
+          "src": "https://ct.hep.com.cn/paperOnline/index.html#/?paperUuid=ea2ad01cad7b3a4e6e2954af69cfc4c0&plugin=dbook",
+          "t": "iframe"
+        },
+        {
+          "t": "p",
+          "x": "4.9 习题"
+        }
+      ],
+      "ct": 1,
+      "found": true,
+      "i": 127,
+      "id": "F3FDK43GKC",
+      "img": 0,
+      "path": "第4章 网络攻击/4.9 习题",
+      "retry": true,
+      "stale": false,
+      "textLen": 12,
+      "title": "4.9 习题",
+      "v": 0,
+      "words": 8
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "x": "第5章　安全协议及应用"
+        },
+        {
+          "t": "p",
+          "x": "网络对等实体之间的数据交换与应用交互离不开网络协议。网络协议中的安全薄弱点，以及由此招致的攻击与威胁是网络系统安全必须关注与解决的核心问题。本章将学习网络安全协议的相关内容，除了安全协议的作用与范畴外，将以TCP/IP协议簇为重点，学习网络层、运输层和应用层相关的安全协议。关联表 1 的能力与素质图谱，本章导学见表5-0。"
+        },
+        {
+          "t": "p",
+          "x": "表5-0　第5章导学"
+        },
+        {
+          "rows": [
+            [
+              "本章教学子目标",
+              "对应的学习内容",
+              "关联的课程教学目标"
+            ],
+            [
+              "SO-5-1　能够从网络协议设计与实现角度，分析其可能的安全漏洞或问题，理解网络层、运输层和应用层安全协议的工作原理与实现机制",
+              "5.1、5.2、\n5.3、5.4",
+              "CLO-1"
+            ],
+            [
+              "SO-5-2　能够分析和比较不同安全协议的作用域与适应场景",
+              "5.1、5.2、\n5.3、5.4",
+              "CLO-2"
+            ],
+            [
+              "SO-5-3　能够就给定的协议安全需求，理解其可能解决方案的非唯一性，通过对不同网络安全协议及其功能与实现机制的选择、组合，获得不同的安全协议解决方案",
+              "5.2、5.3、\n5.4、5.7",
+              "CLO-4"
+            ],
+            [
+              "SO-5-4　就特定安全需求的不同安全协议解决方案，能够从安全性与效率角度，分析与评估其优劣，给出合理、可行的选择",
+              "5.2、5.3、\n5.4、5.7",
+              "CLO-5"
+            ],
+            [
+              "SO-5-5　在选择和设计安全协议方案时，能综合考虑安全协议的部署成本、维护开销、算力成本以及可持续性等因素",
+              "5.2、5.3、\n5.4、5.7",
+              "CLO-6"
+            ],
+            [
+              "SO-5-6　能够关注到新型安全协议发展与新协议应用场景，在设计安全协议方案时予以考虑",
+              "5.6",
+              "CLO-7"
+            ],
+            [
+              "SO-5-7　针对安全协议的分析、设计与功能验证需求，能够选择和利用协议分析工具，对安全协议的工作过程、报文格式及安全性进行抓包分析、编程实现与测试验证",
+              "5.5",
+              "CLO-8"
+            ],
+            [
+              "SO-5-8　认识典型的网络安全协议标准与行业规范，能够遵循相应的技术标准设计和实施安全协议方案，确保方案的合规性和有效性",
+              "5.2、5.3、\n5.4",
+              "CLO-10"
+            ],
+            [
+              "SO-5-9　能够就安全协议相关的机理与需求、技术方法和解决方案，以图文结合的方式，进行准确、规范的报告撰写与口头交流",
+              "5.2、5.3、\n5.4、5.7",
+              "CLO-16"
+            ],
+            [
+              "SO-5-10　能够查阅和研读国内外关于新型网络安全协议的标准文档、技术报告和研究论文，跟踪协议的发展动态",
+              "5.6、5.7",
+              "CLO-17"
+            ]
+          ],
+          "t": "table"
+        },
+        {
+          "t": "p",
+          "x": "本章教学子目标\t对应的学习内容\t关联的课程教学目标\nSO-5-1　能够从网络协议设计与实现角度，分析其可能的安全漏洞或问题，理解网络层、运输层和应用层安全协议的工作原理与实现机制\t5.1、5.2、\n5.3、5.4\tCLO-1\nSO-5-2　能够分析和比较不同安全协议的作用域与适应场景\t5.1、5.2、\n5.3、5.4\tCLO-2\nSO-5-3　能够就给定的协议安全需求，理解其可能解决方案的非唯一性，通过对不同网络安全协议及其功能与实现机制的选择、组合，获得不同的安全协议解决方案\t5.2、5.3、\n5.4、5.7\tCLO-4\nSO-5-4　就特定安全需求的不同安全协议解决方案，能够从安全性与效率角度，分析与评估其优劣，给出合理、可行的选择\t5.2、5.3、\n5.4、5.7\tCLO-5\nSO-5-5　在选择和设计安全协议方案时，能综合考虑安全协议的部署成本、维护开销、算力成本以及可持续性等因素\t5.2、5.3、\n5.4、5.7\tCLO-6\nSO-5-6　能够关注到新型安全协议发展与新协议应用场景，在设计安全协议方案时予以考虑\t5.6\tCLO-7\nSO-5-7　针对安全协议的分析、设计与功能验证需求，能够选择和利用协议分析工具，对安全协议的工作过程、报文格式及安全性进行抓包分析、编程实现与测试验证\t5.5\tCLO-8\nSO-5-8　认识典型的网络安全协议标准与行业规范，能够遵循相应的技术标准设计和实施安全协议方案，确保方案的合规性和有效性\t5.2、5.3、\n5.4\tCLO-10\nSO-5-9　能够就安全协议相关的机理与需求、技术方法和解决方案，以图文结合的方式，进行准确、规范的报告撰写与口头交流\t5.2、5.3、\n5.4、5.7\tCLO-16\nSO-5-10　能够查阅和研读国内外关于新型网络安全协议的标准文档、技术报告和研究论文，跟踪协议的发展动态\t5.6、5.7\tCLO-17"
+        },
+        {
+          "t": "p",
+          "x": "注：“SO-m-n”中，“SO”代表子目标，“m”表示第m章，“n”表示所在章的第n个子目标。"
+        }
+      ],
+      "ct": 0,
+      "found": true,
+      "i": 128,
+      "id": "P3W8S8BRKJ",
+      "img": 0,
+      "path": "第5章 安全协议及应用",
+      "retry": true,
+      "stale": false,
+      "textLen": 1029,
+      "title": "第5章 安全协议及应用",
+      "v": 0,
+      "words": 799
+    },
+    {
+      "blocks": [
+        {
+          "lv": 2,
+          "t": "h",
+          "x": "网络安全协议的基本概念\n5.1"
+        },
+        {
+          "t": "p",
+          "x": "本节将从传统网络协议面临的安全问题与挑战出发，说明协议安全的重要性及网络安全协议的功能与设计要点，给出基于TCP/IP的网络安全协议体系结构，关注网络安全协议的开放性与发展性。"
+        }
+      ],
+      "ct": 0,
+      "found": true,
+      "i": 129,
+      "id": "PKMYQ8M63J",
+      "img": 0,
+      "path": "第5章 安全协议及应用/5.1网络安全协议的基本概念",
+      "retry": true,
+      "stale": false,
+      "textLen": 103,
+      "title": "5.1网络安全协议的基本概念",
+      "v": 0,
+      "words": 93
+    },
+    {
+      "blocks": [
+        {
+          "lv": 3,
+          "t": "h",
+          "x": "5.1.1　网络安全协议的产生背景"
+        },
+        {
+          "t": "p",
+          "x": "协议是网络对等实体之间数据交换的规则和标准，是分布在不同地理位置的计算节点之间实现相互通信与资源共享的关键。协议的核心体现是协议数据单元（protocol data unit，PDU），PDU的三大要素包括语法、语义与语序。语法规定了PDU的基本格式，即包含了相关字段（field）；语义规定了PDU中各字段的含义，即各字段在数据传输中所起的作用和对应的取值；语序规定了PDU交互的机制，包括PDU中各字段传输的顺序，以及如何利用各字段信息及其交互实现对等实体之间的数据传输。根据协议实体所在网络分层（layer），协议通常分为数据链路层、网络层、运输层和应用层协议。"
+        },
+        {
+          "t": "p",
+          "x": "早期的网络协议以实现对等实体之间的数据交换为主要目的，再加上当时网络的规模、异构性与开放性较低，网络安全威胁与风险较小，因此协议设计更关注简单、高效与低开销，而未将安全纳入功能范畴。但是，随着网络泛在性、异构性、融合性与开放性的不断增强，网络安全攻击与威胁越来越大，且其中不少是针对网络协议展开的。导致的主要问题具体如下。"
+        },
+        {
+          "t": "p",
+          "x": "● 数据的保密性难以保障。传统PDU通常以明文形式传输数据，一旦数据被未经授权的第三方截获或窃取，容易发生敏感信息的泄漏，需要在协议中增加加密功能。"
+        },
+        {
+          "t": "p",
+          "x": "● 数据的真实性难以保障。传统协议一般不为对等实体提供身份验证机制，一旦发生中间人攻击等行为，则无法判断数据来源的真实性，需要在协议中增加关于数据真实性相关的机制。"
+        },
+        {
+          "t": "p",
+          "x": "● 数据的完整性难以保障。传统协议一般不提供数据完整性查验机制，一旦发生中间人攻击、重放攻击等引发的数据篡改或伪造，无法判断与保证数据的完整性。"
+        },
+        {
+          "t": "p",
+          "x": "● 服务的有效性难以保障。网络功能与应用服务依托相应的网络协议实现，一旦由于协议的安全弱点或漏洞招致拒绝服务攻击，会使对应的网络服务性能严重下降甚至变得不可用。"
+        },
+        {
+          "t": "p",
+          "x": "因此，现代网络协议不仅要解决数据传输与交互问题，还要考虑如何从协议层面强化网络的安全性，正是基于这一需求，网络安全协议应运而生。网络安全协议作为一类特殊的网络协议，在一般协议的数据交换功能之外增加了安全功能，通过加密、身份验证、完整性检查等机制，防止未经授权的访问、篡改和攻击，确保数据传输与应用服务的安全性。"
+        }
+      ],
+      "ct": 0,
+      "found": true,
+      "i": 130,
+      "id": "P3DTQDB6KC",
+      "img": 0,
+      "path": "第5章 安全协议及应用/5.1网络安全协议的基本概念/5.1.1 网络安全协议的产生背景",
+      "retry": true,
+      "stale": false,
+      "textLen": 925,
+      "title": "5.1.1 网络安全协议的产生背景",
+      "v": 0,
+      "words": 808
+    },
+    {
+      "blocks": [
+        {
+          "lv": 3,
+          "t": "h",
+          "x": "5.1.2　网络安全协议的设计要点"
+        },
+        {
+          "t": "p",
+          "x": "网络安全协议的设计涉及功能与性能两个维度。就功能设计而言，以服务于网络安全目标为原则，这些目标包括机密性、完整性、可用性、真实性和不可否认性。其中，机密性指只有授权方能够访问和解读数据，完整性指数据在传输过程中不被篡改，可用性指系统能够正常运行和提供服务，真实性指数据确实来源于声明的发送方，不可否认性指发送方不能否认其发送的消息。基于这些安全目标，网络安全协议通过对协议字段的修改与扩充，加入相应的安全机制，弥补协议原有的安全缺陷，常见的机制具体如下。"
+        },
+        {
+          "lv": 4,
+          "t": "h",
+          "x": "1. 双向身份鉴别"
+        },
+        {
+          "t": "p",
+          "x": "双向身份鉴别指通信双方都能证明自己的身份，以确保通信双方的真实性与合法性，防止身份冒充之类的攻击。除了利用常规的用户名与密码之外，常见的方法有基于共享密钥的身份鉴别和基于证书的身份鉴别。在具体设计时，不同协议会选择不同的鉴别机制与实现方式。例如，对于网络层的IPSec，利用共享密钥或证书进行身份验证，使用安全关联（SA）和安全参数索引（SPI）字段来管理和维护身份验证信息，身份验证过程借助Internet密钥交换（IKE）协议实现。对于运输层的TLS协议，身份验证涉及客户端和服务器证书交换、验证和密钥协商等环节过程，双方对于握手协议中直接传输的证书真实性验证则需要基于公钥基础设施（PKI）实现。对于应用层的HTTPS协议，身份验证过程直接借助TLS协议实现。同样是应用层协议，SSH则结合用户名、密码和公钥等方式进行验证，利用Diffie-Hellman密钥交换算法，确保安全通信，验证过程涉及客户端和服务器的身份验证，密钥协商等。另外，某些安全协议（如TLS和SSH）还会使用随机挑战和响应机制来确保每次验证的唯一性，防止重放攻击。"
+        },
+        {
+          "lv": 4,
+          "t": "h",
+          "x": "2. 数据加密"
+        },
+        {
+          "t": "p",
+          "x": "数据加密指通过将PDU中的敏感数据从明文转换为密文，保护数据在传输过程中的机密性，防止未授权的第三方截获和读取数据。不同的协议在加密密钥算法的选择上各有侧重。对于网络层的IPSec，数据加密通过封装安全载荷（ESP）实现，主要使用对称加密算法，提供数据包的机密性。密钥管理通过IKE协议实现。IPSec的加密字段包括ESP头中的加密数据和初始化向量（IV）字段。在运输层，TLS使用对称加密算法（如AES）进行数据加密，结合公钥加密算法（如RSA）进行密钥交换。密钥协商在握手阶段完成。TLS的数据加密字段包括记录层的加密数据和MAC字段。对于应用层的HTTPS，通过TLS提供数据加密，确保HTTP数据的机密性。"
+        },
+        {
+          "lv": 4,
+          "t": "h",
+          "x": "3. 数据完整性检测"
+        },
+        {
+          "t": "p",
+          "x": "数据完整性检测指通过验证数据在传输过程中未被篡改，确保数据的完整性和可信性。对于网络层的IPSec，数据完整性通过AH（认证头）或ESP提供，结合HMAC（基于哈希的消息认证码）对数据包提供数据完整性验证。在运输层，TLS使用HMAC对记录层的数据提供数据完整性验证。TLS的完整性字段包括记录层的MAC字段。在应用层，HTTPS通过TLS协议提供数据完整性，确保HTTP数据的完整性。"
+        },
+        {
+          "lv": 4,
+          "t": "h",
+          "x": "4. 防重放攻击"
+        },
+        {
+          "t": "p",
+          "x": "防重放攻击机制指通过防止旧的或重复的数据包被重放，避免攻击者利用已捕获的数据包进行攻击。防重放的关键在于提供相应的特征字段来标识数据包的唯一性，如序列号或时间戳等。不同协议在防重放攻击机制中使用的特征字段会有所不同。例如，网络层的IP协议作为无连接协议，不提供可用于标识数据包唯一性的序列号或时间戳字段，因此在IPSec协议的设计中，增加了防重放攻击的序列号字段。运输层的TCP协议虽然具有序列号字段，但该字段主要用于确保数据包的有序传输，无法防止重放攻击。攻击者仍然可以截获并重发已传输的数据包。为解决这一问题，TLS作为TCP协议的安全升级，通过在记录层引入序列号和会话ID来防止重放攻击。在应用层，不同的协议采用了各自的防重放机制。例如，SSH协议通过为每个消息添加序列号和时间戳，确保消息的唯一性，从而有效防止重放攻击。"
+        },
+        {
+          "t": "p",
+          "x": "尽管安全功能是网络安全协议的首要目标，但在实际应用中，协议的性能和效率同样重要。过多的安全功能与机制会增加协议的复杂度，增大网络系统的复杂性和资源消耗，影响系统的运行效率。因此，在设计网络安全协议时，在安全功能之外，还须考虑协议的性能。由于功能与性能之间的冲突，往往需要在安全性和性能之间找到平衡，确保协议既能提供充分的安全保障，又能在实际应用中高效运行。"
+        }
+      ],
+      "ct": 0,
+      "found": true,
+      "i": 131,
+      "id": "FKRHW8B6KJ",
+      "img": 0,
+      "path": "第5章 安全协议及应用/5.1网络安全协议的基本概念/5.1.2 网络安全协议的设计要点",
+      "retry": true,
+      "stale": false,
+      "textLen": 1791,
+      "title": "5.1.2 网络安全协议的设计要点",
+      "v": 0,
+      "words": 1524
+    },
+    {
+      "blocks": [
+        {
+          "lv": 3,
+          "t": "h",
+          "x": "5.1.3　TCP/IP安全协议体系结构"
+        },
+        {
+          "t": "p",
+          "x": "TCP/IP协议簇覆盖网络层、运输层和应用层，是实现TCP/IP网络的关键。出于简单、高效的设计初衷，相关协议最初都没有考虑安全性。为了在协议层面强化TCP/IP网络的安全性，针对网络层、运输层和应用层，在原有协议的基础上，每个层次给出了对应的安全协议，形成了TCP/IP安全协议体系结构，如图5-1所示。"
+        },
+        {
+          "alt": "",
+          "dw": 688,
+          "h": 595,
+          "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=F3W33VAQYJ",
+          "t": "img",
+          "w": 1745
+        },
+        {
+          "t": "p",
+          "x": "图5-1　基于TCP/IP的安全协议体系结构"
+        },
+        {
+          "t": "p",
+          "x": "网络层安全协议为IP安全协议（internet protocol security，IPSec），该协议在IP协议基础之上提供了数据加密、身份验证和数据完整性检测功能，可在网络层提供端到端或端到网关的安全通信。"
+        },
+        {
+          "t": "p",
+          "x": "运输层提供了两大安全协议，分别为运输层安全协议（transport layer security，TLS）和数据包运输层安全性协议（datagram transport layer security，DTLS）。TLS在TCP上实现了身份鉴别、加密通信及数据完整性检测，实现两个进程之间 TCP 报文的安全传输。DTLS在UDP上实现加密通信，实现UDP报文的安全传输。"
+        },
+        {
+          "t": "p",
+          "x": "应用层安全协议主要关注特定应用服务的安全。常见的协议包括为网页浏览提供加密的安全超文本传输协议（hypertext transfer protocol secure，HTTPS）；为远程登录操作提供安全加密通道的安全壳协议（secure shell，SSH）；为文件传输提供安全功能的安全文件传输协议（secure file transfer protocol，SFTP）；分别为SMTP、IMAP和POP3邮件服务提供安全功能拓展的SMTPS（simple mail transfer protocol secure）、IMAPS（internet message access protocol secure）和POP3S（post office protocol version 3 secure）。"
+        },
+        {
+          "t": "p",
+          "x": "必须指出，作为网络对等实体之间实现安全通信或交互的规则与约定，网络安全协议在为其直接相邻的上层提供安全服务时，其实现细节对上层是透明的，无需修改上层应用即可保障数据传输安全。例如，IPSec工作于网络层，在为运输层提供端到端主机的安全分组传输服务时，其实现对运输层使用IPSec服务的相关协议（如TCP、UDP或TLS）都是透明的，不需要这些上层协议为其做出任何修改。同理，TLS协议作为运输层安全协议，为应用层提供端到端进程之间的安全数据传输服务时，其实现对应用层同样透明。"
+        }
+      ],
+      "ct": 0,
+      "found": true,
+      "i": 132,
+      "id": "FKJ8Q8B6KJ",
+      "img": 1,
+      "path": "第5章 安全协议及应用/5.1网络安全协议的基本概念/5.1.3 TCP/IP安全协议体系结构",
+      "retry": true,
+      "stale": false,
+      "textLen": 1076,
+      "title": "5.1.3 TCP/IP安全协议体系结构",
+      "v": 0,
+      "words": 668
+    },
+    {
+      "blocks": [
+        {
+          "lv": 3,
+          "t": "h",
+          "x": "5.1.4　网络安全协议的开放性与发展性"
+        },
+        {
+          "t": "p",
+          "x": "网络环境的不断变化和技术的不断进步需要网络安全协议体系架构具有开放性和发展性，以适应不断出现的新威胁和新需求。"
+        },
+        {
+          "t": "p",
+          "x": "外部威胁的不断演变是推动网络安全协议发展的首要因素。随着互联网的普及和应用的深入，网络攻击的手段和技术不断进化，黑客和不法分子不断发现和利用各种新的漏洞与攻击方法，对网络系统进行攻击，窃取敏感信息或破坏系统正常运行。网络安全协议必须不断升级和改进，以应对这些日益复杂的安全威胁。"
+        },
+        {
+          "t": "p",
+          "x": "技术的不断发展是推动网络安全协议更新的重要外因。随着计算机科学和通信技术的快速发展，网络新技术和新应用层出不穷。例如，云计算、大数据、物联网等新兴技术的应用，对网络安全提出了新的挑战和要求。网络安全协议需要不断适应这些新技术的发展，为新应用提供安全保障。同时，网络安全理论与技术的发展也为安全协议的设计提供了更多工具和手段，促进了协议的改进与优化。"
+        },
+        {
+          "t": "p",
+          "x": "法律法规和行业标准的制订与更新也推动了网络安全协议的发展。面对日益增大和变化的网络安全问题，各国政府和相关国际组织持续颁布和更新网络安全相关的法律法规和标准，以规范网络安全行为，提升网络安全水平。针对这些法律法规和标准对网络安全协议的要求和规范，网络安全协议需要做出相应的调整与回应，以满足合规性要求。"
+        },
+        {
+          "t": "p",
+          "x": "开放性和发展性作为网络安全协议的两个关键特征，使协议能够不断演化和优化，从而为网络系统提供更全面的安全保障。"
+        },
+        {
+          "t": "p",
+          "x": "开放性指网络安全协议的设计需要具备灵活性和扩展性，以便能够适应新的需求和技术环境。开放性主要体现在模块化设计、标准化接口及支持版本迭代层面。模块化设计能够将协议的各个功能模块独立化，使得每个模块可以独立开发、测试和升级，允许协议在不影响整体架构的情况下进行局部改进和扩展。例如，在TLS协议的设计中，将握手协议、记录协议和警报协议分离，使各部分可以独立更新和优化。标准化接口使不同系统和组件能够互操作，便于协议的集成和扩展，同时能提供跨平台和跨厂商的兼容性。例如，IPSec协议使用标准化的SA（安全关联）和SPI（安全参数索引）字段，确保不同设备之间的兼容性和互操作性。支持版本迭代，为协议的功能扩充、新技术与方法的应用与集成提供可行性或预留接口。以TLS 为例，先后经历了3次版本升级。其中，1.1版本发布于2006年，取消了一些旧密码套件，并修补了安全漏洞；1.2版本发布于2008年，引入了新的密码套件并改进了签名算法；1.3版本发布于2018年，简化了握手协议，提供更快的连接速度和更强的安全性。"
+        },
+        {
+          "t": "p",
+          "x": "发展性强调网络安全协议需要不断更新以适应不断变化的安全需求，既体现在对现有安全协议的功能扩展、更新与版本升级迭代，也体现在设计与发明新的安全协议，以及对旧有协议或版本的淘汰。"
+        },
+        {
+          "t": "p",
+          "x": "近年出现的新型安全协议包括QUIC协议、DTLS协议等。其中，QUIC协议是一种基于UDP的新型运输层协议，它集成了TLS 1.3的安全特性，提供内建的加密和身份验证机制；采用零RTT连接建立，减少连接建立时间，提高了连接速度；通过流控制和拥塞控制，优化传输效率；旨在提供传输安全性和效率兼顾的运输层服务。DTLS协议作为TLS的扩展，旨在解决UDP传输中的安全问题，通过提供数据加密、身份验证和数据完整性检测，采用序列号和重放保护机制确保数据的安全传输等机制，使UDP应用也能享受类似于TCP的安全保障。"
+        }
+      ],
+      "ct": 0,
+      "found": true,
+      "i": 133,
+      "id": "F3Y9WDB6KC",
+      "img": 0,
+      "path": "第5章 安全协议及应用/5.1网络安全协议的基本概念/5.1.4 网络安全协议的开放性与发展",
+      "retry": true,
+      "stale": false,
+      "textLen": 1386,
+      "title": "5.1.4 网络安全协议的开放性与发展",
+      "v": 0,
+      "words": 1237
+    },
+    {
+      "blocks": [
+        {
+          "lv": 2,
+          "t": "h",
+          "x": "IP安全协议\n5.2"
+        },
+        {
+          "t": "p",
+          "x": "作为TCP/IP网络的核心协议，IP的安全性至关重要。本节从IP协议的安全风险出发，介绍IP安全协议的设计要点与实现机制，包括IPSec的认证头、封装安全载荷、因特网密钥交换协议，以及IPSec的两种典型应用模式。"
+        }
+      ],
+      "ct": 0,
+      "found": true,
+      "i": 134,
+      "id": "PK95QDMRKJ",
+      "img": 0,
+      "path": "第5章 安全协议及应用/5.2 IP安全协议",
+      "retry": true,
+      "stale": false,
+      "textLen": 117,
+      "title": "5.2 IP安全协议",
+      "v": 0,
+      "words": 91
+    },
+    {
+      "blocks": [],
+      "ct": 0,
+      "found": true,
+      "i": 135,
+      "id": "P3ELW8B63C",
+      "img": 2,
+      "path": "第5章 安全协议及应用/5.2 IP安全协议/5.2.1 IPSec协议概述",
+      "retry": true,
+      "stale": true,
+      "textLen": 0,
+      "title": "5.2.1 IPSec协议概述",
+      "v": 0,
+      "words": 1383
+    },
+    {
+      "blocks": [],
+      "ct": 0,
+      "found": true,
+      "i": 136,
+      "id": "FKU2WDMRKJ",
+      "img": 3,
+      "path": "第5章 安全协议及应用/5.2 IP安全协议/5.2.2 认证头",
+      "retry": true,
+      "stale": true,
+      "textLen": 0,
+      "title": "5.2.2 认证头",
+      "v": 0,
+      "words": 1572
+    },
+    {
+      "blocks": [],
+      "ct": 0,
+      "found": true,
+      "i": 137,
+      "id": "FKENWDBR3C",
+      "img": 2,
+      "path": "第5章 安全协议及应用/5.2 IP安全协议/5.2.3 封装安全载荷",
+      "retry": true,
+      "stale": true,
+      "textLen": 0,
+      "title": "5.2.3 封装安全载荷",
+      "v": 0,
+      "words": 894
+    },
+    {
+      "blocks": [],
+      "ct": 1,
+      "found": true,
+      "i": 165,
+      "id": "F3WRGMXUKC",
+      "img": 0,
+      "path": "第5章 安全协议及应用/5.7 习题",
+      "retry": true,
+      "stale": false,
+      "textLen": 0,
+      "title": "5.7 习题",
+      "v": 0,
+      "words": 8
+    },
+    {
+      "blocks": [],
+      "ct": 0,
+      "found": true,
+      "i": 166,
+      "id": "P3VLQ3E6KJ",
+      "img": 0,
+      "path": "第6章 设备安全与接入控制",
+      "retry": true,
+      "stale": true,
+      "textLen": 0,
+      "title": "第6章 设备安全与接入控制",
+      "v": 0,
+      "words": 835
+    }
+  ],
+  "pos": 40,
+  "total": 122
+}

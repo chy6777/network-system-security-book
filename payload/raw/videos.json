@@ -1,0 +1,227 @@
+[
+ {
+  "id": "PKCGNBJNUJC",
+  "title": "视频1 线上实验教学平台视频简介 视频 1 线上实验教学平台视频简介",
+  "slug": "视频1-线上实验教学平台视频简介-视频-1-线上实验教学平台视频简介",
+  "page": "实验教学平台说明",
+  "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=PKCGNBJNUJC",
+  "mp4": "https://editor.hep.com.cn/api/v2/resource/preview?id=PKCGNBJNUJC",
+  "poster": "https://editor.hep.com.cn/api/v2/resource/cover/preview?id=PKCGNBJNUJC"
+ },
+ {
+  "id": "PKSLUT4CSJ",
+  "title": "视频2 线上实验教学平台访问方法介绍",
+  "slug": "视频2-线上实验教学平台访问方法介绍",
+  "page": "实验教学平台说明",
+  "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=PKSLUT4CSJ",
+  "mp4": "https://editor.hep.com.cn/api/v2/resource/preview?id=PKSLUT4CSJ",
+  "poster": "https://editor.hep.com.cn/api/v2/resource/cover/preview?id=PKSLUT4CSJ"
+ },
+ {
+  "id": "F39LS7XTCC",
+  "title": "视频1-1 网络安全内涵视频讲解 视频1-1 网络安全内涵视频讲解",
+  "slug": "视频1-1-网络安全内涵视频讲解-视频1-1-网络安全内涵视频讲解",
+  "page": "第1章 系统观下的网络安全/1.2 网络安全的基本概念/1.2.2 网络安全内涵",
+  "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=F39LS7XTCC",
+  "mp4": "https://editor.hep.com.cn/api/v2/resource/preview?id=F39LS7XTCC",
+  "poster": "https://editor.hep.com.cn/api/v2/resource/cover/preview?id=F39LS7XTCC"
+ },
+ {
+  "id": "P3FY2CFTJJ",
+  "title": "视频1-2 网络安全模型视频讲解 视频1-2 网络安全模型视频讲解",
+  "slug": "视频1-2-网络安全模型视频讲解-视频1-2-网络安全模型视频讲解",
+  "page": "第1章 系统观下的网络安全/1.4 网络安全模型",
+  "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=P3FY2CFTJJ",
+  "mp4": "https://editor.hep.com.cn/api/v2/resource/preview?id=P3FY2CFTJJ",
+  "poster": "https://editor.hep.com.cn/api/v2/resource/cover/preview?id=P3FY2CFTJJ"
+ },
+ {
+  "id": "P3NWYTKTJC",
+  "title": "视频1-3 WPDRRC模型六大环节的逻辑关系演示动画 视频1-3 WPDRRC模型六大环节的逻辑关系演示动画",
+  "slug": "视频1-3-WPDRRC模型六大环节的逻辑关系演示动画-视频1-3-WPDRRC",
+  "page": "第1章 系统观下的网络安全/1.4 网络安全模型/1.4.4 WPDRRC安全模型",
+  "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=P3NWYTKTJC",
+  "mp4": "https://editor.hep.com.cn/api/v2/resource/preview?id=P3NWYTKTJC",
+  "poster": "https://editor.hep.com.cn/api/v2/resource/cover/preview?id=P3NWYTKTJC"
+ },
+ {
+  "id": "F3L23YFTJC",
+  "title": "视频2-1 DES算法视频讲解 视频2-1 DES算法视频讲解",
+  "slug": "视频2-1-DES算法视频讲解-视频2-1-DES算法视频讲解",
+  "page": "第2章 密码学基础/2.3 对称加密/2.3.2 DES算法",
+  "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=F3L23YFTJC",
+  "mp4": "https://editor.hep.com.cn/api/v2/resource/preview?id=F3L23YFTJC",
+  "poster": "https://editor.hep.com.cn/api/v2/resource/cover/preview?id=F3L23YFTJC"
+ },
+ {
+  "id": "FK7VCSPVJC",
+  "title": "视频3-1 消息认证方案设计视频讲解 视频3-1 消息认证方案设计视频讲解",
+  "slug": "视频3-1-消息认证方案设计视频讲解-视频3-1-消息认证方案设计视频讲解",
+  "page": "第3章 认证技术/3.3 消息认证/3.3.2 消息认证方案设计",
+  "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=FK7VCSPVJC",
+  "mp4": "https://editor.hep.com.cn/api/v2/resource/preview?id=FK7VCSPVJC",
+  "poster": "https://editor.hep.com.cn/api/v2/resource/cover/preview?id=FK7VCSPVJC"
+ },
+ {
+  "id": "F3ZPASPTJJ",
+  "title": "视频3-2 Kerberos认证视频讲解 视频3-2 Kerberos认证视频讲解",
+  "slug": "视频3-2-Kerberos认证视频讲解-视频3-2-Kerberos认证视频讲",
+  "page": "第3章 认证技术/3.4 身份鉴别/3.4.2 Kerberos认证",
+  "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=F3ZPASPTJJ",
+  "mp4": "https://editor.hep.com.cn/api/v2/resource/preview?id=F3ZPASPTJJ",
+  "poster": "https://editor.hep.com.cn/api/v2/resource/cover/preview?id=F3ZPASPTJJ"
+ },
+ {
+  "id": "F3FN5FAWZJ",
+  "title": "视频4-1 ARP欺骗攻击示例动画 视频4-1 ARP欺骗攻击示例动画",
+  "slug": "视频4-1-ARP欺骗攻击示例动画-视频4-1-ARP欺骗攻击示例动画",
+  "page": "第4章 网络攻击/4.3 欺骗攻击/4.3.1 ARP欺骗",
+  "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=F3FN5FAWZJ",
+  "mp4": "https://editor.hep.com.cn/api/v2/resource/preview?id=F3FN5FAWZJ",
+  "poster": "https://editor.hep.com.cn/api/v2/resource/cover/preview?id=F3FN5FAWZJ"
+ },
+ {
+  "id": "PKNDQFSWZC",
+  "title": "视频4-2 MAC地址欺骗攻击示例动画 视频4-2 MAC地址欺骗攻击示例动画",
+  "slug": "视频4-2-MAC地址欺骗攻击示例动画-视频4-2-MAC地址欺骗攻击示例动画",
+  "page": "第4章 网络攻击/4.3 欺骗攻击/4.3.2 MAC地址欺骗",
+  "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=PKNDQFSWZC",
+  "mp4": "https://editor.hep.com.cn/api/v2/resource/preview?id=PKNDQFSWZC",
+  "poster": "https://editor.hep.com.cn/api/v2/resource/cover/preview?id=PKNDQFSWZC"
+ },
+ {
+  "id": "FKCZ2DKTCJ",
+  "title": "视频4-3 DHCP欺骗攻击示例动画 视频4-3 DHCP欺骗攻击示例动画",
+  "slug": "视频4-3-DHCP欺骗攻击示例动画-视频4-3-DHCP欺骗攻击示例动画",
+  "page": "第4章 网络攻击/4.3 欺骗攻击/4.3.4 DHCP欺骗",
+  "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=FKCZ2DKTCJ",
+  "mp4": "https://editor.hep.com.cn/api/v2/resource/preview?id=FKCZ2DKTCJ",
+  "poster": "https://editor.hep.com.cn/api/v2/resource/cover/preview?id=FKCZ2DKTCJ"
+ },
+ {
+  "id": "PKWFL8KTCC",
+  "title": "视频4-4 域名欺骗攻击示例动画 视频4-4 域名欺骗攻击示例动画",
+  "slug": "视频4-4-域名欺骗攻击示例动画-视频4-4-域名欺骗攻击示例动画",
+  "page": "第4章 网络攻击/4.3 欺骗攻击/4.3.5 域名欺骗",
+  "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=PKWFL8KTCC",
+  "mp4": "https://editor.hep.com.cn/api/v2/resource/preview?id=PKWFL8KTCC",
+  "poster": "https://editor.hep.com.cn/api/v2/resource/cover/preview?id=PKWFL8KTCC"
+ },
+ {
+  "id": "P3J5FFAQYC",
+  "title": "视频4-5 生成树欺骗攻击示例动画 视频4-5 生成树欺骗攻击示例动画",
+  "slug": "视频4-5-生成树欺骗攻击示例动画-视频4-5-生成树欺骗攻击示例动画",
+  "page": "第4章 网络攻击/4.3 欺骗攻击/4.3.6 生成树欺骗",
+  "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=P3J5FFAQYC",
+  "mp4": "https://editor.hep.com.cn/api/v2/resource/preview?id=P3J5FFAQYC",
+  "poster": "https://editor.hep.com.cn/api/v2/resource/cover/preview?id=P3J5FFAQYC"
+ },
+ {
+  "id": "FKZVDPPSWZC",
+  "title": "视频4-6 路由欺骗攻击示例动画 视频4-6 路由欺骗攻击示例动画",
+  "slug": "视频4-6-路由欺骗攻击示例动画-视频4-6-路由欺骗攻击示例动画",
+  "page": "第4章 网络攻击/4.3 欺骗攻击/4.3.7 路由欺骗",
+  "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=FKZVDPPSWZC",
+  "mp4": "https://editor.hep.com.cn/api/v2/resource/preview?id=FKZVDPPSWZC",
+  "poster": "https://editor.hep.com.cn/api/v2/resource/cover/preview?id=FKZVDPPSWZC"
+ },
+ {
+  "id": "F3X4NU5QYC",
+  "title": "视频5-1 IKE建立安全关联的过程动画 视频5-1 IKE建立安全关联的过程动画",
+  "slug": "视频5-1-IKE建立安全关联的过程动画-视频5-1-IKE建立安全关联的过程动",
+  "page": "第5章 安全协议及应用/5.2 IP安全协议/5.2.4 因特网密钥交换协议",
+  "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=F3X4NU5QYC",
+  "mp4": "https://editor.hep.com.cn/api/v2/resource/preview?id=F3X4NU5QYC",
+  "poster": "https://editor.hep.com.cn/api/v2/resource/cover/preview?id=F3X4NU5QYC"
+ },
+ {
+  "id": "PKZNA33ZTJJ",
+  "title": "视频5-2 TLS记录协议封装过程动画 视频5-2 TLS记录协议封装过程动画",
+  "slug": "视频5-2-TLS记录协议封装过程动画-视频5-2-TLS记录协议封装过程动画",
+  "page": "第5章 安全协议及应用/5.3 运输层安全协议/5.3.2 TLS协议",
+  "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=PKZNA33ZTJJ",
+  "mp4": "https://editor.hep.com.cn/api/v2/resource/preview?id=PKZNA33ZTJJ",
+  "poster": "https://editor.hep.com.cn/api/v2/resource/cover/preview?id=PKZNA33ZTJJ"
+ },
+ {
+  "id": "F3YWKKZTJJ",
+  "title": "视频5-3 TLS握手协议的工作过程动画 视频5-3 TLS握手协议的工作过程动画",
+  "slug": "视频5-3-TLS握手协议的工作过程动画-视频5-3-TLS握手协议的工作过程动",
+  "page": "第5章 安全协议及应用/5.3 运输层安全协议/5.3.2 TLS协议",
+  "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=F3YWKKZTJJ",
+  "mp4": "https://editor.hep.com.cn/api/v2/resource/preview?id=F3YWKKZTJJ",
+  "poster": "https://editor.hep.com.cn/api/v2/resource/cover/preview?id=F3YWKKZTJJ"
+ },
+ {
+  "id": "F3BJ2DZVJC",
+  "title": "视频6-1 IEEE 802.1X认证过程动画 视频6-1 IEEE 802.1X认证过程动画",
+  "slug": "视频6-1-IEEE-802.1X认证过程动画-视频6-1-IEEE-802.1",
+  "page": "第6章 设备安全与接入控制/6.5 网络访问控制/6.5.1 802.1X认证",
+  "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=F3BJ2DZVJC",
+  "mp4": "https://editor.hep.com.cn/api/v2/resource/preview?id=F3BJ2DZVJC",
+  "poster": "https://editor.hep.com.cn/api/v2/resource/cover/preview?id=F3BJ2DZVJC"
+ },
+ {
+  "id": "F3BRQ6QD3C",
+  "title": "视频6-2 Portal认证过程动画 视频6-2 Portal认证过程动画",
+  "slug": "视频6-2-Portal认证过程动画-视频6-2-Portal认证过程动画",
+  "page": "第6章 设备安全与接入控制/6.5 网络访问控制/6.5.2 Portal接入认证",
+  "src": "https://dbook.hep.com.cn/api/v2/resource/preview?id=F3BRQ6QD3C",
+  "mp4": "https://dbook.hep.com.cn/api/v2/resource/preview?id=F3BRQ6QD3C",
+  "poster": "https://dbook.hep.com.cn/api/v2/resource/cover/preview?id=F3BRQ6QD3C"
+ },
+ {
+  "id": "F3XX9JFTJC",
+  "title": "视频7-1 传统防火墙视频讲解 视频7-1 传统防火墙视频讲解",
+  "slug": "视频7-1-传统防火墙视频讲解-视频7-1-传统防火墙视频讲解",
+  "page": "第7章 网络边界安全/7.2 防火墙/7.2.4 传统防火墙",
+  "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=F3XX9JFTJC",
+  "mp4": "https://editor.hep.com.cn/api/v2/resource/preview?id=F3XX9JFTJC",
+  "poster": "https://editor.hep.com.cn/api/v2/resource/cover/preview?id=F3XX9JFTJC"
+ },
+ {
+  "id": "PK3T364GJC",
+  "title": "视频8-1 基于IAM的云服务访问示例 视频8-1 基于IAM的云服务访问示例",
+  "slug": "视频8-1-基于IAM的云服务访问示例-视频8-1-基于IAM的云服务访问示例",
+  "page": "第8章 云安全/8.2 云身份和访问控制/8.2.2 IAM的应用示例",
+  "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=PK3T364GJC",
+  "mp4": "https://editor.hep.com.cn/api/v2/resource/preview?id=PK3T364GJC",
+  "poster": "https://editor.hep.com.cn/api/v2/resource/cover/preview?id=PK3T364GJC"
+ },
+ {
+  "id": "P3MG2LN6CJ",
+  "title": "视频8-2 SASE访问实现过程动画 视频8-2 SASE访问实现过程动画",
+  "slug": "视频8-2-SASE访问实现过程动画-视频8-2-SASE访问实现过程动画",
+  "page": "第8章 云安全/8.5 安全访问服务边界（SASE）/8.5.1 SASE的基本概念",
+  "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=P3MG2LN6CJ",
+  "mp4": "https://editor.hep.com.cn/api/v2/resource/preview?id=P3MG2LN6CJ",
+  "poster": "https://editor.hep.com.cn/api/v2/resource/cover/preview?id=P3MG2LN6CJ"
+ },
+ {
+  "id": "F33UKEN6JJ",
+  "title": "视频9-1 安全管理流程的动态性与闭环性动画 视频9-1 安全管理流程的动态性与闭环性动画",
+  "slug": "视频9-1-安全管理流程的动态性与闭环性动画-视频9-1-安全管理流程的动态性与",
+  "page": "第9章 网络安全运营/9.1 网络安全运营概述/9.1.3 网络安全运营的主要工作",
+  "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=F33UKEN6JJ",
+  "mp4": "https://editor.hep.com.cn/api/v2/resource/preview?id=F33UKEN6JJ",
+  "poster": "https://editor.hep.com.cn/api/v2/resource/cover/preview?id=F33UKEN6JJ"
+ },
+ {
+  "id": "FK89ECVGCC",
+  "title": "视频9-2 钓鱼邮件剧本流程演示动画 视频9-2 钓鱼邮件剧本流程演示动画",
+  "slug": "视频9-2-钓鱼邮件剧本流程演示动画-视频9-2-钓鱼邮件剧本流程演示动画",
+  "page": "第9章 网络安全运营/9.7 网络安全运营的新发展/9.7.1 网络安全运营的自动化",
+  "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=FK89ECVGCC",
+  "mp4": "https://editor.hep.com.cn/api/v2/resource/preview?id=FK89ECVGCC",
+  "poster": "https://editor.hep.com.cn/api/v2/resource/cover/preview?id=FK89ECVGCC"
+ },
+ {
+  "id": "P367EE2RJJ",
+  "title": "视频10-1 自动化运维流程示例动画 视频10-1 自动化运维流程示例动画",
+  "slug": "视频10-1-自动化运维流程示例动画-视频10-1-自动化运维流程示例动画",
+  "page": "第10章 网络安全方案设计/10.3 金融企业网络安全方案设计示例/10.3.2 方案设计示例",
+  "src": "https://editor.hep.com.cn/api/v2/resource/preview?id=P367EE2RJJ",
+  "mp4": "https://editor.hep.com.cn/api/v2/resource/preview?id=P367EE2RJJ",
+  "poster": "https://editor.hep.com.cn/api/v2/resource/cover/preview?id=P367EE2RJJ"
+ }
+]
