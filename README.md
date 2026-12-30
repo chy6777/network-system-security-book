@@ -63,6 +63,8 @@ python download_all.py -o D:\study\network-security-book
 
 只需下载本仓库根目录的 [`download_file.py`](https://github.com/chy6777/network-system-security-book/blob/main/download_file.py)（或本目录下的 `download_file.cmd`），然后：
 
+> 网络适应性：脚本下载文件时默认优先走 GitHub Raw 直链；如果所在网络访问 `raw.githubusercontent.com` 不稳定，会自动切换 GitHub 官方 Contents API 直读通道（公开仓库无需登录即可用，注意未登录 API 每小时每 IP 有 60 次调用额度，单个视频最多 7 个分片，一般足够用）。下载后的每个分片和最终文件都会核对 SHA-256。
+
 ```bat
 :: 1. 搜索文件名，查看想下载的文件叫什么
 python download_file.py --list Kerberos

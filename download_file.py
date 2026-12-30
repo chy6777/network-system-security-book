@@ -3,20 +3,14 @@
 """
 按文件名或相对路径，自动下载单个文件（自动处理分片、合并、SHA-256 校验）。
 本脚本可单独下载使用，不依赖本地其它文件；找不到本地 manifest.json 时会自动从主仓库获取。
-
-示例：
-  python download_file.py --list 视频1-2
-  python download_file.py "assets/videos/04-视频1-2-网络安全模型视频讲解-视频1-2-网络安全模型视频讲解.mp4"
-  python download_file.py Kerberos --flat -o .
+下载通道自动回退：优先 raw.githubusercontent.com，失败后自动改用 GitHub 官方 Contents API 直读。
 """
 import argparse
 import hashlib
 import json
-import os
 import sys
 import tempfile
 import time
-import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -24,22 +18,7 @@ from pathlib import Path
 DEFAULT_OWNER = "chy6777"
 DEFAULT_MAIN_REPO = "network-system-security-book"
 DEFAULT_BRANCH = "main"
-MANIFEST_RAW = f"https://raw.githubusercontent.com/{DEFAULT_OWNER}/{DEFAULT_MAIN_REPO}/{DEFAULT_BRANCH}/manifest.json"
-
-
-def http_open(url: str, retries: int = 4, timeout: int = 60):
-    last_err = None
-    for attempt in range(1, retries + 1):
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": "network-system-security-book-downloader/1.0"})
-            return urllib.request.urlopen(req, timeout=timeout)
-        except Exception as e:
-            last_err = e
-            if attempt < retries:
-                wait = 2 * attempt
-                print(f"  连接失败，{wait} 秒后重试（第 {attempt}/{retries} 次）：{e}")
-                time.sleep(wait)
-    raise RuntimeError(f"下载失败（已重试 {retries} 次）：{url}\n原因：{last_err}")
+USER_AGENT = "network-system-security-book-downloader/1.1"
 
 
 def raw_url(owner: str, repo: str, branch: str, repo_path: str) -> str:
@@ -47,29 +26,32 @@ def raw_url(owner: str, repo: str, branch: str, repo_path: str) -> str:
     return f"https://raw.githubusercontent.com/{owner}/{repo}/{branch}/{quoted}"
 
 
-def download_to(url: str, dest: Path):
-    dest.parent.mkdir(parents=True, exist_ok=True)
-    with http_open(url) as r, open(dest, "wb") as f:
-        total = int(r.headers.get("Content-Length") or 0)
-        done = 0
-        while True:
-            chunk = r.read(1024 * 1024)
-            if not chunk:
-                break
-            f.write(chunk)
-            done += len(chunk)
-            if total:
-                print(f"\r  下载中：{done / 1048576:.1f} / {total / 1048576:.1f} MiB ({done * 100 // total}%)", end="", flush=True)
-        if total:
-            print()
+def api_raw_url(owner: str, repo: str, branch: str, repo_path: str) -> str:
+    quoted = urllib.parse.quote(repo_path.replace("\\", "/"), safe="/")
+    return f"https://api.github.com/repos/{owner}/{repo}/contents/{quoted}?ref={branch}"
 
 
-def sha256_file(path: Path) -> str:
-    h = hashlib.sha256()
-    with open(path, "rb") as f:
-        for chunk in iter(lambda: f.read(4 * 1024 * 1024), b""):
-            h.update(chunk)
-    return h.hexdigest()
+def candidate_sources(owner: str, repo: str, branch: str, repo_path: str):
+    return [
+        (raw_url(owner, repo, branch, repo_path), {}),
+        (api_raw_url(owner, repo, branch, repo_path), {"Accept": "application/vnd.github.raw+json"}),
+    ]
+
+
+def http_open(url: str, extra_headers=None, retries: int = 3, timeout: int = 60):
+    last_err = None
+    for attempt in range(1, retries + 1):
+        try:
+            headers = {"User-Agent": USER_AGENT}
+            if extra_headers:
+                headers.update(extra_headers)
+            req = urllib.request.Request(url, headers=headers)
+            return urllib.request.urlopen(req, timeout=timeout)
+        except Exception as e:
+            last_err = e
+            if attempt < retries:
+                time.sleep(2 * attempt)
+    raise RuntimeError(f"{last_err}")
 
 
 def load_manifest(path_arg: str = None) -> dict:
@@ -81,9 +63,61 @@ def load_manifest(path_arg: str = None) -> dict:
     for c in candidates:
         if c.is_file():
             return json.loads(c.read_text(encoding="utf-8"))
-    print("本地未找到 manifest.json，正在从主仓库获取文件清单……")
-    with http_open(MANIFEST_RAW) as r:
-        return json.loads(r.read().decode("utf-8"))
+    print("本地未找到 manifest.json，正在从主仓库在线获取文件清单……")
+    for url, headers in candidate_sources(DEFAULT_OWNER, DEFAULT_MAIN_REPO, DEFAULT_BRANCH, "manifest.json"):
+        try:
+            with http_open(url, extra_headers=headers, retries=2) as r:
+                raw = r.read()
+            # 兼容未按 media_type 返回 JSON 包装的情况
+            text = raw.decode("utf-8")
+            data = json.loads(text)
+            if isinstance(data, dict) and "content" in data and "files" not in data:
+                import base64
+                data = json.loads(base64.b64decode(data["content"]).decode("utf-8"))
+            return data
+        except Exception as e:
+            print(f"  清单通道暂不可用，尝试备用通道……（{str(e)[:80]}）")
+    raise RuntimeError("无法获取 manifest.json，请检查网络或手动下载 manifest.json 后用 --manifest 指定。")
+
+
+def sha256_file(path: Path) -> str:
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(4 * 1024 * 1024), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def download_one_of_sources(sources, dest: Path):
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    last_err = None
+    for idx, (url, headers) in enumerate(sources, 1):
+        try:
+            with http_open(url, extra_headers=headers, retries=2, timeout=90) as r, open(dest, "wb") as f:
+                total = int(r.headers.get("Content-Length") or 0)
+                done = 0
+                last_pct = -1
+                while True:
+                    chunk = r.read(1024 * 1024)
+                    if not chunk:
+                        break
+                    f.write(chunk)
+                    done += len(chunk)
+                    if total:
+                        pct = done * 100 // total
+                        if pct != last_pct and pct % 10 == 0:
+                            print(f"\r  下载中：{done / 1048576:.1f} / {total / 1048576:.1f} MiB ({pct}%)", end="", flush=True)
+                            last_pct = pct
+                if total:
+                    print()
+            if done == 0:
+                raise RuntimeError("下载内容为空")
+            return
+        except Exception as e:
+            last_err = e
+            if idx < len(sources):
+                print(f"\n  通道 {idx} 不可用（{str(e)[:90]}），自动切换官方备用下载通道……")
+    raise RuntimeError(f"所有下载通道均失败：{last_err}")
 
 
 def select_files(entries, query: str):
@@ -94,7 +128,6 @@ def select_files(entries, query: str):
     matches = [e for e in entries if q in e["path"].lower()]
     if not matches:
         return []
-    # 若唯一且只有一个文件名完全匹配 query，也视为精确匹配
     name_exact = [e for e in matches if Path(e["path"]).name.lower() == q]
     if name_exact:
         return name_exact
@@ -104,27 +137,29 @@ def select_files(entries, query: str):
 def fetch_and_merge(entry, owner, branch, dest: Path):
     repo = entry["repo"]
     if entry["storage"] == "direct":
-        url = raw_url(owner, repo, branch, entry["repo_path"])
-        print(f"下载直接文件：{entry['path']}\n来源：{url}")
+        sources = candidate_sources(owner, repo, branch, entry["repo_path"])
+        print(f"下载文件：{entry['path']}")
         with tempfile.TemporaryDirectory(prefix="book_dl_") as td:
             tmp = Path(td) / Path(entry["path"]).name
-            download_to(url, tmp)
+            download_one_of_sources(sources, tmp)
             if tmp.stat().st_size != entry["size"]:
                 raise RuntimeError(f"文件大小不符：期望 {entry['size']}，实际 {tmp.stat().st_size}")
             got = sha256_file(tmp)
             if got != entry["sha256"]:
                 raise RuntimeError(f"SHA-256 校验失败：{got}")
             dest.parent.mkdir(parents=True, exist_ok=True)
+            if dest.exists():
+                dest.unlink()
             tmp.replace(dest)
     else:
         print(f"该文件较大，已切分为 {len(entry['parts'])} 个分片，将依次下载并合并：{entry['path']}")
         with tempfile.TemporaryDirectory(prefix="book_parts_") as td:
             part_paths = []
             for idx, (rp, want_sha) in enumerate(zip(entry["parts"], entry.get("part_sha256", [])), 1):
-                url = raw_url(owner, repo, branch, rp)
+                sources = candidate_sources(owner, repo, branch, rp)
                 tmp = Path(td) / f"part_{idx:03d}"
                 print(f"[{idx}/{len(entry['parts'])}] {Path(rp).name}")
-                download_to(url, tmp)
+                download_one_of_sources(sources, tmp)
                 if want_sha:
                     got_part = sha256_file(tmp)
                     if got_part != want_sha:

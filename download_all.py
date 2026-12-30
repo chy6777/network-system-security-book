@@ -42,29 +42,52 @@ def load_manifest(path_arg=None):
         if c.is_file():
             return json.loads(c.read_text(encoding="utf-8"))
     print("正在从主仓库读取文件清单 manifest.json……")
-    with http_open(MANIFEST_RAW) as r:
-        return json.loads(r.read().decode("utf-8"))
+    api_manifest = f"https://api.github.com/repos/{DEFAULT_OWNER}/{DEFAULT_MAIN_REPO}/contents/manifest.json?ref={DEFAULT_BRANCH}"
+    for url, hdrs in [(MANIFEST_RAW, {}), (api_manifest, {"Accept": "application/vnd.github.raw+json"})]:
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "network-system-security-book-downloader/1.1", **hdrs})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                data = json.loads(r.read().decode("utf-8"))
+            if isinstance(data, dict) and "content" in data and "files" not in data:
+                import base64
+                data = json.loads(base64.b64decode(data["content"]).decode("utf-8"))
+            return data
+        except Exception:
+            continue
+    raise RuntimeError("无法在线获取 manifest.json，请手动下载后用 --manifest 指定。")
 
 
 def download_zip(owner, repo, branch, dest: Path):
-    url = f"https://codeload.github.com/{owner}/{repo}/zip/refs/heads/{branch}"
-    print(f"\n=== 下载仓库压缩包：{repo} ===\n{url}")
-    with http_open(url, timeout=120) as r, open(dest, "wb") as f:
-        total = int(r.headers.get("Content-Length") or 0)
-        done = 0
-        last_pct = -1
-        while True:
-            chunk = r.read(4 * 1024 * 1024)
-            if not chunk:
-                break
-            f.write(chunk)
-            done += len(chunk)
-            if total:
-                pct = done * 100 // total
-                if pct != last_pct and pct % 5 == 0:
-                    print(f"\r  已下载 {done/1048576:.1f} / {total/1048576:.1f} MiB ({pct}%)", end="", flush=True)
-                    last_pct = pct
-        print(f"\n  压缩包下载完成：{done/1048576:.1f} MiB")
+    urls = [
+        f"https://codeload.github.com/{owner}/{repo}/zip/refs/heads/{branch}",
+        f"https://github.com/{owner}/{repo}/archive/refs/heads/{branch}.zip",
+    ]
+    last_err = None
+    for url in urls:
+        print(f"\n=== 下载仓库压缩包：{repo} ===\n{url}")
+        try:
+            with http_open(url, timeout=120) as r, open(dest, "wb") as f:
+                total = int(r.headers.get("Content-Length") or 0)
+                done = 0
+                last_pct = -1
+                while True:
+                    chunk = r.read(4 * 1024 * 1024)
+                    if not chunk:
+                        break
+                    f.write(chunk)
+                    done += len(chunk)
+                    if total:
+                        pct = done * 100 // total
+                        if pct != last_pct and pct % 5 == 0:
+                            print(f"\r  已下载 {done/1048576:.1f} / {total/1048576:.1f} MiB ({pct}%)", end="", flush=True)
+                            last_pct = pct
+                print(f"\n  压缩包下载完成：{done/1048576:.1f} MiB")
+                if done > 0:
+                    return
+        except Exception as e:
+            last_err = e
+            print(f"  当前压缩包地址下载中断，尝试备用地址……（{str(e)[:80]}）")
+    raise RuntimeError(f"仓库 {repo} 压缩包下载失败：{last_err}")
 
 
 def safe_member_name(member_name: str) -> str:
